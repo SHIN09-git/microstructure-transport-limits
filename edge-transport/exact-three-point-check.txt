@@ -1,0 +1,6 @@
+xy two-point counts: [[6, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]]
+all 4096 oriented three-point displacements and 8 full binary words agree
+four-point all-high counts [4, 8]
+mask 3241 face components 3 face/edge winding ranks 1 3 scales [None, Fraction(3, 1), Fraction(2, 1)]
+mask 4382 face components 4 face/edge winding ranks 0 3 scales [Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]
+quotient: [((0, 1, 0), 4), ((0, 2, -4), 2), ((0, 2, 0), 2), ((0, 3, -4), 4), ((0, 3, 0), 4), ((1, 2, -4), 4), ((1, 2, 0), 4), ((1, 3, -4), 6), ((1, 3, 0), 6), ((2, 3, 0), 12)]
