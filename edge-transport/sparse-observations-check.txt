@@ -1,0 +1,12 @@
+L 16 8 reflections: same full folded pairs; exact signed margins 4
+L 32 8 reflections: same full folded pairs; exact signed margins 8
+L 64 8 reflections: same full folded pairs; exact signed margins 16
+L 128 8 reflections: same full folded pairs; exact signed margins 32
+slice L 64 occupied 158 seen high 154 label reads 5667
+slice L 128 occupied 318 seen high 310 label reads 19583
+slice L 256 occupied 638 seen high 622 label reads 71986
+slice L 512 occupied 1238 seen high 1216 label reads 274990
+slice L 1024 occupied 2430 seen high 2398 label reads 1074215
+translation control: 30 fixed all-zero-route probes, union bound 255/1024
+strong contact limit worst directional ratio 2*sqrt(6)/5 + 7/5 minimax sqrt(5)*(1 + sqrt(6))/5 Loewner tensor minimax sqrt(10)/2
+PASS: exact pair counts, folded invariance, plane-plus-graph probes, minimax algebra.
