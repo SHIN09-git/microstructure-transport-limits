@@ -1,0 +1,3 @@
+95 exact shell-volume and balanced polarity checks
+585 exact normalized radial monotonicity, boundary, and inverse tests
+reference opposite face overlap patches checked in both phases
