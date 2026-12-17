@@ -1,0 +1,3 @@
+independent center drift 7/100000 in either transverse coordinate
+ratio > 10.20257482270091 joint statistical bound 9.98213958409164e-05
+exact sqrt-free shoulder cutoff, overlap, cap and winding checks
