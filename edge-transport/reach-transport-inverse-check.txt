@@ -1,0 +1,2 @@
+certified band upper 4e-06 dimensionless offset 2e-05
+verified tensor factors 0.999920002399952 1.000080003600144 width 1.0001600140009281
