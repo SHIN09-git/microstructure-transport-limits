@@ -1,0 +1,8 @@
+exact averaged primal and dual coefficients: 503/3500 7/6001 3500/503 6001/7
+exact inverse taper derivative sup / variation: 48 286/3
+T=6: illustrative log error envelope excluding C 28.05185613
+T=12: illustrative log error envelope excluding C 52.20638168
+T=24: illustrative log error envelope excluding C 88.82551635
+T=48: illustrative log error envelope excluding C 115.30206539
+T=96: illustrative log error envelope excluding C -18.79173844
+T=192: illustrative log error envelope excluding C -1035.16695376
