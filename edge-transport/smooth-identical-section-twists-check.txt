@@ -1,0 +1,4 @@
+template count 1438 marked interface 7/2000 bound on all-offset D8 1.6128e-07
+finite sharp benchmark 11.799636830952045 strict smooth target 11.7
+template count 4838 marked interface 7/2000 bound on all-offset D8 1.94208e-07
+finite sharp benchmark 10.741222739251363 strict smooth target 10.7
