@@ -1,0 +1,14 @@
+rational support envelope systems 405 nonempty 12 all prescribed junctions
+all anchored interleavings m 1 distinct 8 no added links
+all anchored interleavings m 2 distinct 216 no added links
+all anchored interleavings m 3 distinct 8000 no added links
+rotated/interleaved L 16 8 exact tensors
+rotated/interleaved L 20 8 exact tensors
+rotated/interleaved L 32 8 exact tensors
+rotated/interleaved L 64 8 exact tensors
+rotated/interleaved L 128 8 exact tensors
+rotated/interleaved L 256 8 exact tensors
+rotated/interleaved L 512 8 exact tensors
+rotated/interleaved L 1024 8 exact tensors
+anchored masks lower bound at L=1024: binom(512,256)^3 has 1522 bits
+PASS: envelope intersections, route families, lifted exact tensors.
