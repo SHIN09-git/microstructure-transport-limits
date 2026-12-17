@@ -1,0 +1,9 @@
+level 0 local p 1/10 majority repeats 29 wrong after vote 1.962613e-08 expected raw reads per sign 87
+level 0 local p 1/5 majority repeats 29 wrong after vote 0.0001418064 expected raw reads per sign 87.01645
+level 1 local p 1/10 majority repeats 35 wrong after vote 8.392277e-10 expected raw reads per sign 105
+level 1 local p 1/5 majority repeats 35 wrong after vote 3.422825e-05 expected raw reads per sign 105.0048
+level 3 local p 1/10 majority repeats 45 wrong after vote 4.50904e-12 expected raw reads per sign 135
+level 3 local p 1/5 majority repeats 45 wrong after vote 3.283207e-06 expected raw reads per sign 135.0006
+level 7 local p 1/10 majority repeats 67 wrong after vote 4.907152e-17 expected raw reads per sign 201
+level 7 local p 1/5 majority repeats 67 wrong after vote 2.016533e-08 expected raw reads per sign 201
+uniform expected reads per k=8 moment draw upper 98512/45 2189.1555555555556
