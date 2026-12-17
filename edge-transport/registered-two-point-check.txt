@@ -1,0 +1,9 @@
+L=48: all 2304 transverse shifts: >= 12 clean lines, >= 4 sampled notch cells
+L=48: PASS 240 translated full-decision runs
+L=48: at confidence 0.9, nonadaptive lower 4096/15
+L=96: PASS 240 translated full-decision runs
+L=96: at confidence 0.9, nonadaptive lower 98304/145
+L=240: PASS 240 translated full-decision runs
+L=240: at confidence 0.9, nonadaptive lower 102400/51
+L=1008: PASS 240 translated full-decision runs
+L=1008: at confidence 0.9, nonadaptive lower 341397504/36535
