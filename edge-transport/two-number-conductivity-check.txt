@@ -1,0 +1,2 @@
+axial width 1.099999680000504 transverse width 1.099999680000504 volume-only factor 250000.50000025
+95% zero-disagreement sample count exactly 29957322
