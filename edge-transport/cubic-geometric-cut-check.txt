@@ -1,0 +1,7 @@
+exact geometric cuts high 1599999/16000000000000 and low 28719/4000000
+both clipped chambers fit all flares and leave all central coordinate slices unchanged
+D8 upper bound 193670757/2000000000000 decimal 9.68353785e-05
+certified resistance upper 7974045637/35646240 weak upper 17599997400001/72000000000000000
+exact lower ratio 2566529280000000000000000/140343182478689317845637 decimal 18.287523730550
+disjoint rectangular current reciprocal energies < 4903823/16800 and 755653/1260
+stronger all-direction certified ratio 1803787513920000000000000000/65218349046447845899161419 decimal 27.657669050091
