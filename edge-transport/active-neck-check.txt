@@ -1,0 +1,8 @@
+L shift queries_wide queries_thin certified_label_wide/thin
+16 0,0,0 16701 16701 1 0
+16 7/9,19/7,43/13 2069 2069 1 0
+16 1/4,1/8,15/2 176 176 1 0
+16 83/6,71/5,35/3 600 600 1 0
+32 19/7,13/5,14/9 133 133 1 0
+32 67/8,103/9,78/5 7672 7672 1 0
+PASS: exact rational oracle, no continuum PDE was solved.
