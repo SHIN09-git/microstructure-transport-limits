@@ -1,0 +1,2 @@
+width total variation 1479530876/26624169 max two-smoothing volume difference 369882719/21299335200000000 true all-offset D2 upper 369882719/10649667600000000 3.47318557623e-08
+plateau endpoint neighborhoods 7/100000 3357/20000 19793/200000 match four locally rounded ramp integrals
