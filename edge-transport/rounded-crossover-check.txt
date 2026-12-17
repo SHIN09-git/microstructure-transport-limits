@@ -1,0 +1,14 @@
+L gap-critical w/(eta*L2) bridge-critical w/(eta*L2) sharp w/sqrteta
+16 1.2705587073 0.81174652369 1.0
+64 1.27307159458 0.792018447857 1.0
+256 1.27322904629 0.787055327907 1.0
+1024 1.27323888858 0.785812585658 1.0
+4096 1.27323950373 0.785501777163 1.0
+L virtual_diagonals maximum_face_charge
+64 10 4
+128 18 4
+256 34 4
+512 46 4
+1024 66 4
+PASS: diagnostic scalar impedances; exact bounded face charging on the checked cells.
+The scalar table is not a certified finite-cell continuum comparison.
