@@ -1,0 +1,3 @@
+mid plateau 4945579/29445000 sharp slope bounds 50405/17667 97974128/8874723 rod support 21/500000 constant plateau halfwidth 9/200000
+Hessian core and outer 500000 480000 gradient lower 3/5 reach 3/2500000
+contrast 500 retained z fraction 124979/125000 long plateau 6713/20000 A lower 0.067014372416 B upper 0.006553254879 ratio lower 10.226120249798
