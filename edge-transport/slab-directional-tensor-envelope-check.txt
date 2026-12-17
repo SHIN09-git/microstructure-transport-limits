@@ -1,0 +1,5 @@
+x component squared 0 exact endpoints 305/1664 11/20
+x component squared 1/2 exact endpoints 6683/36608 5363/9800
+x component squared 1 exact endpoints 2/11 667/1225
+at axial upper bound, sum of transverse deficits forced >= 53757/490000 0.10970816326530612
+concentrated example transverse width 1.0005025120577746
