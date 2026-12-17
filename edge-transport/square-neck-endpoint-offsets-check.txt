@@ -1,0 +1,3 @@
+independent end shifts 1/10000 seam shift 1/25000 per-coordinate center slope 3/40
+weak plateau half-length 0.004609686026450851 nominal weak width slope bound 6
+r= 13/100000 comparison ratio 10.0967672964439 joint D8 bound 4.240001069501259e-05
