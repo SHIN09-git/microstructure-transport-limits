@@ -1,0 +1,3 @@
+Hessian upper 22.605613425925927 height upper 3.82570167824074e-06 slope squared upper 0.00034592933288490494
+exact energy factor < 1.02, trace upper 2.000345945845193 width factor < 1.0404
+noiseless label bisections per ray 11
