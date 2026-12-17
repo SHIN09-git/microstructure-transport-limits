@@ -1,0 +1,4 @@
+  1 pores r=1/100000; D8 <= 8.32487255e-05; exact comparison > 52/5 (10.4979040083)
+  9 pores r=1/100000; D8 <= 9.6237312e-05; exact comparison > 12 (12.0853751142)
+  1 pores r=1/200000; D8 <= 9.531817421e-05; exact comparison > 82/5 (16.5290228526)
+ 25 pores r=1/1000000; D8 <= 9.027708941e-05; exact comparison > 324/5 (64.9957341908)
