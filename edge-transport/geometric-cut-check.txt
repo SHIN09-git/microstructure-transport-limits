@@ -1,0 +1,5 @@
+both phase cut formulas: high q = 499/2500000000 , low 1 - (2s)^2 - 4 b g
+unique core side in (0.79,0.80), cap depth <1/30, all six transverse cuts admissible
+strong resistance < 39772/3 , weak conductivity < 3/500000
+strict certified ratio > 125000/9943 = 12.571658453183
+D8 strict upper bound 21/250000 = 8.4e-05
