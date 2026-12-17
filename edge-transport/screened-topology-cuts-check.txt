@@ -1,0 +1,4 @@
+screen thickness 1/100000000000000000000 metric mincut high and low, all axes 1/2500000000000000000000000000000000000000 changed volume fraction upper 187500000000000000003/625000000000000000000000000000000000000
+period-four original exact deck, matched layer counts z,y,x [(6, 6, 10, 10), (8, 8, 8, 8), (8, 8, 8, 8)]
+M3 128 D8 upper 3/32768 profile upper 1/4096 slope 39/8 ratio lower 27.980219878876 > 1399/50
+M3 256 D8 upper 3/262144 profile upper 1/16384 slope 5 ratio lower 54.834961730299 > 5483/100
