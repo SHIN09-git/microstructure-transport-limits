@@ -1,0 +1,7 @@
+5 exact volume budgets (coefficients of pi)
+L=2: matching coarse cut 8 in every phase and axis
+L=4: matching coarse cut 32 in every phase and axis
+L=6: matching coarse cut 72 in every phase and axis
+L=8: matching coarse cut 128 in every phase and axis
+288 finite displacement/complement regression checks
+PASS: no continuum field or empirical uncertainty claim.
