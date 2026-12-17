@@ -1,0 +1,3 @@
+D8 envelope 363/3906250 9.2928e-05 and core clearance inequalities exact
+normalized strong reciprocal upper 48.143636879574; weak potential upper 1.13153539116e-05
+exact robust ratio >1800; rational 9640815246562500000000000000000000000/5251952590070523874320145537443313 decimal 1835.663037931773
