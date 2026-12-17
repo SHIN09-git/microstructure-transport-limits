@@ -1,0 +1,16 @@
+two positive core radii: exact piecewise-linear radial inverse
+L occupied alternating_links buffer_voxels common_low_line_intersection
+32 70 72 208 (0, 2, 1)
+64 142 144 424 (0, 2, 1)
+128 286 288 856 (0, 2, 1)
+256 574 576 1720 (0, 2, 1)
+512 1150 1152 3448 (0, 2, 1)
+1024 2302 2304 6904 (0, 2, 1)
+exact normalized D_k coefficient before k*(lambda_A^2-lambda_B^2): 3*pi/(1024*L^2)
+L diagnostic w_A/w_B divided by L/log(L) for eta=L^-6, T_A=log(L), T_B=L
+16 0.99999200214
+64 0.999999967927
+256 0.999999999874
+1024 1.0
+4096 1.0
+PASS: exact buffer lines, volume budget and radial maps. Ratios are scalar diagnostics only.
