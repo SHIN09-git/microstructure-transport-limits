@@ -1,0 +1,6 @@
+one opposite plug: exact four-mode matrix (0, 4*T*eta/h, 2*T*eta/h + h/T, 2*T*eta/h)
+adjacent plug: partition and angular matrices need not commute
+unit strong link graph (x + y)**2/2
+strong-nullspace weak graph on (1,-1,0),(0,0,1): 5 sqrt(2) + 2 ; mixed entry 0
+physical directional prefactors: diagonal pi/8 ; antidiagonal 10/pi ; vertical (4*sqrt(2) + 8)/pi
+PASS: local symbolic identities, lifted winding, exact weak graph.
