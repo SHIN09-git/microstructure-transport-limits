@@ -1,0 +1,7 @@
+complete interval breakpoints: 0 1/4 1 5/4 2 9/4 3
+intersection 1/12 each coordinate sectional area 1/2
+m=1 c=500 A_low=1/4 B_high=27/500 ratio_low=125/27 (4.6296296296)
+m=2 c=500 A_low=1/4 B_high=9/500 ratio_low=125/9 (13.8888888889)
+m=4 c=500 A_low=1/4 B_high=9/1000 ratio_low=250/9 (27.7777777778)
+m=8 c=500 A_low=1/4 B_high=27/4000 ratio_low=1000/27 (37.0370370370)
+m=8 c=2000 A_low=1/4 B_high=27/16000 ratio_low=4000/27 (148.1481481481)
