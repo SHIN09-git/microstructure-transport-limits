@@ -1,0 +1,6 @@
+delta      0 : D8 <= 9.71632521879e-05; comparison > 10.3828844487
+delta  1/500 : D8 <= 9.76359130788e-05; comparison > 10.3106168023
+delta  1/200 : D8 <= 9.83466751229e-05; comparison > 10.2030626198
+delta  1/100 : D8 <= 9.95360004166e-05; comparison > 10.0260263385
+normalized square throat half width 1/4000 exact true high separator area 1/4000000
+weak plateau half length 0.006442761164786163 integral width equality 364891/20500000000
