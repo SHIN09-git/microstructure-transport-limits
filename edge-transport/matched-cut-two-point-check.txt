@@ -1,0 +1,6 @@
+L=48: BFS both half-volume phases; exact cut interfaces and sampled correlation checks
+L=48: pipe 81, notch 57, largest high contact arc jump 2
+L=96: pipe 261, notch 213, largest high contact arc jump 2
+L=144: pipe 537, notch 465, largest high contact arc jump 2
+L=240: pipe 1377, notch 1257, largest high contact arc jump 2
+L=1008: pipe 21921, notch 21417, largest high contact arc jump 2
