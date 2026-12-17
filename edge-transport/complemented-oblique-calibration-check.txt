@@ -1,0 +1,7 @@
+coordinate-plane covering determinants -2 -10000 10000
+unretuned A pure high width 0.386994791318 self-map radius 13/2500000000 max width adjustment 72189/1250000000 inverse bound 23362722403072/2103620625
+nominal matched X 2 0.736165553092
+nominal matched X 4 0.585602317753
+nominal matched X 10 0.479491671741
+contrast 10000 X ratio lower 10.612465627006 Cartesian x ratio lower 10.612459808305 > 1061/100
+contrast 1000000 X ratio lower 965.744717819009 Cartesian x ratio lower 965.696520090446 > 96569/100
