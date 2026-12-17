@@ -1,0 +1,5 @@
+quadrant reciprocal angular integral atan(c/d)/d + pi/(2*d) with d=sqrt(det transverse A)
+fixed grid L 2 lifted affine current balance and tensor exact
+fixed grid L 4 lifted affine current balance and tensor exact
+checkerboard rows [[sqrt(2)/4 + sqrt(6)/4 + 1, -sqrt(2)/4 + sqrt(6)/4, 0], [-sqrt(2)/4 + sqrt(6)/4, sqrt(2)/4 + sqrt(6)/4 + 2**(1/4), 0], [0, 0, 1 + 2**(1/4)]]
+PASS: scalar restoration, angular integrals, transverse block and periodic graph.
