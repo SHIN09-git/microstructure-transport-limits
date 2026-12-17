@@ -1,0 +1,8 @@
+24 gate centers and all 144 original axial/lateral face-neighbor labels verified
+exact integer witness order 6: 144 distinct origins with one gate each
+exact integer witness order 8: 192 distinct origins with one gate each
+mu=1/128, narrow volume 20543/201326592, exact certified ratio > 2698731/50000, decimal 53.974628939474
+mu=1/256, narrow volume 27349/1073741824, exact certified ratio > 341363/6250, decimal 54.618084278167
+mu=1/512, narrow volume 327935/51539607552, exact certified ratio > 2739/50, decimal 54.780939017435
+mu=1/1024, narrow volume 437077/274877906944, exact certified ratio > 2741/50, decimal 54.821760116946
+mu=1/2048, narrow volume 5243903/13194139533312, exact certified ratio > 1370799/25000, decimal 54.831969795875
