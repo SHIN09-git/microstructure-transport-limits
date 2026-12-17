@@ -1,0 +1,7 @@
+continuum cut areas in each phase and axis: 1599999/16000000000000 28719/4000000
+maximal structured edit distance D8 <= 193670757/2000000000000
+gap-only baseline lower 25.814610052013
+corner-shielded unweighted energy upper 92.401693345726
+exact improved all-direction ratio lower 2151997367167550000000000000000000/39881082761986201958994042992391
+decimal improved certified lower 53.960354587433
+unperturbed cubic pair same corner-shielded bound 58.982147340198
