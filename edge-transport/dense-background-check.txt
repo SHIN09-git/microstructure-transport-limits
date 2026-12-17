@@ -1,0 +1,8 @@
+unit background bracket: Hashin-Shtrikman lower 4; shell trial upper 34.2813098766897 = (-6 + 5*pi)/(2*(-3 + pi))
+L high_sites dropped_spheres adjusted_radius common_low_line
+256 574 3735 1.97888844443 (0, 4, 4)
+384 862 5679 1.97370209817 (0, 4, 4)
+512 1150 7623 1.9718708984 (0, 4, 4)
+768 1726 11511 1.97055387911 (0, 4, 4)
+1024 2302 15399 1.9700901636 (0, 4, 4)
+PASS: exact half-volume budget and low-line buffers; no dense PDE solved.
