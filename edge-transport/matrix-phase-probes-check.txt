@@ -1,0 +1,5 @@
+relative beta 1/10 noncommuting phases PASS single spectral atom -13/68 exact theta 1/3970
+normal-(1,1,0) exact tensor
+779545/8004 1819/8004 0
+1819/8004 16369/8004 0
+0 0 21/2
