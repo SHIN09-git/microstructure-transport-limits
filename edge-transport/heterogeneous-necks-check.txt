@@ -1,0 +1,18 @@
+L 8 occupied/full/reduced (16, 18, 6)
+L 12 occupied/full/reduced (25, 27, 6)
+L 16 occupied/full/reduced (34, 36, 6)
+L 36 occupied/full/reduced (79, 81, 6)
+L 68 occupied/full/reduced (151, 153, 6)
+L 256 occupied/full/reduced (574, 576, 6)
+surviving edge subsets by rank: [38, 19, 6, 1] ; probability rank3 p**9
+rank3 at p=exp(-c/4): exp(-9*c/4)
+rank 0 probability polynomial -(p - 1)**3*(p + 1)*(6*p**5 + 6*p**4 + 6*p**3 + 4*p**2 + 2*p + 1)
+rank 1 probability polynomial p**4*(p - 1)**2*(11*p**3 + 13*p**2 + 6*p + 3)
+rank 2 probability polynomial -3*p**7*(p - 1)*(2*p + 1)
+rank 3 probability polynomial p**9
+single-defect exact normalized weak energy limit with symmetric unit widths
+L 16 T1*normalized_unit_direction_energy 128/265
+L 64 T1*normalized_unit_direction_energy 2048/4135
+L 256 T1*normalized_unit_direction_energy 32768/65695
+L 1024 T1*normalized_unit_direction_energy 524288/1049215
+PASS: exact heterogeneous full/series equivalence and 64 rank events.
