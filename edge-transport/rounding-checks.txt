@@ -1,0 +1,11 @@
+270 exact annulus/terminal-energy comparisons passed
+eta=1e-3  lambda=eta: local gap/limit 1.065226036, bridge/limit 0.912875016, ratio/limit 0.856977754
+eta=1e-6  lambda=eta: local gap/limit 1.049113249, bridge/limit 0.938509937, ratio/limit 0.894574478
+eta=1e-12 lambda=eta: local gap/limit 1.024616345, bridge/limit 0.968221242, ratio/limit 0.944959786
+eta=1e-24 lambda=eta: local gap/limit 1.012308173, bridge/limit 0.983854072, ratio/limit 0.971891859
+eta=1e-40 lambda=eta: local gap/limit 1.007384904, bridge/limit 0.990249471, ratio/limit 0.982990183
+eta=1e-4  critical local gap/eps: 0.7651878, 0.9646160, 0.9998941
+eta=1e-8  critical local gap/eps: 0.7616305, 0.9640337, 0.9999092
+eta=1e-12 critical local gap/eps: 0.7615945, 0.9640276, 0.9999092
+eta=1e-16 critical local gap/eps: 0.7615942, 0.9640276, 0.9999092
+PASS: local arithmetic and limiting controls; not finite-cell conductivities.
