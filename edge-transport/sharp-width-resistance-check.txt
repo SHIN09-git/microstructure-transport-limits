@@ -1,0 +1,2 @@
+toy extrema (Fraction(5, 4), (1, 2, 2, 2, 2)) (Fraction(11, 6), (1, 1, 2, 3, 2))
+square throat certified extrema 2424.5295255383667 274072.3205350175 ratio 113.04144480325922
