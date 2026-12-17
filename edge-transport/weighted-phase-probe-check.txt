@@ -1,0 +1,17 @@
+finite exact-check moment 0 final mean 3/4 actual variance 442391/32400 uniform second moment upper 366569/4050
+finite exact-check moment 1 final mean -3/8 actual variance 2056569889/17496000 uniform second moment upper 24120893/29160
+finite exact-check moment 2 final mean 3/16 actual variance 139782372451/209952000 uniform second moment upper 8365352339/1749600
+contrast 5/4 lambda 1/9 uniform planning draws 217227 blocks 3 block 72409 failure bound 11/256 label budget at most 868908
+normal laminate illustrative interval 1.04375 1.0483333333333333 exact normalized conductivity 160/153
+Chebyshev contrast 4 order 2 relative defect allowance 0.6
+Chebyshev contrast 4 order 4 relative defect allowance 0.073972603
+Chebyshev contrast 4 order 8 relative defect allowance 0.00091449455
+Chebyshev contrast 4 order 14 relative defect allowance 1.2544509e-06
+Chebyshev contrast 9 order 2 relative defect allowance 0.8
+Chebyshev contrast 9 order 4 relative defect allowance 0.24615385
+Chebyshev contrast 9 order 8 relative defect allowance 0.015624046
+Chebyshev contrast 9 order 14 relative defect allowance 0.00024414062
+Chebyshev contrast 16 order 2 relative defect allowance 0.88235294
+Chebyshev contrast 16 order 4 relative defect allowance 0.41274306
+Chebyshev contrast 16 order 8 relative defect allowance 0.05594336
+Chebyshev contrast 16 order 14 relative defect allowance 0.0026121343
