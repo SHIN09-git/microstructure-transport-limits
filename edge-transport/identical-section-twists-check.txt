@@ -1,0 +1,4 @@
+equal switch counts 1438 contrast 2500000000 r 3/125000 q 1/5
+exact all-direction comparison 11.799636830952045 D8 1.59731712e-07 high cut 9/3906250000
+equal switch counts 4838 contrast 5000000000/3 r 289/10000000 q 1/20
+exact all-direction comparison 10.741222739251363 D8 1.9196295552e-07 high cut 83521/25000000000000
