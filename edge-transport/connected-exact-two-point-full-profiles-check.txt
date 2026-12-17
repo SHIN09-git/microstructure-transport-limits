@@ -1,0 +1,8 @@
+stripe 0 s -1/24 1/24 compensator remainders 3/8 5/8 7/8 7/8 5/8 3/8
+stripe 1 s 1/6 5/24 compensator remainders 5/8 7/8 3/8 5/8
+stripe 2 s 1/3 3/8 compensator remainders 5/8 7/8 3/8 5/8
+stripe 3 s -5/24 -1/6 compensator remainders 5/8 3/8 7/8 5/8
+stripe 4 s -3/8 -1/3 compensator remainders 5/8 3/8 7/8 5/8
+min d gap 1/240 epsilon 1/10000 central W overlap 1/96 total W volume 41/6000000
+contrast 500 A_lower 2499/10000 B_upper 109107/16000000 ratio 1332800/36369 36.646594627292
+contrast 2000 A_lower 2499/10000 B_upper 28107/16000000 ratio 1332800/9369 142.256377414879
