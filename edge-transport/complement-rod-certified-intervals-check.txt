@@ -1,0 +1,2 @@
+row 1: 156800 triangles; k_A inside [0.11316, 0.11727]; k_B inside [0.006249, 0.006305]; ratio inside [17.94, 18.77]
+row 2: 156800 triangles; k_A inside [0.09227, 0.09678]; k_B inside [0.005326, 0.005338]; ratio inside [17.28, 18.18]
