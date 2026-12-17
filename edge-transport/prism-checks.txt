@@ -1,0 +1,5 @@
+8 high prism nodes; exact contact counts: {'vertical 4 nearest': 16, 'vertical 4 opposite': 8, 'horizontal': 24, 'vertical 2': 4}
+exact diagonal ['3 - sqrt(2)', '3 - sqrt(2)', 'sqrt(2) + 2']
+exact off-diagonal ['0', '0', '0']
+omitting opposite-terminal couplings: ['-1/4 + 9*sqrt(2)/8', '-1/4 + 9*sqrt(2)/8', 'sqrt(2) + 2'] {'vertical 4 nearest': 16, 'horizontal': 24, 'vertical 2': 4}
+PASS: rational/radical prism network, not a continuum numerical experiment.
