@@ -1,0 +1,3 @@
+exact sharp benchmark > 10.4; 10.497904008316072
+uniform D8 upper 162595167/1953125000000 and rounded-section scale > .99
+all preceding exact geometric/energetic margins pass; smoothing is an existence proof
