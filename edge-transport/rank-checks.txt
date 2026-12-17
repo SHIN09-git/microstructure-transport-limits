@@ -1,0 +1,4 @@
+rank 1 2 2 total 707094 min sites 5 at min 2106 least mask 87 G directions ['0', '1/3', 'None']
+rank 1 2 3 total 324648 min sites 6 at min 5184 least mask 262834 G directions ['1/6', 'None', '0']
+158 nonempty 3x3x3 catalogue rows verified via least witnesses and budgets
+PASS: incidence ranks, counts by occupancy, exact axial/edge examples.
