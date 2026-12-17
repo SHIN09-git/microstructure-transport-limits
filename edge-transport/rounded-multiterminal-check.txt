@@ -1,0 +1,9 @@
+finite Robin equation, stationarity, impedance and endpoint limits: PASS
+4 terminals opposite/adjacent: gap 2*x**2/3 + O(x**4) ; bridge 1 - 4*x**2/3 + O(x**4) ; sharp -1 + sqrt(2)
+unequal terminal widths bridge weights [1/3, 1/2, 1]
+prism horizontal gap (unit pair weight) 9*sqrt(2)/17 + 20/17
+prism horizontal bridge (unit pair weight) -1/4 + 9*sqrt(2)/8
+same bridge, opposite 4-terminal couplings omitted -133/68 + 36*sqrt(2)/17
+vertical (both) sqrt(2) + 2
+relative bridge underestimate 0.2252569830
+PASS: symbolic contact formula and exact finite graph controls.
