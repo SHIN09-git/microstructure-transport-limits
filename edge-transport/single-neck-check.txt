@@ -1,0 +1,12 @@
+path, weak direction (not normalized), weak coefficient divided by w_defect/L
+01 [1, -1, 0] 1/2
+02 [-1, 0, 0] 1
+03 [0, 1, 0] 1
+12 [1, 0, -1] 1/2
+13 [0, -1, 1] 1/2
+23 [0, 0, -1] 1
+L 16 exact one-chord weak graph ratio 53/2
+L 64 exact one-chord weak graph ratio 827/8
+L 256 exact one-chord weak graph ratio 13139/32
+L 1024 exact one-chord weak graph ratio 209843/128
+PASS: six exact weak directions and one-link rank-one resistance updates.
