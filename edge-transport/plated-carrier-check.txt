@@ -1,0 +1,4 @@
+exact nominal holonomy parity (both orientations) passed
+8 protected high disks, one protected low disk; areas in units pi: 8 times radius squared and 9/250000
+uniform limit ratio lower bound: 275/24
+uniform D8 limsup upper bound using pi < 22/7: 121/136718750
