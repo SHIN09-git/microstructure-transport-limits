@@ -1,0 +1,4 @@
+rounded exact profiles: r 33/100000 l 33/100 total variation f prime 59.616387186430 patch/volume allowance 3.27421209958e-08 max weak field squared 9.763033747460
+contrast 350 A lower 0.079756943523 B sharp primal 0.007895854247 B after whole-domain allowance upper 0.007896173909 certified ratio lower 10.100707562722
+additional amplitude contrast 346 same geometry, same two fields ratio lower 10.000212228118 > 50001/5000
+additional amplitude contrast 500 same geometry, same two fields ratio lower 13.664004807213 > 683/50
