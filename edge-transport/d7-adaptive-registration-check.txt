@@ -1,0 +1,2 @@
+generic two-probe displacements and asymmetric circular spacing: PASS
+guard widths and all-strong annulus have the requisite scale separation
