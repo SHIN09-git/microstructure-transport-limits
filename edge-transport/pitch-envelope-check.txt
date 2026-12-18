@@ -1,0 +1,1 @@
+exact pitch collar, derivative, gamma and uniform ratio arithmetic passed
