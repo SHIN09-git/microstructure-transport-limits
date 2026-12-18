@@ -1,0 +1,4 @@
+flow0: 5184 integers exactly identical
+potential0: 1728 integers exactly identical
+flow1: 5184 integers exactly identical
+potential1: 1728 integers exactly identical

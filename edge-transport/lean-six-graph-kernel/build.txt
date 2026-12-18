@@ -1,0 +1,49 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+info: sixGraphKernel: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [2/11] Built GraphDuality (1.7s)
+info: GraphDuality.lean:207:0: 'FiniteConductance.ringPrimalWitness' does not depend on any axioms
+info: GraphDuality.lean:208:0: 'FiniteConductance.ringDualWitness' does not depend on any axioms
+info: GraphDuality.lean:209:0: 'FiniteConductance.ringOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphDuality.lean:210:0: 'FiniteConductance.periodicCancellation' depends on axioms: [propext, Quot.sound]
+info: GraphDuality.lean:211:0: 'FiniteConductance.edgeWeakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphDuality.lean:212:0: 'FiniteConductance.weakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3/11] Built Packed (3.3s)
+ℹ [4/11] Built Core (21s)
+info: Core.lean:117:0: 'SixDistance.cancel_odd_roles' does not depend on any axioms
+info: Core.lean:118:0: 'SixDistance.local_shift_signs' does not depend on any axioms
+info: Core.lean:119:0: 'SixDistance.coset_cancel' depends on axioms: [propext, Quot.sound]
+info: Core.lean:120:0: 'SixDistance.translate_0_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:121:0: 'SixDistance.translate_0_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:122:0: 'SixDistance.translate_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:123:0: 'SixDistance.translate_1_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:124:0: 'SixDistance.translate_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:125:0: 'SixDistance.translate_2_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:126:0: 'SixDistance.equal_volume' does not depend on any axioms
+info: Core.lean:127:0: 'SixDistance.positive_witness_slices' does not depend on any axioms
+info: Core.lean:128:0: 'SixDistance.negative_witness_slices' does not depend on any axioms
+info: Core.lean:129:0: 'SixDistance.seventh_difference' does not depend on any axioms
+✔ [5/11] Built Basic (554ms)
+ℹ [6/11] Built Topology (5.4s)
+info: Topology.lean:81:0: 'SixDistance.divRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/11] Built Bridge (1.0s)
+info: Bridge.lean:97:0: 'SixDistance.supportedLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge.lean:98:0: 'SixDistance.supportedUpper' depends on axioms: [propext, Quot.sound]
+ℹ [8/11] Built Harmonic (1.2s)
+info: Harmonic.lean:49:0: 'SixDistance.harmonicLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Harmonic.lean:50:0: 'SixDistance.harmonicUpper' depends on axioms: [propext, Quot.sound]
+ℹ [9/11] Built Blocks (97s)
+info: Blocks.lean:219:0: 'SixDistance.checked0' depends on axioms: [propext, Quot.sound]
+info: Blocks.lean:225:0: 'SixDistance.margins0' depends on axioms: [propext, Quot.sound]
+info: Blocks.lean:424:0: 'SixDistance.checked1' depends on axioms: [propext, Quot.sound]
+info: Blocks.lean:430:0: 'SixDistance.margins1' depends on axioms: [propext, Quot.sound]
+ℹ [10/11] Built EndToEnd (732ms)
+info: EndToEnd.lean:60:0: 'SixDistance.strictAxis12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EndToEnd.lean:61:0: 'SixDistance.strictPlane12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EndToEnd.lean:62:0: 'SixDistance.strictAxis60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EndToEnd.lean:63:0: 'SixDistance.strictPlane60' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (11 jobs).
+'SixDistance.strictAxis12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixDistance.strictPlane12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixDistance.strictAxis60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixDistance.strictPlane60' depends on axioms: [propext, Classical.choice, Quot.sound]

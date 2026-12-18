@@ -1,0 +1,29 @@
+name = "sixGraphKernel"
+defaultTargets = ["EndToEnd"]
+
+[[lean_lib]]
+name = "Core"
+
+[[lean_lib]]
+name = "Packed"
+
+[[lean_lib]]
+name = "Basic"
+
+[[lean_lib]]
+name = "GraphDuality"
+
+[[lean_lib]]
+name = "Topology"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Harmonic"
+
+[[lean_lib]]
+name = "Blocks"
+
+[[lean_lib]]
+name = "EndToEnd"
