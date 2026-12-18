@@ -1,0 +1,2 @@
+integer-count floor factor (using π>3): 4/85943109 4.6542416798070454e-08
+canceling original closed walk decomposes into simple windings [(1, 0, 0), (0, 1, 0), (-1, 0, 0), (1, 1, 0)] retained coordinate winding (1, 0, 0)
