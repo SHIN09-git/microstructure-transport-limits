@@ -1,0 +1,2 @@
+unsmoothed projection bookkeeping: 1397 baseline high witnesses and 297 protected low witnesses
+smooth monotonicity and shape/energy proof are analytic; this is not a geometry simulation
