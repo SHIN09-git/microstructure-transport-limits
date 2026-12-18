@@ -1,0 +1,6 @@
+g 1/8 KL upper via log t <= t-1 1/16
+g 1/128 KL upper via log t <= t-1 1/4096
+g 1/2048 KL upper via log t <= t-1 1/1048576
+ideal registration budget 64 feature scale 1/4096
+ideal registration budget 256 feature scale 1/65536
+ideal registration budget 1024 feature scale 1/1048576
