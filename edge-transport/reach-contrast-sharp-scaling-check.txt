@@ -1,0 +1,6 @@
+odd array N 9 max lane index versus scaled z 1/18 error / h 1
+odd array N 41 max lane index versus scaled z 1/82 error / h 1
+odd array N 101 max lane index versus scaled z 1/202 error / h 1
+odd array N 1001 max lane index versus scaled z 1/2002 error / h 1
+torus patch overlap at both ends 1/50 coverage, consistent local lifts
+weak volume upper for h≤.01 1.00080001728e-10 strong comparator volume already exceeds 81/100000 at t=.01
