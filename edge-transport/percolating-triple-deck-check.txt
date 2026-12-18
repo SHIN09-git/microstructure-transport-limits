@@ -1,0 +1,5 @@
+three-deck cumulative multiplicity 1728
+fourth witness counts 2 1
+1/32 1/327680 finite-contrast fourth core scale 1/11529215046068469760000
+1/256 1/167772160 finite-contrast fourth core scale 1/792281625142643375935439503360000
+1/4096 1/687194767360 finite-contrast fourth core scale 1/223007451985306231415357182726483615059804160000
