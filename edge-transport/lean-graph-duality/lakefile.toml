@@ -1,0 +1,5 @@
+name = "finiteConductance"
+defaultTargets = ["GraphDuality"]
+
+[[lean_lib]]
+name = "GraphDuality"

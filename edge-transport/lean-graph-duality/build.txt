@@ -1,0 +1,17 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+info: finiteConductance: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [2/3] Built GraphDuality (838ms)
+info: GraphDuality.lean:207:0: 'FiniteConductance.ringPrimalWitness' does not depend on any axioms
+info: GraphDuality.lean:208:0: 'FiniteConductance.ringDualWitness' does not depend on any axioms
+info: GraphDuality.lean:209:0: 'FiniteConductance.ringOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphDuality.lean:210:0: 'FiniteConductance.periodicCancellation' depends on axioms: [propext, Quot.sound]
+info: GraphDuality.lean:211:0: 'FiniteConductance.edgeWeakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphDuality.lean:212:0: 'FiniteConductance.weakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+'FiniteConductance.ringPrimalWitness' does not depend on any axioms
+'FiniteConductance.ringDualWitness' does not depend on any axioms
+'FiniteConductance.ringOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteConductance.periodicCancellation' depends on axioms: [propext, Quot.sound]
+'FiniteConductance.edgeWeakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteConductance.weakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
