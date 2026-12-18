@@ -1,0 +1,4 @@
+3 2 0.998286
+4 2 1.622433
+4 3 1.091045
+fixed-b hierarchy scale checks passed
