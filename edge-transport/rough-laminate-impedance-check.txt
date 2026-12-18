@@ -1,0 +1,6 @@
+1/4 1/7 1/1000 normalized impedance 2672136/3028025
+1/4 1/7 1/2 normalized impedance 364/397
+1/4 1/7 3 normalized impedance 969/1022
+1/8 1/8 1/1000 normalized impedance 63/65
+1/8 1/8 1/2 normalized impedance 63/65
+1/8 1/8 3 normalized impedance 63/65
