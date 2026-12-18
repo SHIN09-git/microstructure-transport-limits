@@ -1,0 +1,3 @@
+common flux block energy 1927/660
+common gradient block energy 95/6
+both cases use two nonparallel jumps
