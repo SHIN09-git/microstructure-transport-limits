@@ -1,0 +1,2 @@
+exact adverse-sign calibration error checks passed
+logistic-posterior to chi-squared KL multiplier is <160
