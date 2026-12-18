@@ -1,0 +1,3 @@
+x change in low cut area -1/1523200 high-volume change divided by pi 7613/11375306342400
+y change in low cut area -1/1523200 high-volume change divided by pi 7613/11375306342400
+z change in low cut area -1/1523200 high-volume change divided by pi 7613/11375306342400
