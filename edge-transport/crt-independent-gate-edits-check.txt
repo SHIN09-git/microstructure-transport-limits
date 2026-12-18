@@ -1,0 +1,4 @@
+module moduli 7 17 marginal 1/17 nonconstant survivors 6
+module moduli 11 19 marginal 1/19 nonconstant survivors 10
+CRT cardinality (2, 3, 5, 7, 11) 2310
+CRT cardinality (2, 7, 11, 17, 19) 49742
