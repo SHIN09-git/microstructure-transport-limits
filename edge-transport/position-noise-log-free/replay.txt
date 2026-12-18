@@ -1,0 +1,16 @@
+=== exact ===
+m=1: geometric work sum 4, query exponent 2/5, bias <= target
+m=2: geometric work sum 16/9, query exponent 2/3, bias <= target
+local-failure moment and private cutoff conditional MSE: PASS
+heavy-tail return variance integrates through the third height moment: PASS
+conditional information under repeated latent bit reads: PASS
+=== bounded ===
+all finite prefix means, bad-strip second moment and private tail: PASS
+stable bias and worst-position strip variance at chosen cutoff: PASS
+identical nominal transcripts and distinct slab conductivities: PASS
+=== matched ===
+exact four-interface even/odd matrix and negative cross coupling: PASS
+signed x-conductivity phase derivative coefficient at pi/2: -0.16106555 times amplitude squared
+=== winding ===
+cross coupling strictly negative per nonzero mode and exponentially summable: PASS
+exact half-volume under congruent complementary edits: PASS

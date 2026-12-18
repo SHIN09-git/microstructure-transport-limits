@@ -1,0 +1,2 @@
+exact four-interface even/odd matrix and negative cross coupling: PASS
+signed x-conductivity phase derivative coefficient at pi/2: -0.16106555 times amplitude squared

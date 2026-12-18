@@ -1,0 +1,3 @@
+all finite prefix means, bad-strip second moment and private tail: PASS
+stable bias and worst-position strip variance at chosen cutoff: PASS
+identical nominal transcripts and distinct slab conductivities: PASS

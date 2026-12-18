@@ -1,0 +1,2 @@
+cross coupling strictly negative per nonzero mode and exponentially summable: PASS
+exact half-volume under congruent complementary edits: PASS

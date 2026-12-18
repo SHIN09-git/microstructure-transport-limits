@@ -1,0 +1,5 @@
+m=1: geometric work sum 4, query exponent 2/5, bias <= target
+m=2: geometric work sum 16/9, query exponent 2/3, bias <= target
+local-failure moment and private cutoff conditional MSE: PASS
+heavy-tail return variance integrates through the third height moment: PASS
+conditional information under repeated latent bit reads: PASS
