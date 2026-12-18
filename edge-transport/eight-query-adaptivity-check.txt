@@ -1,0 +1,4 @@
+all proper marginals vanish, orders 0 through 7
+noiseless TV: 16/2295
+TV with independent symmetric flips: 1048576/896484375
+TV with independent symmetric flips and reported erasures: 68719476736/350189208984375
