@@ -1,0 +1,2 @@
+Transverse other-cell disqualification: both local common distances <1/2-1.2*rho.
+Axial disqualification: common cap covers enlarged variable footprint and the low throat lies closer.

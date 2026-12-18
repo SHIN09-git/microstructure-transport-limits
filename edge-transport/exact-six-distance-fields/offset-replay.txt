@@ -1,0 +1,1 @@
+Exact rational checks: sphere-volume bracket; nominal >13 survives one-percent mapping distortion as >11.
