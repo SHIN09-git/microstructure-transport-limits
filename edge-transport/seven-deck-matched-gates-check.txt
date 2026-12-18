@@ -1,0 +1,4 @@
+sample 0 macro-cells 1080 selected branches 1080
+target sequence in one 6-cell axial cycle [(1, 1, 1, 1), (1, 1, -1, -1), (1, 1, 1, 1), (1, 1, -1, -1), (1, 1, 1, 1), (1, 1, -1, -1)]
+sample 1 macro-cells 1080 selected branches 0
+gate marginals and private mean-zero coefficients match
