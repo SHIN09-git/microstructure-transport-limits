@@ -1,0 +1,3 @@
+map derivative upper 27*tau < 3/10
+gamma squared lower 1050000000/5093
+independent full-tensor limiting lower ratio 7743225/687661 > 11
