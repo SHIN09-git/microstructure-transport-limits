@@ -1,0 +1,6 @@
+56 directed nonzero stage differences; minimum modular spacing 1/2048
+c 0 paired conditional all-high probability 1/1080
+c 1 paired conditional all-high probability 0
+p 3 exact conjunction Fourier bound 1/6
+p 5 exact conjunction Fourier bound 1/10
+exact total-variation multiplier on gate-stage volume 16/135
