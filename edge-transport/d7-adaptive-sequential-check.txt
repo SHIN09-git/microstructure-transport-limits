@@ -1,0 +1,4 @@
+8 fixed-positive-bound 64 screen barriers 11 18 union bound 3/64
+12 fixed-positive-bound 64 screen barriers 11 22 union bound 3/64
+16 fixed-positive-bound 64 screen barriers 11 26 union bound 3/64
+24 fixed-positive-bound 64 screen barriers 11 34 union bound 3/64
