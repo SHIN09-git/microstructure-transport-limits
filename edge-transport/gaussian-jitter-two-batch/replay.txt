@@ -1,0 +1,8 @@
+M=  8: summed soft diagnostic weights <48, all-address average <48/M^2
+M= 32: summed soft diagnostic weights <48, all-address average <48/M^2
+M=128: summed soft diagnostic weights <48, all-address average <48/M^2
+sigma/R=      1: stripe proxy    1.382e+07, gate proxy    1.000e+00
+sigma/R=     10: stripe proxy    1.151e+08, gate proxy    1.000e+04
+sigma/R=    100: stripe proxy    9.210e+08, gate proxy    1.000e+08
+sigma/R=   1000: stripe proxy    6.908e+09, gate proxy    1.000e+12
+All 81 exact blurred four-location checks remove two stripe means and the unknown baseline.
