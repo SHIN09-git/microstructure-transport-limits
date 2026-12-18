@@ -41,6 +41,8 @@ python -B transport/check.py
 
 This checks orbit counts, the exact six- and eight-point discrepancies and bound arithmetic. The [full replay](transport/REPRODUCE.md) additionally tests connectivity, the integer flow and cut certificates, perturbation supports, sparse reads and negative controls. The continuum arguments still require mathematical review.
 
+**Replaying the historical five-point or contrast-reversal examples?** These are partial mirrors: run the linked historical scripts in the [complete pinned source checkout](transport/REPRODUCE.md#historical-five-point-and-contrast-reversal-replays), not from this mirror. The M3 fast and full replay commands above are unchanged.
+
 ## Beyond this pair
 
 - [Exact observations and weak contrast](transport/EVIDENCE.md#exact-data): reconstruction, how much window size matters, and why the two- and three-dimensional exponents differ.
