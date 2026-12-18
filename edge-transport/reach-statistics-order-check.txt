@@ -1,0 +1,9 @@
+3 1/16 largest k under unit coupling budget 26214
+3 1/128 largest k under unit coupling budget 13421772
+3 1/1024 largest k under unit coupling budget 6871947673
+4 1/16 largest k under unit coupling budget 419430
+4 1/128 largest k under unit coupling budget 1717986918
+4 1/1024 largest k under unit coupling budget 7036874417766
+5 1/16 largest k under unit coupling budget 6710886
+5 1/128 largest k under unit coupling budget 219902325555
+5 1/1024 largest k under unit coupling budget 7205759403792793
