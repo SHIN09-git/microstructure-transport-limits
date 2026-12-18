@@ -1,0 +1,6 @@
+16 74 6 1.38629436
+64 314 6 2.07944154
+256 1274 6 2.77258872
+heavy-list bound 16 16 32
+heavy-list bound 64 64 128
+heavy-list bound 256 256 512
