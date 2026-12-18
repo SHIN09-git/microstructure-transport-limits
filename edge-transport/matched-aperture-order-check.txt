@@ -1,0 +1,4 @@
+1/3 common first moment increment 8/455 second 47176/2537535
+2/3 common first moment increment 8/455 second 47176/2537535
+common x area divided by pi 1/65536 1/262144
+common transverse low cut decrement 1/465920
