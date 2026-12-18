@@ -1,0 +1,5 @@
+0 exact laminate energy 2 shape weight -1
+1/4 exact laminate energy 29/16 shape weight -1/2
+1/2 exact laminate energy 7/4 shape weight 0
+3/4 exact laminate energy 29/16 shape weight 1/2
+1 exact laminate energy 2 shape weight 1
