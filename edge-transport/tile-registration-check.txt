@@ -1,0 +1,2 @@
+exact marker bounding box/core volumes 1/250 81/31250 and conditional valid core probability >3/5
+bracket overshoot/support inequalities and exclusive turn-count arithmetic passed
