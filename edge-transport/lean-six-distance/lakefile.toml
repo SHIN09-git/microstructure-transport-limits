@@ -1,0 +1,13 @@
+name = "sixDistance"
+defaultTargets = ["Words"]
+[[lean_lib]]
+name = "Core"
+[[lean_lib]]
+name = "Algebra"
+[[lean_lib]]
+name = "Shift"
+[[lean_lib]]
+name = "Joint"
+
+[[lean_lib]]
+name = "Words"

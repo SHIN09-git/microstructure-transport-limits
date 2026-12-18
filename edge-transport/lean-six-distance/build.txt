@@ -1,0 +1,41 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+ℹ [2/7] Replayed Core
+info: Core.lean:117:0: 'SixDistance.cancel_odd_roles' does not depend on any axioms
+info: Core.lean:118:0: 'SixDistance.local_shift_signs' does not depend on any axioms
+info: Core.lean:119:0: 'SixDistance.coset_cancel' depends on axioms: [propext, Quot.sound]
+info: Core.lean:120:0: 'SixDistance.translate_0_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:121:0: 'SixDistance.translate_0_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:122:0: 'SixDistance.translate_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:123:0: 'SixDistance.translate_1_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:124:0: 'SixDistance.translate_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:125:0: 'SixDistance.translate_2_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:126:0: 'SixDistance.equal_volume' does not depend on any axioms
+info: Core.lean:127:0: 'SixDistance.positive_witness_slices' does not depend on any axioms
+info: Core.lean:128:0: 'SixDistance.negative_witness_slices' does not depend on any axioms
+info: Core.lean:129:0: 'SixDistance.seventh_difference' does not depend on any axioms
+ℹ [3/7] Replayed Shift
+info: Shift.lean:133:0: 'SixDistance.Shift.offset_flip6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Shift.lean:134:0: 'SixDistance.Shift.offset_flip3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Shift.lean:135:0: 'SixDistance.Shift.role_coset' depends on axioms: [propext, Quot.sound]
+info: Shift.lean:136:0: 'SixDistance.Shift.bounded_role' depends on axioms: [propext, Quot.sound]
+info: Shift.lean:137:0: 'SixDistance.Shift.add_shift_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Shift.lean:138:0: 'SixDistance.Shift.label_flip6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Shift.lean:139:0: 'SixDistance.Shift.label_flip3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Shift.lean:140:0: 'SixDistance.Shift.site_flip6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Shift.lean:141:0: 'SixDistance.Shift.site_flip3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Shift.lean:142:0: 'SixDistance.Shift.address_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Shift.lean:143:0: 'SixDistance.Shift.move_assoc' depends on axioms: [propext, Quot.sound]
+ℹ [4/7] Replayed Algebra
+info: Algebra.lean:81:0: 'SixDistance.flip_product' depends on axioms: [propext]
+info: Algebra.lean:82:0: 'SixDistance.cancel_from_odd_pairing' depends on axioms: [propext, Quot.sound]
+info: Algebra.lean:83:0: 'SixDistance.neg_sum_zero' depends on axioms: [propext, Quot.sound]
+info: Algebra.lean:84:0: 'SixDistance.word_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/7] Replayed Joint
+info: Joint.lean:159:0: 'SixDistance.concrete_odd_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Joint.lean:160:0: 'SixDistance.concrete_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/7] Built Words (1.6s)
+info: Words.lean:174:0: 'SixDistance.exact_word_counts_through_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Words.lean:175:0: 'SixDistance.same_word_on_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (7 jobs).
+'SixDistance.exact_word_counts_through_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixDistance.same_word_on_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
