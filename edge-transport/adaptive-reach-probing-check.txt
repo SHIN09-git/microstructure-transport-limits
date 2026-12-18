@@ -1,0 +1,8 @@
+512 queried 262144 unresolved 28672 whole-grid cumulative ratio 1.0
+1024 queried 114688 unresolved 57344 whole-grid cumulative ratio 0.359375
+2048 queried 229376 unresolved 114688 whole-grid cumulative ratio 0.14453125
+4096 queried 458752 unresolved 229376 whole-grid cumulative ratio 0.0634765625
+8192 queried 917504 unresolved 458752 whole-grid cumulative ratio 0.029541015625
+16384 queried 1835008 unresolved 917504 whole-grid cumulative ratio 0.01422119140625
+final high fractions 2041/4096 2055/4096
+x and y model interval factors, rounded display 1.0068593688897585 1.0068593688897585
