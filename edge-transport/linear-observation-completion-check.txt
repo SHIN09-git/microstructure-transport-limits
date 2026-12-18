@@ -1,0 +1,3 @@
+Fourier datum: 1/2 1/8
+Reuss: 2/101 certified lower: 333001/16321600
+Voigt: 101/200 certified upper: 313399/640000
