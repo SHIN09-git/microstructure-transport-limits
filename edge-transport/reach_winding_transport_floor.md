@@ -1,5 +1,5 @@
 # A universal winding conductivity floor from positive interface reach
-Research draft, not peer reviewed. In a unit cubic periodic continuum cell, a positive minimum geometric nearest-point radius of its smooth interface limits how small the conductivity can be from a phase known to wind. No corresponding sharpness theorem is claimed here. Reference prior comparisons in this project: [true winding area floors](geometric-cut-lower-bound.md), which condition instead on measured separating areas, and [explicit smooth phase pairs](explicit-reach-complement.md), which certify a particular normalized reach. This report is an elementary geometric sufficient bound and not a manufacturing criterion.
+Research draft, not peer reviewed. In a unit cubic periodic continuum cell, a positive minimum geometric nearest-point radius of its smooth interface limits how small the conductivity can be from a phase known to wind. No corresponding sharpness theorem is claimed here. This bound does not use a measured separating area. The [explicit smooth phase pairs](explicit-reach-complement.md) give a separate example with certified normalized reach. This report is an elementary geometric sufficient bound and not a manufacturing criterion.
 
 ## Statement
 
