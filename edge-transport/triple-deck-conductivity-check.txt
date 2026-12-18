@@ -1,0 +1,4 @@
+exact order-three deck 1728 nonzero offsets 507
+order-four witness (2, 10, 13) 2 1
+rigorous chain enclosing integer intervals 10596628 10596629 9636362 9636363
+positive perturbed-kernel chain gap exceeds 39000
