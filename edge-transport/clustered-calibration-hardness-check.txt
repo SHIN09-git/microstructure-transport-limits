@@ -1,0 +1,3 @@
+fixed calibration (2, 4, 10) cluster h 1/1000 actual layer count 13 Brouwer radius 13/2500000000000000 max adjustment 5.77509818321e-11
+uniform nominal X difference bound 9.76327573252e-08 actual continuum full-tensor uniform bound 9.80947703799e-07
+at target contrast 100000000 pure A region 0.0593431239566 lower ratio Cartesian x 5922.46746073
