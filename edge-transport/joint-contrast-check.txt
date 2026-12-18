@@ -1,0 +1,6 @@
+N=   9 gamma= 3 rank relative energy<=1/N, aligned extra gamma^2/N^2=1/N
+N=  25 gamma= 5 rank relative energy<=1/N, aligned extra gamma^2/N^2=1/N
+N=  81 gamma= 9 rank relative energy<=1/N, aligned extra gamma^2/N^2=1/N
+N= 289 gamma=17 rank relative energy<=1/N, aligned extra gamma^2/N^2=1/N
+N=1089 gamma=33 rank relative energy<=1/N, aligned extra gamma^2/N^2=1/N
+scaling arithmetic only: segmented capacity and continuum variational bounds remain analytic
