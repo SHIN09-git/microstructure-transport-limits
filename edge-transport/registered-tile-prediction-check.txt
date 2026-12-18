@@ -1,0 +1,5 @@
+N= 3: exact apex transverse squared clearance >=1/4 opposite configuration
+N= 5: exact apex transverse squared clearance >=1/4 opposite configuration
+N=11: exact apex transverse squared clearance >=1/4 opposite configuration
+N=33: exact apex transverse squared clearance >=1/4 opposite configuration
+Bernoulli chi-squared/KL bound factor 128 and protected probe distance passed
