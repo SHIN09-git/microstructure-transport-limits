@@ -6,6 +6,15 @@ Two periodic cells differ at **24 of 16,777,216 voxels**. Both phases percolate 
 
 This is a bound for a mathematical model of two-phase conduction, not a laboratory measurement. The research drafts and reproducible checks are open for scrutiny.
 
+## Selected research extensions / 后续研究索引
+
+- [导电接触的三种量级 / Contact scales](https://github.com/SHIN09-git/microstructure-transport-limits/blob/be51c60f2d5925117b033524a511c0e4bbf22344/edge-transport/README.md)：区分面、棱、点接触；适用固定周期几何。
+- [局部门结构与数字切割 / Local gates](https://github.com/SHIN09-git/microstructure-transport-limits/blob/2204260be8c498fb1db177cc2c557ebc7f56ead6/edge-transport/local-gate-topology.md)：数字不加权切割不等于连续最小面积割。
+- [匹配真实面积割 / Geometric cuts](https://github.com/SHIN09-git/microstructure-transport-limits/blob/078ffeac65e1b61774c65f6cd3100418780dcdfe/edge-transport/geometric-cut-topology.md)：同体积分数和匹配面积割的连续反例，有独立的导电率界。
+- [立方对称面积割 / Cubic geometric cuts](https://github.com/SHIN09-git/microstructure-transport-limits/blob/be51c60f2d5925117b033524a511c0e4bbf22344/edge-transport/cubic-geometric-cut.md)：立方对称版本；不能与数字切割例的倍率互换。
+
+These are model results at fixed public snapshots, not measured fabrication tolerances. The linked proofs and checks have their own assumptions and commands.
+
 ## Five openings, two ways to carry current
 
 Look at one seam in the 256³ cells. Each has five high-conductivity openings: a common central one and four others. In A those four openings join channels that widen immediately. In B they join long, thin wires. Counting how many connections must be cut says nothing about how long a channel stays narrow.
