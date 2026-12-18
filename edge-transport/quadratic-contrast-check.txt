@@ -1,0 +1,3 @@
+exact normalization: eta=lambda*h^2/G^2; m h^2/G and m N^2 ell
+exact limiting protected margin: 3275/313
+proof estimates are analytic and no finite threshold is certified
