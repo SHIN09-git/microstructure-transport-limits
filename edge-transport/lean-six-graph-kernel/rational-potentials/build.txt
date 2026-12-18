@@ -1,0 +1,66 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+info: sixGraphRational: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [3/14] Replayed Core
+info: Core.lean:117:0: 'SixDistance.cancel_odd_roles' does not depend on any axioms
+info: Core.lean:118:0: 'SixDistance.local_shift_signs' does not depend on any axioms
+info: Core.lean:119:0: 'SixDistance.coset_cancel' depends on axioms: [propext, Quot.sound]
+info: Core.lean:120:0: 'SixDistance.translate_0_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:121:0: 'SixDistance.translate_0_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:122:0: 'SixDistance.translate_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:123:0: 'SixDistance.translate_1_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:124:0: 'SixDistance.translate_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:125:0: 'SixDistance.translate_2_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Core.lean:126:0: 'SixDistance.equal_volume' does not depend on any axioms
+info: Core.lean:127:0: 'SixDistance.positive_witness_slices' does not depend on any axioms
+info: Core.lean:128:0: 'SixDistance.negative_witness_slices' does not depend on any axioms
+info: Core.lean:129:0: 'SixDistance.seventh_difference' does not depend on any axioms
+ℹ [6/14] Replayed Blocks
+info: Blocks.lean:219:0: 'SixDistance.checked0' depends on axioms: [propext, Quot.sound]
+info: Blocks.lean:225:0: 'SixDistance.margins0' depends on axioms: [propext, Quot.sound]
+info: Blocks.lean:424:0: 'SixDistance.checked1' depends on axioms: [propext, Quot.sound]
+info: Blocks.lean:430:0: 'SixDistance.margins1' depends on axioms: [propext, Quot.sound]
+ℹ [7/14] Replayed GraphDuality
+info: GraphDuality.lean:207:0: 'FiniteConductance.ringPrimalWitness' does not depend on any axioms
+info: GraphDuality.lean:208:0: 'FiniteConductance.ringDualWitness' does not depend on any axioms
+info: GraphDuality.lean:209:0: 'FiniteConductance.ringOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphDuality.lean:210:0: 'FiniteConductance.periodicCancellation' depends on axioms: [propext, Quot.sound]
+info: GraphDuality.lean:211:0: 'FiniteConductance.edgeWeakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphDuality.lean:212:0: 'FiniteConductance.weakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/14] Replayed Topology
+info: Topology.lean:81:0: 'SixDistance.divRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/14] Replayed Bridge
+info: Bridge.lean:97:0: 'SixDistance.supportedLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge.lean:98:0: 'SixDistance.supportedUpper' depends on axioms: [propext, Quot.sound]
+ℹ [10/14] Replayed Harmonic
+info: Harmonic.lean:49:0: 'SixDistance.harmonicLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Harmonic.lean:50:0: 'SixDistance.harmonicUpper' depends on axioms: [propext, Quot.sound]
+ℹ [11/14] Replayed EndToEnd
+info: EndToEnd.lean:60:0: 'SixDistance.strictAxis12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EndToEnd.lean:61:0: 'SixDistance.strictPlane12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EndToEnd.lean:62:0: 'SixDistance.strictAxis60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EndToEnd.lean:63:0: 'SixDistance.strictPlane60' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/14] Built RationalScale (1.4s)
+info: RationalScale.lean:70:0: 'FiniteConductance.rescaledWeakDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RationalScale.lean:71:0: 'FiniteConductance.rescalePrimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RationalScale.lean:226:0: 'SixDistance.rationalAxis12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RationalScale.lean:241:0: 'SixDistance.rationalAxis60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RationalScale.lean:256:0: 'SixDistance.rationalPlane12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RationalScale.lean:271:0: 'SixDistance.rationalPlane60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RationalScale.lean:272:0: 'SixDistance.clearRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RationalScale.lean:273:0: 'SixDistance.scaledLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RationalScale.lean:274:0: 'SixDistance.scaledUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/14] Built RatSemantics (798ms)
+info: RatSemantics.lean:131:0: 'SixDistance.physicalAxis12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RatSemantics.lean:132:0: 'SixDistance.physicalAxis60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RatSemantics.lean:150:0: 'SixDistance.physicalPlane12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RatSemantics.lean:151:0: 'SixDistance.physicalPlane60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RatSemantics.lean:152:0: 'SixDistance.physicalA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RatSemantics.lean:153:0: 'SixDistance.physicalB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (14 jobs).
+'SixDistance.physicalAxis12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixDistance.physicalAxis60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixDistance.physicalPlane12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixDistance.physicalPlane60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixDistance.physicalA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixDistance.physicalB' depends on axioms: [propext, Classical.choice, Quot.sound]

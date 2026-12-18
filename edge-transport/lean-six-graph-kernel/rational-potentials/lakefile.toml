@@ -1,0 +1,12 @@
+name = "sixGraphRational"
+defaultTargets = ["RatSemantics"]
+
+[[require]]
+name = "sixGraphKernel"
+path = ".."
+
+[[lean_lib]]
+name = "RationalScale"
+
+[[lean_lib]]
+name = "RatSemantics"
