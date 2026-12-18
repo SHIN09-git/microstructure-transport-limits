@@ -1,0 +1,6 @@
+N= 3 exact normalized capacity factor, volume density, endpoint error and plate-energy scale passed
+N= 5 exact normalized capacity factor, volume density, endpoint error and plate-energy scale passed
+N= 9 exact normalized capacity factor, volume density, endpoint error and plate-energy scale passed
+N=17 exact normalized capacity factor, volume density, endpoint error and plate-energy scale passed
+N=33 exact normalized capacity factor, volume density, endpoint error and plate-energy scale passed
+strict radial ratio and D8 arithmetic passed; geometry and limits are not simulated
