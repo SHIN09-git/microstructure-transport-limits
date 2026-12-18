@@ -1,0 +1,11 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+info: d7Grid: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [2/3] Built Grid (526ms)
+info: Grid.lean:23:0: 'D7Grid.exact_query_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Grid.lean:24:0: 'D7Grid.onStripe' depends on axioms: [propext, Quot.sound]
+info: Grid.lean:25:0: 'D7Grid.offStripe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+'D7Grid.exact_query_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D7Grid.onStripe' depends on axioms: [propext, Quot.sound]
+'D7Grid.offStripe' depends on axioms: [propext, Classical.choice, Quot.sound]

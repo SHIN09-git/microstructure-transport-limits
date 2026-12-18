@@ -1,0 +1,5 @@
+name = "d7Grid"
+defaultTargets = ["Grid"]
+
+[[lean_lib]]
+name = "Grid"
