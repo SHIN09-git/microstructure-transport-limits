@@ -1,0 +1,6 @@
+1 3 1/10000 three steps per line
+2 5 1/40000 three steps per line
+3 9 1/160000 three steps per line
+4 17 1/640000 three steps per line
+5 33 1/2560000 three steps per line
+6 65 1/10240000 three steps per line
