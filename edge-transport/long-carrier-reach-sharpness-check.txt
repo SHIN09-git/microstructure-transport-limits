@@ -1,0 +1,7 @@
+odd grid 3 lanes 9 h 1/6 net winding (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) minimum raw-length times h^2 1/8
+odd grid 9 lanes 81 h 1/18 net winding (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) minimum raw-length times h^2 1/8
+odd grid 19 lanes 361 h 1/38 net winding (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) minimum raw-length times h^2 1/8
+odd grid 41 lanes 1681 h 1/82 net winding (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) minimum raw-length times h^2 1/8
+odd grid 101 lanes 10201 h 1/202 net winding (Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)) minimum raw-length times h^2 1/8
+scaled tube 1/100000 centerline reach lower scaled 1/2000 short arc scaled upper 3/250
+matching high-contrast regime: high-phase voltage energy upper order h^4, low upper η/h^2, choose η≤const*h^6
