@@ -1,0 +1,3 @@
+three disjoint supporting rectangles, outside off-axis inspection planes
+anchor-mean scaling, negligible baseline, tensor addition, radius and D8 arithmetic passed
+checker concerns bookkeeping and algebra only, not the geometric/variational proof
