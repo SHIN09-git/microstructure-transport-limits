@@ -1,0 +1,3 @@
+Schwarz P: unseen squared wave number >= 41; k/L^2 < 0.006109
+Schwarz D: unseen squared wave number >= 83; k/L^2 < 0.002173
+Half of original printed P/G/D bounds: 0.0060985 / 0.0032937 / 0.00216635
