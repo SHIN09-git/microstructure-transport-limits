@@ -1,0 +1,7 @@
+2 low square coordinates 9 weighted sum 4.33333333
+4 low square coordinates 49 weighted sum 8.82033873
+8 low square coordinates 225 weighted sum 13.428572
+16 low square coordinates 961 weighted sum 17.94948955
+32 low square coordinates 3969 weighted sum 22.39576449
+64 low square coordinates 16129 weighted sum 26.79832932
+exact truncation exponent 3; componentwise noise has a square-root-log upper factor
