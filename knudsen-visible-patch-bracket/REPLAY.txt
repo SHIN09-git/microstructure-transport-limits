@@ -1,0 +1,3 @@
+oriented kernel deficit <= 180612*S*h; energy gap < 100000*S*h
+four-patch sphere normalized capacity 1/15, exact one-flight observable mean 2/15
+10000 independent flights at 95 percent: one-sided scalar mean margin < 0.0123
