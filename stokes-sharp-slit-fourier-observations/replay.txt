@@ -1,0 +1,8 @@
+adapted Rellich principal coefficient, both walls: 1/2
+flat noise ambiguity gap coefficient at least: 9/256
+2 order-only exact-band / normalization: 1/8
+4 order-only exact-band / normalization: 1/64
+8 order-only exact-band / normalization: 1/512
+16 order-only exact-band / normalization: 1/4096
+32 order-only exact-band / normalization: 1/32768
+constants checked; exact-band upper and lower exponents both 3
