@@ -1,0 +1,8 @@
+rows: 44837 distinct diameter/area-proxy levels: 23
+max recorded |(d/H) S/V - 1/75| < 5e-17 per micrometer
+PS_B formula agreement < 1e-13; plateau rows: 14497
+L/H*sin(theta) in (.0282,.4839), one side of the fold
+35557 43978 density-weighted proxy deviation percent 37.42563950
+10723 11017 density-weighted proxy deviation percent 20.71778140
+224 635 density-weighted proxy deviation percent 21.14825581
+crossed-vs-disjoint equal-volume true area difference = -16*r^2/3
