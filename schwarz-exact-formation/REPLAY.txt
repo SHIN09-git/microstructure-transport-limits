@@ -1,0 +1,68 @@
+--- exact constants and analytic remainder ---
+Branch anchors certified against integrator binary64 constants
+Exact rational sign brackets all nodes and positive/normalized enclosed weights
+Maximum node width 3.3087224502121105e-30
+Maximum weight width 4.250166068245032e-23
+positive-node seeds [69739, 207860, 341936, 469356, 587640, 694487, 787817, 865813, 926957, 970060, 994295]
+Verified actual integrator node/weight constants
+elementary tube and analytic cubature slack: 7.155119386532671e-09 for 22-node GL ×128 panels per coordinate
+larger D analytic quadrature bound 2.8620477546130684e-08
+Machin alternating brackets and binary64 pi-radius certified
+--- exact P geometry Fourier enclosure ---
+max radii xi normals trig [2.035838975324539e-12, 5.839188696469258e-12, 6.072807757632632e-09] integral explicit bound 8.806086490361191e-07
+Max centre shift 5.122382457783958e-08 with rounding bound 8.806086490361191e-07
+(1, 0, 0) 0.166974387024
+(1, 1, 1) -0.060540540809
+(2, 1, 0) -0.014701343581
+(2, 2, 1) 0.018660748776
+(3, 0, 0) -0.018424351745
+(3, 1, 1) 0.015821549988
+(3, 2, 0) -0.006325940649
+(3, 2, 2) -0.012850390923
+(3, 3, 1) -0.002522393196
+(3, 3, 3) 0.009585175451
+(4, 1, 0) 0.002031600359
+(4, 2, 1) -0.004676576327
+(4, 3, 0) 0.006567015094
+(4, 3, 2) 0.005870204550
+(4, 4, 1) -0.003190179692
+(5, 0, 0) 0.006169559247
+(5, 1, 1) -0.005910875360
+(5, 2, 0) 0.004458001365
+(5, 2, 2) 0.005516641703
+(5, 3, 1) -0.001815714383
+(6, 1, 0) -0.000546967048
+(6, 2, 1) 0.001479345281
+--- exact D geometry Fourier enclosure ---
+max radii xi normals trig [2.035838975324539e-12, 2.4819905496595036e-12, 3.368772312741295e-09] integral explicit bound 2.137770271518746e-06
+Max centre shift 4.763215717142576e-09 with rounding bound 2.137770271518746e-06
+(1, 3, 5) 0.002723525884
+(1, 3, 3) -0.018242239986
+(1, 1, 3) -0.013257597274
+(1, 1, 5) 0.007966336315
+(1, 1, 1) 0.107822327363
+(3, 3, 5) 0.006951224037
+(3, 3, 3) 0.015551985382
+(1, 3, 7) -0.004399092780
+(1, 1, 7) -0.003206202503
+(3, 3, 7) 0.001219499376
+(1, 5, 5) 0.006616599220
+(1, 5, 7) -0.000866064763
+(3, 5, 5) -0.006978944299
+(3, 5, 7) -0.002588606541
+(1, 7, 7) -0.003296773883
+(3, 7, 7) 0.003525711478
+(5, 7, 7) 0.003821811035
+(5, 5, 7) 0.003902333419
+(5, 5, 5) -0.006483667859
+(7, 7, 7) -0.003680906169
+--- exact rational P trial ---
+Expected independently certified Fourier input bounds: 22 each error <= 1/500000
+Exact rational consequences from certified Fourier inputs: E0 upper 4151599554933361/12500000000000000 F lower 3.010887691503436
+Finite contrast eta: 1/10000 strict Eq.30 deficit > 0.0011729885349638536
+normalized spectral variance > 6.7e-6
+--- exact rational D trial ---
+Exact rational E0 upper from certified Fourier inputs 5204763469297539/15625000000000000 F lower 3.0020576520279083 uniform Fourier radius 1/400000
+eta 1/10000 gap 0.00016418299369427492 variance bound 9.855906490900054e-08
+eta 1/5000 gap 9.988135976344605e-05 variance bound 1.1997755649690152e-07
+normalized spectral variance > 1.19e-7
