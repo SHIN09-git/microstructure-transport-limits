@@ -1,0 +1,5 @@
+exact rational geometry: 12 wall patches; all neighboring chords interior and n dot d >= w/2
+exact orientation counts: 32 of 64 wide for each axis in each pore
+opaque-core slope budget: 8/3 < required transverse separation 14
+strong conductance times pi*N >= 1/14123288431433875456
+weak coefficient <150000; r=1e-10 yields transmission ratio greater than 100000 for every N
