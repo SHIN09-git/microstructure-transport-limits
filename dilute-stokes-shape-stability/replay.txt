@@ -1,0 +1,3 @@
+exact flat-slab torsion and rank-two trace constants
+strict embedded-pipe R lower: π^4/67108864; dilute sphere coefficient follows 2/(3*4πr)
+corridor and Fraenkel-stability exponents consistent; not a PDE proof replay
