@@ -1,0 +1,3 @@
+concentration: surplus / gap exponents 1/6 1/3 1/9
+volume deficit: exceptions / transport / cutoff exponents 2/3 1/6 1/3
+transverse normalized rate exponent 1/3
