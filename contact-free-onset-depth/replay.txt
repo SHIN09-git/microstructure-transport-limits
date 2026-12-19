@@ -1,0 +1,5 @@
+k 4 depth 0.124676 onset exponent 1.027138
+k 8 depth 0.121088 onset exponent 1.129905
+k 12 depth 0.120263 onset exponent 1.173395
+k 16 depth 0.120073 onset exponent 1.188049
+double-grid reproducibility only, not the proof or an experimental estimate
