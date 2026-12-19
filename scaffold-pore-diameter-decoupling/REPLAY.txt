@@ -1,0 +1,3 @@
+ballast volumes match exactly; unroughened A wall area smaller
+protected ball radius 0.44 in A; B excludes radius >0.26
+diameter ratio at least 22/13; stem and fluid tensor error exponents 5 and 1/6
