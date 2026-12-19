@@ -1,0 +1,2 @@
+constant spherical kernel: exact cap/area = a*b/(a+b), transmission = b/(a+b)
+offset crossing Taylor check: depth <= -3*epsilon at the test time
