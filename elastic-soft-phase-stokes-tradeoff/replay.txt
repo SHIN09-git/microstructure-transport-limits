@@ -1,0 +1,4 @@
+two-phase example q_HS: 29/15 p_* in soft phase: 7/15
+small-k required q gap coefficient / pi^2: 192/325
+void-limit cubic coefficient / pi^2: 3
+both one-contrast degeneracies are algebraically consistent
