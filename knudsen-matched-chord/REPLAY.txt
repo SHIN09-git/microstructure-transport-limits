@@ -1,0 +1,4 @@
+each coordinate: 4 wide plus 4 narrow bonds, inlet area 1
+strong lower times pi*N = 1/24576000000
+weak upper coefficient less than 3000
+r=1e-6: exact certified ratio exceeds 4000 for any N >= 1
