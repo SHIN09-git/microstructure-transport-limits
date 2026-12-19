@@ -1,0 +1,11 @@
+0.000  8pi*k_xy/V_xy^2=0.250000000  8pi*k_iso/V^2=0.111111111
+0.025  8pi*k_xy/V_xy^2=0.245463343  8pi*k_iso/V^2=0.109760775
+0.050  8pi*k_xy/V_xy^2=0.241035792  8pi*k_iso/V^2=0.108430902
+0.100  8pi*k_xy/V_xy^2=0.232495083  8pi*k_iso/V^2=0.105831116
+0.150  8pi*k_xy/V_xy^2=0.224353157  8pi*k_iso/V^2=0.103308960
+0.200  8pi*k_xy/V_xy^2=0.216587007  8pi*k_iso/V^2=0.100861748
+single-node exact isotropic: 0.111111111
+multi-node universal upper: 0.19245009
+K4 check: every triangle shares two edges with the first Hamiltonian; only even Hamiltonian cycles avoid the parity test individually
+index-two regular lattice tetrahedron: 0.096225045
+regular-tetrahedron denominator squared: 10.392304845
