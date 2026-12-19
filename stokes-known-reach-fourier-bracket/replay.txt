@@ -1,0 +1,4 @@
+8th-order sinc normalizer: 151/315
+plane slope > 1/32; tangent error coefficient < 1136.0119047619048
+example h 2.9802322387695312e-08 error budget E 2.273736779843309e-13 offset delta 1.0913936429948756e-09
+example M is order 2^84, not an instrument design
