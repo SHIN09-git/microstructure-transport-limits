@@ -1,0 +1,14 @@
+1 bump cells 13 cutoff 1/144 Lipschitz-class profile separation 1/65
+2 bump cells 25 cutoff 1/96 Lipschitz-class profile separation 1/125
+4 bump cells 49 cutoff 5/288 Lipschitz-class profile separation 1/245
+8 bump cells 97 cutoff 1/32 Lipschitz-class profile separation 1/485
+16 bump cells 193 cutoff 17/288 Lipschitz-class profile separation 1/965
+32 bump cells 385 cutoff 11/96 Lipschitz-class profile separation 1/1925
+64 bump cells 769 cutoff 65/288 Lipschitz-class profile separation 1/3845
+topological matching dimension 4*bands*order and exponential-branch constants checked
+1 all-temporal polynomial constraints 8 Lipschitz-class separation 1/45
+2 all-temporal polynomial constraints 20 Lipschitz-class separation 1/105
+4 all-temporal polynomial constraints 56 Lipschitz-class separation 1/285
+8 all-temporal polynomial constraints 176 Lipschitz-class separation 1/885
+16 all-temporal polynomial constraints 608 Lipschitz-class separation 1/3045
+32 all-temporal polynomial constraints 2240 Lipschitz-class separation 1/11205
