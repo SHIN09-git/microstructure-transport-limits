@@ -1,0 +1,2 @@
+normalized formula, rational tangent grid, and two-level example PASS
+profile-only upper / equal-volume circle upper = 9/20
