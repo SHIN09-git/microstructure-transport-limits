@@ -1,0 +1,7 @@
+rows and strict sign groups: 44837 2627 32956
+common normalization 10/29; max absolute decimal residual < 4e-15
+(0, 3, 4) optimum percent 6.8851887920 exact 3430604453992/49825858921833 pairs [(26068, 22286)] first-coordinate candidates 1160155
+(0, 3, 4, 5, 6, 11, 12) optimum percent 19.3802816901 exact 344/1775 pairs [(2996, 3319)] first-coordinate candidates 3506640
+Table 4 PS_B deviation percent 12.0579493200
+Table 4 G deviation percent 0.4625829534
+Table 4 matching average, including equal connectivity and excluding density and k 9.2577509546
