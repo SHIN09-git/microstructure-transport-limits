@@ -1,0 +1,5 @@
+wrapped cylinder exact k 0.0031808625617596657
+cylinder compliance lower 1.7212457167143977
+cylinder compliance trial upper 1.992378920624412
+cubic phi=1/2, Gs=1, gap=0.1; direct k upper 0.0028144773233982714
+same example; two-step diffusion comparison 0.005628954646796543
