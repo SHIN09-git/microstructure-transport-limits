@@ -1,0 +1,3 @@
+exact zero integral of reciprocal-speed perturbation
+off-window matching and fixed-prior count checked
+PASS
