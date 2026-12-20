@@ -1,0 +1,1 @@
+exact covariance compatibility, endpoint choices and impossible innovation: PASS
