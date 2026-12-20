@@ -1,0 +1,3 @@
+16 complex full-model / reduced-form checks: all four contacts positive, exact alias
+chemical capacities 1/4 vs 4/25, feasible conductivity fraction [4/29,25/29]
+recovered invariant polynomial identity: PASS
