@@ -1,0 +1,2 @@
+Exact isotropic Lamé response matrix: PASS
+Exact angular Schur complement and crossover optimization: PASS
