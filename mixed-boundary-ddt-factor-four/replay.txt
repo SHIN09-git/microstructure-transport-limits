@@ -1,0 +1,3 @@
+Exact hyperbolic double-angle: PASS
+Exact positive equal-mass decompositions: PASS
+Dilation cutoff and inverse telescope: PASS
