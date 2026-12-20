@@ -1,0 +1,3 @@
+parent pixel chart uses fixed patch side 1/152 of period
+all fractional-start bins meet no more than 16 consecutive parent pixels
+published planar transfer constants: 2629/304086 114235/2016
