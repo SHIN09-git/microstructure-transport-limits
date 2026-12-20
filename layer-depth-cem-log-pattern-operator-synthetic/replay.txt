@@ -1,0 +1,4 @@
+48 angular points/cell: full-vector reconstruction improves the Fourier-block operator and contact RMS
+80 angular points/cell: full-vector reconstruction improves the Fourier-block operator and contact RMS
+independent angular refinements agree within 1.2% in corrected block error
+PASS
