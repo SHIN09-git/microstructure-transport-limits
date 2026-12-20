@@ -1,0 +1,5 @@
+normalized axial fits force mismatch > 0.485 (nominal terminals)
+even plus/minus 10 percent terminal flexibility forces mismatch > 0.4845
+rounded table work 1.0202078 versus 2.4196212 N/mm
+a memoryless potential matching both would need peak transverse arc traction > 0.295 MPa
+PASS
