@@ -1,0 +1,4 @@
+e^u 2 hidden eigenvalue shift 13/28 fourth prefactor 16/91
+e^u 3 hidden eigenvalue shift 11/39 fourth prefactor 18/143
+e^u 7 hidden eigenvalue shift 13/133 fourth prefactor 98/2223
+exact detailed balance and electrically hidden edge verified
