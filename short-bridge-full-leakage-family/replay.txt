@@ -1,0 +1,2 @@
+equal area-normal weights: 36/125 36/125
+tangential springs: 28985/205988 28985/205988 versus 935/5894 155/1226
