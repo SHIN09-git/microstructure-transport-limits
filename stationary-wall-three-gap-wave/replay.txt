@@ -1,0 +1,4 @@
+equal gaps omega=  1: K=0.99999077+0.00744000i
+equal gaps omega= 30: K=0.99169794+0.22307646i
+equal gaps omega=100: K=0.90786557+0.73942611i
+nonuniform gaps: finite-tone identity and inferred DC slope 93000 within .001: PASS
