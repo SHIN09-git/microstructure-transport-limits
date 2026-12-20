@@ -1,0 +1,2 @@
+high central-rate power, admissible angular offsets, exact survivor coefficients
+PASS
