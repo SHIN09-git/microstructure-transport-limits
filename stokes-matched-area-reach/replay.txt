@@ -1,0 +1,7 @@
+reference weak bounds 1e-05 0.01 0.02
+filler leading area brackets 0.00125 0.04
+filler leading volume high 1.333333333e-07
+4 spectral ratio order 268435456 isotropic ratio order 4096
+8 spectral ratio order 4398046511104 isotropic ratio order 262144
+16 spectral ratio order 72057594037927936 isotropic ratio order 16777216
+arithmetic illustration only; exact equality is from the continuous parameter argument
