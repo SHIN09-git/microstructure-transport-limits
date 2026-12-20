@@ -1,0 +1,1 @@
+exact energy-curvature identities and normalized rate transform: PASS
