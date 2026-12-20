@@ -1,0 +1,4 @@
+lo optimized outward continuum certificate .0700657 .0763583
+mid optimized outward continuum certificate .1132194 .1185513
+hi optimized outward continuum certificate .1542918 .1626658
+PASS
