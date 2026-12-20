@@ -1,0 +1,1 @@
+uniform polynomial filter leakage and exact Legendre norm bounds checked
