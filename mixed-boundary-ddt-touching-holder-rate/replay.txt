@@ -1,0 +1,2 @@
+50 orthogonal-degree and exact half-mass checks: PASS
+Exact two-scale trace cancellation: PASS
