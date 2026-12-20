@@ -1,0 +1,4 @@
+dyadic exponent 4 normalized concentration scale 0.02601733
+dyadic exponent 6 normalized concentration scale 0.00398307
+dyadic exponent 8 normalized concentration scale 0.00057491
+dyadic exponent 10 normalized concentration scale 0.00008035
