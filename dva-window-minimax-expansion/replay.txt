@@ -1,0 +1,2 @@
+exact Jacobian determinants 10 -9
+both illustrative lower-jet level sets admit a nonzero electrode-slope tangent
