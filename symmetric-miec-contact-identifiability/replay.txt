@@ -1,0 +1,2 @@
+exact one-spectrum invariants and two-thickness slope verified
+two different ionic fractions and diffusivities: same resistive response for every length
