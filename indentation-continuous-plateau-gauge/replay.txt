@@ -1,0 +1,4 @@
+density mass = 1/30 ; zero-mean variation first moment = 1/840
+matched endpoint Poisson ratio = 1/4
+provable lower bound on upper-bank bulk-to-normal imaginary ratio = 2573/5000
+PASS
