@@ -1,0 +1,2 @@
+constant-coefficient cutoff: pi^2/2
+terminal critical adjacent exchange scale: fifth power
