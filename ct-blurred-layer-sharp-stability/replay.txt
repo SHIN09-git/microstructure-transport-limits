@@ -1,0 +1,8 @@
+fixed contrast 1.0 0.4 amplitude coefficient 0.01
+4 P1 nodes lower/higher 9600 12288 rough deficit ratio rounded ppm 996897 same-orientation difference ratio rounded ppm 996528 Gaussian first vertical factor ratio rounded ppm 999999
+8 P1 nodes lower/higher 12288 14976 rough deficit ratio rounded ppm 996943 same-orientation difference ratio rounded ppm 996851 Gaussian first vertical factor ratio rounded ppm 1000000
+16 P1 nodes lower/higher 14976 17664 rough deficit ratio rounded ppm 996955 same-orientation difference ratio rounded ppm 996932 Gaussian first vertical factor ratio rounded ppm 1000000
+32 P1 nodes lower/higher 17664 20352 rough deficit ratio rounded ppm 996958 same-orientation difference ratio rounded ppm 996952 Gaussian first vertical factor ratio rounded ppm 1000000
+64 P1 nodes lower/higher 20352 23424 rough deficit ratio rounded ppm 996958 same-orientation difference ratio rounded ppm 996957 Gaussian first vertical factor ratio rounded ppm 1000000
+128 P1 nodes lower/higher 23424 26112 rough deficit ratio rounded ppm 996958 same-orientation difference ratio rounded ppm 996958 Gaussian first vertical factor ratio rounded ppm 1000000
+PASS
