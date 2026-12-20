@@ -1,0 +1,2 @@
+20 exact-geometry comparisons (two flat slabs and two spheres): PASS
+relative finite-z asymptote bound for curved sphere: PASS
