@@ -1,0 +1,1 @@
+exact semicircle and Dirichlet-mean transform coefficient checks: PASS
