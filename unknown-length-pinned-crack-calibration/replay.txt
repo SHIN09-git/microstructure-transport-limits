@@ -1,0 +1,3 @@
+Riccati elimination, exact rational checks: 324
+Second-scan multiplier monotonicity, exact checks: 108
+PASS
