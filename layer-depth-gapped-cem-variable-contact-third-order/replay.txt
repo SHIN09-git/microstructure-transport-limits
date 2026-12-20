@@ -1,0 +1,7 @@
+1/2 exact contact power normalization and mode-separation margin
+3/4 exact contact power normalization and mode-separation margin
+1 exact contact power normalization and mode-separation margin
+64 quadratic correction improves inverse estimate to cubic
+128 quadratic correction improves inverse estimate to cubic
+256 quadratic correction improves inverse estimate to cubic
+PASS
