@@ -1,0 +1,6 @@
+dimension 3 p 2 optimal energy exponent 1/4
+dimension 3 p 3 optimal energy exponent 1/3
+dimension 4 p 3 optimal energy exponent 1/5
+dimension 5 p 4 optimal energy exponent 1/6
+dimension 6 p 8 optimal energy exponent 5/26
+PASS
