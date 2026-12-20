@@ -1,0 +1,3 @@
+coordinate projections miss an off-diagonal, noncommuting perturbation
+p-dimensional direction space requires an under-sampled depth window
+PASS
