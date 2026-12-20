@@ -1,0 +1,3 @@
+Exact upper-left continuation sectors: PASS
+Exact collocated positive-measure bound: PASS
+Gaussian supercritical tail exponent b/4: PASS
