@@ -1,0 +1,2 @@
+seven moment orders obey the exact one-power shift and two-sided bounds
+kernel derivative envelope checked at the three rates
