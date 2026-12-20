@@ -1,0 +1,3 @@
+effective Maxwell pole: 9/11; static residue: 2/3; Debye residue: 8/33
+25 exact same-transfer comparisons at distinct frequencies and additive supports
+three spring settings recover a+S and a*B but distinct a,B,G,beta2,chi,S are aliased
