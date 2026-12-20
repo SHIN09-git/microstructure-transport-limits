@@ -1,0 +1,7 @@
+order 5 exact word/recursion agreement; zero-frequency weight 9/20
+order 7 exact word/recursion agreement; zero-frequency weight 3/25
+order 9 exact word/recursion agreement; zero-frequency weight 9/425
+order 11 exact word/recursion agreement; zero-frequency weight 291/110500
+order 13 exact word/recursion agreement; zero-frequency weight 1519/6290000
+order 15 exact word/recursion agreement; zero-frequency weight 173/10221250
+PASS
