@@ -1,0 +1,4 @@
+8 exact affine cancellation and quadratic drift residual
+32 exact affine cancellation and quadratic drift residual
+128 exact affine cancellation and quadratic drift residual
+PASS
