@@ -1,0 +1,2 @@
+left chemical self data match; right DC self rescales by 16/25
+complementary means with unchanged centered profile are not a rail exchange
