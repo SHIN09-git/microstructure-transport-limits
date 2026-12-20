@@ -1,0 +1,3 @@
+radial work zero; full-circle work zero; nonzero sector work: 5
+sector-budget hidden-support calculation verified
+PASS
