@@ -1,0 +1,4 @@
+series 1 1 1/3
+series 3/7 5/11 77/103
+series 1/1024 7/3 3072/14339
+transition exchange upper bound verified
