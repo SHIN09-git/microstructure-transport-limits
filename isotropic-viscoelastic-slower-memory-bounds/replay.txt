@@ -1,0 +1,2 @@
+sharp isotropic bounds: 2/35 to 2/15
+global tangent criterion also admits an initially convex case
