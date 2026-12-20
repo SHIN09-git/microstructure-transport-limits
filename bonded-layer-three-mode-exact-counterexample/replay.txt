@@ -1,0 +1,6 @@
+R_l strictly negative subrectangles: 1
+R above target at lower l: 10
+R below target at upper l: 1
+level-curve derivative negative at q=6: 1
+level-curve derivative positive at q=27/4: 1
+PASS
