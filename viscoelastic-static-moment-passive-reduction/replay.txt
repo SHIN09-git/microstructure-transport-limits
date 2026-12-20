@@ -1,0 +1,1 @@
+slow moment access from static resolvent plus polynomial powers verified through order 9
