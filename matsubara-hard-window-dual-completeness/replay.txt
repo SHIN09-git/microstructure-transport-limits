@@ -1,0 +1,2 @@
+three different positive laws with exact rational moment constraints each have closed-window mass 2/5
+tagging the middle atom as exterior leaves the data fixed but gives zero tagged-window mass
