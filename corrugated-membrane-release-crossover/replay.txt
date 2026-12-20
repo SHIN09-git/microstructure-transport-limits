@@ -1,0 +1,2 @@
+Exact periodic release witnesses: 2
+Exact crossover harmonic-mean comparison: PASS
