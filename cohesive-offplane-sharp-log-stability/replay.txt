@@ -1,0 +1,3 @@
+uniform lower-family law slope magnitude below 1/4
+two exact endpoint cancellation equations verified
+PASS
