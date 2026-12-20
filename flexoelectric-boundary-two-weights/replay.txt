@@ -1,0 +1,1 @@
+exact two-weight differential and Fourier symbol checks: PASS
