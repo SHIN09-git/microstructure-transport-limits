@@ -1,0 +1,7 @@
+period lattice, reflection symmetries and high/low DN wedge swap: exact
+k= 2: active lambda=0.783653; swapped lambda=1.216347
+k= 3: active lambda=0.666667; swapped lambda=1.333333
+k= 6: active lambda=0.493503; swapped lambda=1.506497
+k= 9: active lambda=0.409666; swapped lambda=1.590334
+k=25: active lambda=0.251332; swapped lambda=1.748668
+one active orbit, period area 2 and squared load 2: bulk coefficient divided by 4
