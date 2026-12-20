@@ -1,0 +1,2 @@
+exact anchor/mass reproduction, crossing prediction bounds and slope endpoints
+PASS
