@@ -1,0 +1,4 @@
+left/right physical measure matched the three rational controls
+positive real Laplace: right < left on synthetic check
+step at 0.25: right < left; step at 8: left < right
+PASS
