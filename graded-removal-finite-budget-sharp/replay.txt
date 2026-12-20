@@ -1,0 +1,3 @@
+localized second and third derivatives annihilate two and three moments
+arbitrary adaptive cut budget gives affected supports <= N, success <= 1/4
+PASS
