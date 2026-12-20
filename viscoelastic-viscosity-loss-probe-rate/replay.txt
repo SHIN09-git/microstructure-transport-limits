@@ -1,0 +1,5 @@
+probes 1 positive interpolation gap exact; signed adversary matched 0 high nodes
+probes 2 positive interpolation gap exact; signed adversary matched 1 high nodes
+probes 3 positive interpolation gap exact; signed adversary matched 2 high nodes
+probes 4 positive interpolation gap exact; signed adversary matched 3 high nodes
+PASS
