@@ -1,0 +1,25 @@
+# One thermal trace identifies rate–velocity laws on open spectral curves
+
+Research draft, author self-checked; no independent review or experiment. The ideal full grating response is the energy-conserving relaxation-time pseudotemperature of [Minnich, Phys. Rev. B 91, 085206](https://doi.org/10.1103/PhysRevB.91.085206), Eq. (4). We extend the [finite projected-velocity result](../phonon-bte-single-grating-finite-velocity/README.md) to carriers on which both projected velocity and rate may vary continuously. The result does not assume finite atoms, a multi-angle set, or the weak quasiballistic approximation. It does assume the carrier and the stated regularity/common geometry, unlike the positive-area case where [even all wavevectors can be ambiguous](../phonon-bte-all-direction-continuum-gauge/README.md).
+
+**Theorem.** Fix a nonzero real Fourier wavenumber q. In a compact positive-rate and bounded projected-velocity region, suppose two candidate weighted laws are supported on a common finite collection of disjoint compact embedded open-ended C^{1,β} arcs (β>0), with Hölder arclength densities supported away from each arc endpoint. Assume the complement of the union of the arcs is connected (in particular there is no closed carrier loop). If one law has more than one velocity in its support, equality of exact complex H(s,q) on a positive open Laplace interval determines the two laws to be identical. There is also uniqueness for trial laws on a **finite collection of disjoint compact line segments** each having either constant rate or constant projected velocity, without the density assumption; these segments may carry arbitrary finite positive measures. At least two projected velocities are still required. Neither result proves that an arbitrary dispersive crystal falls in the carrier prior, nor gives practical stability.
+
+## Proof on Hölder arcs
+
+Set ζ=−a−iqv and A(z)=∫1/(z−ζ)dν, B(z)=∫v/(z−ζ)dν in the complex z plane. Both laws are normalized probability weights C a. Since H=A/(zA+iqB), equality of H gives A₁B₂=B₁A₂ throughout the connected complement of the common carrier. Outside it A₁ and B₁ never both vanish: with z=x+iy, Im(yA₁+qB₁)=−∫(y+qv)²/|z−ζ|² dν₁<0. Hence R=A₂/A₁ or B₂/B₁ defines a holomorphic common multiplier there.
+
+For an interior point ζ₀ of a carrier arc, let v₀=−Im ζ₀/q and set D_i=B_i−v₀ A_i. By the classical Cauchy boundary formulas for Hölder densities on smooth arcs (see [Plemelj formulae, Appendix B](https://scipp-legacy.pbsci.ucsc.edu/~haber/ph215/Plemelj18.pdf#page=8)), each side has continuous limits near ζ₀. The jump of D_i *at ζ₀* is zero because the density there includes the factor v−v₀. At ζ₀ its common value is the ordinary integral, since that same factor cancels the local 1/(ζ₀−ζ) singularity. Its imaginary part for the first law is
+     
+     Im D₁(ζ₀) = −q ∫_(v≠v₀) (v−v₀)²/|ζ₀−ζ|² dν₁  ≠ 0.
+
+The integral is finite (integrand bounded) and strict by the non-single-velocity assumption. Therefore in both sides near the point R has the common continuous trace D₂(ζ₀)/D₁(ζ₀). Applying this at every interior point gives a continuous glued multiplier, and Morera across a smooth arc gives holomorphic extension (cut a local triangle on both sides of the arc and cancel the equal boundary integrals). Near endpoints there is no spectral mass, so A_i and B_i already extend analytically and the non-common-zero argument applies. R is now entire and tends to 1 at infinity since A_i=1/z+O(1/z²). Liouville implies A₂=A₁. These locally integrable Cauchy transforms agree a.e. on the plane because the arc carrier has area zero. Applying the distributional identity ∂bar(1/(z−ζ))=πδ_ζ recovers the joint laws.
+
+## Horizontal and vertical segments without density assumptions
+
+For horizontal fixed-v lines, D_i=B_i−v₀ A_i is analytically defined past the whole segment (the terms on that velocity cancel identically); its sign at every segment point is the same strict sign computed above. For a vertical fixed-a line at rate a₀ instead set C_i=∫ a/(z−ζ)dν_i and T_i=1−C_i+a₀ A_i. The common multiplier also satisfies 1−C₂=R(1−C₁), because 1−C_i=zA_i+iqB_i. Each T_i extends holomorphically past the vertical segment, as the terms from a=a₀ cancel entirely. At z=−a₀+iy,
+     
+     Re T₁ = 1−∫_(a≠a₀) (a−a₀)² /[(a−a₀)²+(y+qv)²]dν₁ > 0.
+
+The strict inequality follows if the first law has positive mass at a₀, or, when it does not, from the non-single-velocity assumption. Thus R extends on vertical segments as T₂/T₁. All segments in the common finite collection are disjoint compact sets, and their complement is connected, so these analytic extensions finish the same Liouville argument. This includes arbitrary compact velocity laws with finitely many rate values (whether known or not), and arbitrary compact rate laws for finitely many projected velocities, as special cases. For one projected velocity H=1/(z+iqv) independently of rates, hence the excluded degeneracy is real.
+
+Run python3 check.py | cmp - replay.txt for rational certificates of the two nonvanishing signs. The smooth-arc extension uses the trace argument above, not finite mesh evidence.
