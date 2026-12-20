@@ -1,0 +1,1 @@
+exact sagittal–anti-plane energy decomposition and coefficient check: PASS
