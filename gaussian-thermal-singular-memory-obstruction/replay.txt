@@ -1,0 +1,2 @@
+positive density ratios cannot equal -1
+absolute error in the inverse need not control its imaginary sign
