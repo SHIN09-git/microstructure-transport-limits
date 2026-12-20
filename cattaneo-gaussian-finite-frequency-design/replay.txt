@@ -1,0 +1,2 @@
+Exact Gaussian high-frequency moment cutoff b=4: PASS
+Exact positive-relaxation cone denominator clearing: PASS
