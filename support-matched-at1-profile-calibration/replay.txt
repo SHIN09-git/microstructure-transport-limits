@@ -1,0 +1,2 @@
+Shared exact pin heights and calibration: H_L=H_R=1/2, lambda^2=2/3
+Both raw-noise exponent balances: PASS
