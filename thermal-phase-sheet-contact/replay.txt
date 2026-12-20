@@ -1,0 +1,4 @@
+q=0 both contact cases terms checked
+q=1 both contact cases terms checked
+q=7/3 both contact cases terms checked
+PASS formal high-frequency and controlled thin-film correction algebra
