@@ -1,0 +1,3 @@
+posterior rank >= 3P/4; independent high-variance coordinates >= P/260
+Gaussian physical cube rejection <= 2/P^7; same-opening separation factor 1/2
+PASS
