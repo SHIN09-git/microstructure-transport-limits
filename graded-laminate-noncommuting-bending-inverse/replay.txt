@@ -1,0 +1,3 @@
+noncommuting exact ordered derivative and reconstruction verified
+stable scalar Jacobian applies in each symmetric matrix coordinate
+PASS
