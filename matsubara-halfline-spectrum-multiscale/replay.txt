@@ -1,0 +1,2 @@
+multiscale degree sqrt(N X) caps at N; p=3/2 dyadic weighted error sum < 2
+rational Bernstein gate passes center and suppresses the remote band
