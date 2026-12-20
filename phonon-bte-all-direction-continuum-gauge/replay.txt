@@ -1,0 +1,1 @@
+exact four-ball projection moments and log-potential derivative: PASS
