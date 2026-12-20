@@ -1,0 +1,1 @@
+exact heterogeneous cap-weight and uniform doubling bounds: PASS
