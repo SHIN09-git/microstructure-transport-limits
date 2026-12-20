@@ -1,0 +1,1 @@
+hidden stiffness range and rotate-and-sum force identity: PASS
