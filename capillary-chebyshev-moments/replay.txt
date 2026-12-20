@@ -1,0 +1,12 @@
+beta= 4, n= 0: alpha < exact gap < 2 tail
+beta= 4, n= 3: alpha < exact gap < 2 tail
+beta= 4, n= 7: alpha < exact gap < 2 tail
+beta= 4, n=15: alpha < exact gap < 2 tail
+beta= 9, n= 0: alpha < exact gap < 2 tail
+beta= 9, n= 3: alpha < exact gap < 2 tail
+beta= 9, n= 7: alpha < exact gap < 2 tail
+beta= 9, n=15: alpha < exact gap < 2 tail
+beta=16, n= 0: alpha < exact gap < 2 tail
+beta=16, n= 3: alpha < exact gap < 2 tail
+beta=16, n= 7: alpha < exact gap < 2 tail
+beta=16, n=15: alpha < exact gap < 2 tail
