@@ -1,0 +1,2 @@
+first-moment and terminal cubic binary examples: PASS
+local cumulative mass envelopes: PASS
