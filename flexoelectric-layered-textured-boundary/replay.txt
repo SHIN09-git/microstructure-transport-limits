@@ -1,0 +1,1 @@
+exact two-face exponential-moment spatial readout identities: PASS
