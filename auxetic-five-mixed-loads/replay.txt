@@ -1,0 +1,5 @@
+epsilon 1/100 rank-one threshold -1/2
+epsilon 1/400 rank-one threshold -1/2
+epsilon 1/1600 rank-one threshold -1/2
+epsilon 1/6400 rank-one threshold -1/2
+tilted-hyperplane scale inequalities verified
