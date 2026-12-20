@@ -1,0 +1,6 @@
+1 exact collar bracket and square-root high-to-all bound
+2 exact collar bracket and square-root high-to-all bound
+4 exact collar bracket and square-root high-to-all bound
+8 exact collar bracket and square-root high-to-all bound
+16 exact collar bracket and square-root high-to-all bound
+PASS
