@@ -1,0 +1,5 @@
+8 exact PSD difference and cubic remainder
+16 exact PSD difference and cubic remainder
+32 exact PSD difference and cubic remainder
+64 exact PSD difference and cubic remainder
+PASS
