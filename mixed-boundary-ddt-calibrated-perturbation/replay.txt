@@ -1,0 +1,3 @@
+Positive calibrated-vs-uncalibrated alias identities: 24
+Compact-support telescope: PASS
+Calibrated amplitude inverse norm factor: PASS
