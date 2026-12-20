@@ -1,0 +1,3 @@
+beta=3/4: lower threshold 4/9; upper real threshold 4; intervening complex
+upper real endpoint: strictly negative density at x=3/2
+beta>1: 1 and 1/beta between quadratic rates
