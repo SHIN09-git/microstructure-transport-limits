@@ -1,0 +1,4 @@
+48 angular points/cell: observed cubic corrected convergence with a scattered low trace
+96 angular points/cell: observed cubic corrected convergence with a scattered low trace
+angular refinement and independent Robin spectral cutoff checks pass
+PASS
