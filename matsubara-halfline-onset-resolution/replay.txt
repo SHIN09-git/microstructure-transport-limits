@@ -1,0 +1,2 @@
+paired square-root nodes: first signed boundary switch occurs at y of order N^-1/2
+squared coordinate gives onset separation of order N^-1 in the three synthetic cutoffs
