@@ -1,0 +1,3 @@
+Markov base (fourth power): 81/128
+Exact rational blind-mode witnesses: 252
+Noise exponent balance: PASS
