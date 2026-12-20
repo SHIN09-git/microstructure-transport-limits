@@ -1,0 +1,2 @@
+Scale chains checked against exhaustive decompositions: 3120
+Exact feasibility, sharp componentwise extrema and total endpoints: PASS
