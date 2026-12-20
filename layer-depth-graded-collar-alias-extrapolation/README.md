@@ -1,0 +1,22 @@
+# Graded surface layers: when segmented-current extrapolation loses its exponential accuracy
+
+Author-side checked idealized theorem; no device, independent review or priority claim. The broader theory of high-spatial-frequency boundary determination and normal jets is established, e.g. [Kohn–Vogelius](https://doi.org/10.1002/cpa.3160370302) and [Nakamura–Tanuma](https://doi.org/10.1088/0266-5611/17/3/303). Here the targeted consequence is a sharp algebraic alias residual for a Hölder-graded exterior, and three-grid calibration that cancels its leading fractional power. The setting is the [preceding ideal step-current protocol](../layer-depth-segmented-current-fourier-alias/README.md), not the complete electrode model.
+
+## Explicit boundary expansion
+
+Let 0<r_min≤r(t)≤r_max in [0,1], and suppose near the driven top,
+r(t)=a+b t^α+O(t^β), with 0<α<β, a>0, and fixed bounds on the leading coefficient and remainder. The interior away from a fixed top neighborhood can otherwise be arbitrary. For fixed bounds and q→∞, the positive top admittance has expansion
+Y(q)/q = √a + b Γ(α+1)/(2√a)^(α+1) · q^(−α) + O(q^(−γ)),
+where γ=min(β,2α). Therefore Z(q)=1/Y(q)=a^(−1/2)q⁻¹ − [b Γ(α+1)/(a(2√a)^(α+1))]q^(−1−α) + O(q^(−1−γ)).
+
+Proof. Rescale x=qt, U_r(0)=1, U_r(q)=0. For constant background a, U_a(x)=sinh(√a(q−x))/sinh(√a q) and Y_a/q=√a coth(√a q). The bilinear energy identity yields (Y−Y_a)/q=∫_0^q(r(x/q)−a)U_r(x)U_a(x)dx. By comparison with the minimum constant and q≥1, |U_r(x)|≤C exp(−√r_min x). The difference U_r−U_a is minus the Dirichlet resolvent of −d²/dx²+a applied to (r(x/q)−a)U_r; its Green function is nonnegative and at most the full-line kernel C exp(−√a|x−y|) by comparison. Extending near-bound C(x/q)^α to the whole slab by increasing C, this gives |U_r−U_a|(x)≤C q^(−α) exp(−c x), choosing some c smaller than both positive exponents and absorbing the polynomial factor. Replacing U_r by U_a in the energy identity costs O(q^(−2α)). Replacing U_a by e^(−√a x) contributes an exponentially small term after integration: the finite-bottom reflected term is bounded by C e^(−√a(2q−x)). Replace r−a by b(x/q)^α using the remainder up to the fixed top neighborhood, bounding the rest exponentially. The integrated coefficient is the displayed Gamma integral. The reciprocal expansion follows since Y/q stays uniformly bounded away from zero. The same bounds without a specified b give O(q^(−1−α)) gain error if only a Hölder bound |r(t)−a|≤L t^α is known.
+
+## Consequences for step-current alias subtraction
+
+Let B_{N,p}=∑_{m≥2,m≡±1 mod N}m^(−p). For fixed p>1, B_{N,p}=2ζ(p)N^(−p)[1+O(N⁻²)] by Taylor expansion of the paired terms (ℓN+1)^(−p)+(ℓN−1)^(−p). The odd terms cancel and the errors sum absolutely. Let T_N denote the normalized aggregate of the predecessor with fundamental κ fixed. By exact modal aliasing,
+T_N = Z(κ)+c₀ B_{N,3}+c₁ B_{N,3+α}+O(N^(−3−γ)),
+where c₀=a^(−1/2)/κ and c₁=−b Γ(α+1)/(a(2√a)^(α+1)κ^(1+α)). If a is known and b≠0, leading-collar subtraction leaves a nonzero Θ(N^(−3−α)) error. The predecessor's two-grid cancellation for unknown a also has that order when b≠0: Its coefficient on the new term after scaling by N^(3+α) tends to 2ζ(3+α)(2^(−3−α)−2^−3)/(1−2^−3), which is nonzero. So a merely Hölder collar does not inherit the exponential correction of an exactly constant collar.
+
+For unknown a,b, but known exponent α>0, use N,2N,4N grids with the same material, κ and ideal current calibration. Seek weights summing to one and annihilating the two B-column vectors at powers 3 and 3+α. After column scaling by N³ and N^(3+α), the coefficient matrix converges to a nonsingular scaled Vandermonde on 1,2^−3,2^(−3−α). Hence for all sufficiently fine N the weights exist and remain bounded (constants may worsen as α↓0). The combined readout estimates Z(κ) with error O(N^(−3−γ)+ε) for uniform ε cell-read errors, without knowing a or b. This corrects a leading fractional power, not arbitrary unmodeled contact effects. It does not infer α or guarantee an optimal grid against unknown depths or nonstationary calibration.
+
+The checker treats α=1,β=2 purely algebraically: approximate B-columns with exact rational partial sums and integral tail brackets. It verifies that the two-grid leading residual coefficient is separated from zero and verifies the nonzero limiting determinant for this exponent. Does not assert electrode or sample data. Run `python3 check.py | cmp - replay.txt`.

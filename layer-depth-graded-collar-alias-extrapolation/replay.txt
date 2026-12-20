@@ -1,0 +1,5 @@
+8 nonzero two-grid secondary alias certified
+16 nonzero two-grid secondary alias certified
+32 nonzero two-grid secondary alias certified
+limiting normalized determinant -105/2048
+PASS
