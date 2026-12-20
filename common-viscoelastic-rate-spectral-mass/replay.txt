@@ -1,0 +1,1 @@
+laminate exact identity: intrinsic mass 3/2, slower mass 1/6 at rate 1/3
