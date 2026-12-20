@@ -1,0 +1,4 @@
+clamp 0: both exact aliases have L=2 and equilibrium slope=1
+clamp 3: both exact aliases have L=2 and equilibrium slope=5/3
+second nonzero clamp separates aliases: 2 versus 19/9
+two clamp inversion and one-clamp impedance coefficients: exact
