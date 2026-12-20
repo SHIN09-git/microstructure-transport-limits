@@ -1,0 +1,3 @@
+template 0 live branches per macrocell 1
+template 1 live branches per macrocell 0
+three 36-by-30 housings fit; passive volume bound 147/2560
