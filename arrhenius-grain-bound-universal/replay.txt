@@ -1,0 +1,3 @@
+93 exact slope-envelope cases; 300 C illustrative inputs
+bounds (eV): 0.2066403162055336 0.2948616600790514
+PASS
