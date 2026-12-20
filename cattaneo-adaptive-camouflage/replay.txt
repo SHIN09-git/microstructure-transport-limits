@@ -1,0 +1,3 @@
+transfer envelope mode 0 0.2 PASS
+transfer envelope mode 1 1 PASS
+transfer envelope mode 4 3 PASS
