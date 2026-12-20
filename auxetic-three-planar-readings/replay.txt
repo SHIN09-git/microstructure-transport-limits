@@ -1,0 +1,4 @@
+1/20 bisector ratio 2.705539358600583
+1/100 bisector ratio 2.9363222071683706
+1/1000 bisector ratio 2.993513471684313
+determinant and antipodal-blindness checks pass
