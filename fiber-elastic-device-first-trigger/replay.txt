@@ -1,0 +1,18 @@
+N=4096, trials=1024. Counts: B>=2, B>=5%, B=N. Then queue limits.
+H=    0 kappa=   0 [898, 834, 834]    0.8646 0.7968  direct=0, near=0
+H=    0 kappa=0.25 [822, 667, 667]    0.7981 0.6419  direct=0, near=0
+H=    0 kappa=0.75 [711, 260, 260]    0.6811 0.2391  direct=0, near=0
+H=    0 kappa=   1 [640, 76, 68]      0.6321 0.0000  direct=0, near=0
+H= 0.75 kappa=   0 [873, 795, 795]    0.8520 0.7821  direct=0, near=0
+H= 0.75 kappa=0.25 [782, 617, 617]    0.7792 0.6215  direct=0, near=0
+H= 0.75 kappa=0.75 [670, 224, 224]    0.6516 0.2238  direct=0, near=0
+H= 0.75 kappa=   1 [620, 87, 76]      0.5987 0.0000  direct=0, near=0
+H=    6 kappa=   0 [682, 518, 518]    0.6463 0.4870  direct=1, near=0
+H=    6 kappa=0.25 [543, 284, 284]    0.5552 0.3032  direct=1, near=0
+H=    6 kappa=0.75 [437, 65, 65]      0.4290 0.0629  direct=0, near=0
+H=    6 kappa=   1 [403, 12, 11]      0.3845 0.0000  direct=0, near=0
+H=   48 kappa=   0 [401, 34, 34]      0.3845 0.0426  direct=66, near=0
+H=   48 kappa=0.25 [360, 3, 3]        0.3178 0.0061  direct=45, near=0
+H=   48 kappa=0.75 [237, 0, 0]        0.2353 0.0000  direct=29, near=0
+H=   48 kappa=   1 [215, 0, 0]        0.2082 0.0000  direct=25, near=0
+scope: synthetic uniform strengths; finite-number and limiting results are distinct.
