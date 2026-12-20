@@ -1,0 +1,1 @@
+exact mixed-moment extraction sanity check: PASS
