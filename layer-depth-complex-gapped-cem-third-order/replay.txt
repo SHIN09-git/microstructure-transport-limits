@@ -1,0 +1,2 @@
+exact complex reciprocal product matches bilinear quadratic; both Hermitian substitutes differ
+PASS
