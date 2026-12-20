@@ -1,0 +1,5 @@
+k=2.000000, lambda=0.783653
+k=5.828427, lambda=0.500000
+k=9.000000, lambda=0.409666, pure-power trial coefficient per c_i^2 >= 0.00361388
+k=25.000000, lambda=0.251332, pure-power trial coefficient per c_i^2 >= 0.00105195
+sector matching and rescaled linear term/critical contrast PASS
