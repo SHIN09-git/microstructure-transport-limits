@@ -1,0 +1,3 @@
+aligned excision: all common edge charges cancel
+half-shift: four unit lines, two +1 and two -1; coefficient times pi = 1
+radial trial: bulk annulus coefficient equals linear pairing, exact
