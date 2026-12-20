@@ -1,0 +1,2 @@
+Homogeneous, curvature, and slope constants: 8/3, 8/15, 16/45 (exact)
+Linearized compact-support profile: PASS
