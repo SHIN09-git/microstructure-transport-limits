@@ -1,0 +1,2 @@
+cofactor skew identity exact including singular and rotated examples
+48 cubic transformations give exactly the axial scalar -1/3
