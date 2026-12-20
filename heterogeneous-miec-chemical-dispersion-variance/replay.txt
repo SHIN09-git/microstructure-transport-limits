@@ -1,0 +1,2 @@
+locally matched ends do not hide the two-layer bulk split mismatch
+DC 7/6, high-frequency 7/8, weighted chemical spread 7/24
