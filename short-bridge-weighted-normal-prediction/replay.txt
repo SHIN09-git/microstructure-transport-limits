@@ -1,0 +1,2 @@
+normalized even Funk eigenvalues: 1 -1/2 3/8 -5/16 35/128 -63/256
+straight normal spring: 14/5
