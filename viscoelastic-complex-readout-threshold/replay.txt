@@ -1,0 +1,5 @@
+shared endpoints ; modes each 3 ; common frequencies 2
+baseline difference 0 ; signed high-plateau difference 0
+unknown endpoints ; modes each 3 ; common frequencies 3
+baseline difference 1/20 ; signed high-plateau difference 1
+PASS
