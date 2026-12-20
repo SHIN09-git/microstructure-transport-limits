@@ -1,0 +1,16 @@
+import sympy as s
+t,z=s.symbols("t z",positive=True)
+# r=2 choose d2=4/9 (strictly within (1/3,1/2)); beta2=3/2 t^(3/2)
+d=s.Rational(4,9); eta=t/d; beta=t*s.sqrt(eta)
+P=s.Matrix([[3+4*z-t,-z*beta/eta],[-z*beta/eta,3+4*z+d]])
+U=s.Matrix([[1,z],[0,0]])
+L=P.row_join(U).col_join(U.T.row_join((3+4*z)*s.eye(2)))
+Q=s.diag(t,beta)
+G=s.diag(1,1+eta).row_join(Q).col_join(Q.T.row_join((1+t**2)*s.eye(2)))
+p=s.Matrix([0,d*beta,0,-t])
+v=s.Matrix([0,0,-z,1])
+assert s.simplify(L*G-G*L-p*v.T+v*p.T)==s.zeros(4)
+assert s.simplify(L*v-(3+4*z)*v)==s.zeros(4,1)
+L0=L.subs(z,0).applyfunc(lambda q:s.limit(q,t,0,dir="+"))
+assert sorted(L0.eigenvals())==[2,3,s.Rational(31,9),4]
+print("exact multichannel mobility alias identity and separated eigenvalues: PASS")
