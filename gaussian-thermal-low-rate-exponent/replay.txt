@@ -1,0 +1,2 @@
+constructive low-edge continuum: perturbation 160/10000 < 2/45
+Gaussian response passes while every q>0 pure lateral mode fails
