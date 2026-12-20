@@ -1,0 +1,5 @@
+Lambda/H=0: rational Green integrals and involution identity PASS
+Lambda/H=1/5: rational Green integrals and involution identity PASS
+Lambda/H=1: rational Green integrals and involution identity PASS
+Lambda/H=3: rational Green integrals and involution identity PASS
+first and second derivatives have interior aliases; third removes all except ideal/symmetric pair
