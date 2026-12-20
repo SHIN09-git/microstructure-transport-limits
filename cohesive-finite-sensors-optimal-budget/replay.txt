@@ -1,0 +1,3 @@
+budget N plus three endpoint/mean constraints leaves a nonzero direction
+equally-spaced high-mode index separation and same-jump factor verified
+PASS
