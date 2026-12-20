@@ -1,0 +1,9 @@
+rational full-cap alias: identical six vertices, volume 215/48
+  0 DBT: cut/r=0.25381 registered orbit covers 24 vertices; alias-window=False
+450 DBT: cut/r=0.43326 registered orbit covers 24 vertices; alias-window=False
+450 SCV: cut/r=1.19298 registered orbit covers 24 vertices; alias-window=True
+450 SCV shifted-origin alias: U=0.0887009; Delta=0.2546115; alternate (gamma001,gamma111,gamma*)=(0.1787009,0.3028846,-0.1558846)
+600 DBT: cut/r=0.45439 registered orbit covers 24 vertices; alias-window=False
+600 SCV: cut/r=0.75000 registered orbit covers 24 vertices; alias-window=False
+800 DBT: cut/r=0.47490 registered orbit covers 24 vertices; alias-window=False
+800 SCV: cut/r=0.51253 registered orbit covers 24 vertices; alias-window=False
