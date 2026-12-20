@@ -1,0 +1,3 @@
+same nominal left/right rigidities with actual midpoint 3/8
+exact transformed balanced stress-force identities verified
+PASS
