@@ -1,0 +1,7 @@
+synthetic readings pass slope checks but 1-u moment determinant is -1/1875
+nonnegative polynomial integral -2/3525, remains negative at simultaneous 1e-5 bands
+nominal 40 C glass: lambda^2=0.098596, K/K0=0.625000
+nominal 40 C WPS: lambda^2=0.624100, K/K0=0.666667
+nominal 40 C 2325: lambda^2=0.864900, K/K0=0.869565
+nominal 40 C 2500: lambda^2=0.883600, K/K0=0.903342
+printed endpoints within basic bounds; no uncertainty or affine-mechanism conclusion
