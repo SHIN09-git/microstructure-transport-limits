@@ -1,0 +1,2 @@
+frame leading minors 287/90 715862/65025 16124494/975375 167708177/9753750 70362824/24384375
+3D ordered cycle and explicit constants verified
