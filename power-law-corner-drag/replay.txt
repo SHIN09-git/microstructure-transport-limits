@@ -1,0 +1,4 @@
+p 5/4 corner radius exponent 4/11 energy exponent 8/11 flux exponent 16/11
+p 3/2 corner radius exponent 2/5 energy exponent 4/5 flux exponent 8/5
+p 7/4 corner radius exponent 4/9 energy exponent 8/9 flux exponent 16/9
+checker jump minimizer: four jumps of magnitude 1/2
