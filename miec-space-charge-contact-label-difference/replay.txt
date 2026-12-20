@@ -1,0 +1,1 @@
+full boundary solver converges to signed X^-5 coefficient -2/3
