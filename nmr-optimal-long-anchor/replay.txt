@@ -1,0 +1,5 @@
+gamma*T=0.3: uniform 0.90707, capped W*T=2 0.88706, uncapped 0.86957
+gamma*T=1: uniform 0.73576, capped W*T=2 0.69511, uncapped 0.66667
+gamma*T=4: uniform 0.37729, capped W*T=2 0.34841, uncapped 0.33333
+gamma*T=12: uniform 0.15278, capped W*T=2 0.14636, uncapped 0.14286
+capped spectral-envelope waveform normalization and energy: PASS
