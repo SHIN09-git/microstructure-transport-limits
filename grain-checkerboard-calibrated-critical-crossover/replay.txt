@@ -1,0 +1,7 @@
+critical prefactor: analytical bounds 1.457106781, 1.956887806
+z=-2: crossover factor 3.1945280
+z=-1: crossover factor 1.7182818
+z=+0: crossover factor 1.0000000
+z=+1: crossover factor 0.6321206
+z=+2: crossover factor 0.4323324
+normalization and comparison integrals PASS
