@@ -1,0 +1,1 @@
+exact tail margin forces at least K/2 passive modes at tolerance 1/(64 K)
