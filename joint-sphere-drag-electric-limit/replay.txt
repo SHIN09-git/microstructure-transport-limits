@@ -1,0 +1,4 @@
+illuminated joint regime alpha=l^(-1/4)
+illuminated joint regime alpha=l^(-1/2)
+illuminated joint regime alpha=l^(-3/4)
+sphere penalty / alpha has limiting coefficient 4 pi / 3 per occupied volume
