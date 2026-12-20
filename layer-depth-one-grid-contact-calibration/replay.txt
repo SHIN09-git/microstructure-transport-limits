@@ -1,0 +1,2 @@
+certified J intervals (7.63,7.65) and (3.41,3.42); gap >4.21
+PASS
