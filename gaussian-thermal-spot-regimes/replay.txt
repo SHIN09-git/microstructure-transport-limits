@@ -1,0 +1,2 @@
+wide-spot remainder is smaller than leading negative imaginary part
+critical cubic t^3*(-7/8+4/(3L^2))-t*eta/2
