@@ -1,0 +1,3 @@
+first six strictly alternating kernel coefficients; first square coefficient 4/9
+exact residual is a positive half-square after subtracting the effective sphere
+PASS
