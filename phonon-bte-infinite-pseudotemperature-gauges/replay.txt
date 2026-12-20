@@ -1,0 +1,1 @@
+exact all-order gauge signs and distinct first moments: PASS
