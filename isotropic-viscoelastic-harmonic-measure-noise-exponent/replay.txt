@@ -1,0 +1,1 @@
+exact Chebyshev-U orthogonality and disk kernel normalization verified
