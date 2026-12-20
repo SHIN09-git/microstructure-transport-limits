@@ -1,0 +1,2 @@
+nonnegative cubic, Hermite remainder, and data expansions verified
+power fraction interval 300/841 392787/1051250
