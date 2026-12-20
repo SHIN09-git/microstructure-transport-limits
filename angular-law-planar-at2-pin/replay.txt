@@ -1,0 +1,2 @@
+Exact rotation and ellipticity identities: 605
+Concavity implications on a rational test parabola: PASS
