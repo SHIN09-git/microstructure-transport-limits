@@ -1,0 +1,4 @@
+cancelled moments 3 exact-transform magnitude 5.13115e-08 geometric bound 8.67694e-06
+cancelled moments 5 exact-transform magnitude 3.24758e-15 geometric bound 3.88756e-11
+cancelled moments 8 exact-transform magnitude 2.36198e-27 geometric bound 2.06216e-20
+cancelled moments 12 exact-transform magnitude 4.29931e-45 geometric bound 2.81926e-34
