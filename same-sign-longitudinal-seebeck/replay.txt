@@ -1,0 +1,3 @@
+thermal contrast 1000: exact unshifted -2542145750/28359716017, shifted below -39/1000
+thermal contrast 20: exact unshifted -137714867/15894437752, shifted below -23/5000
+thermal contrast 10: exact unshifted -2089430587722628/4137394942221671035, shifted below -1/4000
