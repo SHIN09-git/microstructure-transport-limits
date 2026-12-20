@@ -1,0 +1,7 @@
+setpoint 25 rows 53 55 infeasible box 0.022 test modulus
+setpoint 75 rows 0 2 infeasible box 0.015 test modulus
+setpoint 80 rows 0 5 infeasible box 0.059 test modulus
+setpoint 85 rows 0 5 infeasible box 0.061 test modulus
+setpoint 100 rows 57 58 infeasible box 0.037 test modulus
+setpoint 105 rows 51 57 infeasible box 0.183 test monotonicity
+PASS
