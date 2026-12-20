@@ -1,0 +1,1 @@
+exact four-frame covariance, innovation sum and intensity-ratio law: PASS
