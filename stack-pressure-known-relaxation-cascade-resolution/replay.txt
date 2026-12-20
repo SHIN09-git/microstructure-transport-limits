@@ -1,0 +1,5 @@
+s=1, 0 known filters: amplitude 4/7, slew 2/5
+s=1, 1 known filters: amplitude 2/5, slew 2/7
+s=1, 2 known filters: amplitude 2/7, slew 2/9
+s=1, 3 known filters: amplitude 2/9, slew 2/11
+two known first-order filters: squared gain 1/10 in illustrative harmonic
