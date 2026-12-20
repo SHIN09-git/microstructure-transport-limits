@@ -1,0 +1,2 @@
+isotropic two extrinsic bands: (1/4,3/10) and (3/8,1/2)
+shared intrinsic mass squared 21/5
