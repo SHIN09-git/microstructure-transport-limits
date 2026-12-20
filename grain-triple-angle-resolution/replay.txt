@@ -1,0 +1,1 @@
+paired Herring multipliers and golden-angle small divisors: PASS
