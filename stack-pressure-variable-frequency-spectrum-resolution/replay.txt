@@ -1,0 +1,2 @@
+two disjoint 4-atom measures: seven moments canceled, uniform band envelope sampled at six exact frequencies
+freely selectable fixed band: inverse-log lower; integer grid comparison has additional log-log
