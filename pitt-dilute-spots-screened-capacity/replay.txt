@@ -1,0 +1,5 @@
+chi= 0: uniform-disk test-energy bracket [0.27018346, 0.27019619]
+chi= 1: uniform-disk test-energy bracket [0.16300743, 0.16302016]
+chi= 8: uniform-disk test-energy bracket [0.03662861, 0.03664134]
+chi=64: uniform-disk test-energy bracket [0.00491776, 0.00493049]
+exact critical access and reaction prefactors: PASS
