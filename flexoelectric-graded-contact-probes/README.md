@@ -1,0 +1,27 @@
+# Two prescribed shear frames expose a graded charge-silent cubic flexoelectric coefficient
+
+Research draft, author self-checked; no independent review, experiment, actuator or instrument claim. [Dreyer, Stengel and Vanderbilt](https://doi.org/10.1103/PhysRevB.98.075153) discuss the longitudinal charge limit and circulating rotation-gradient convention; [Stengel](https://doi.org/10.1038/ncomms3693) discusses surface contributions. This is a **fixed constitutive convention** model on a periodic cell with a scalar coefficient varying in space, with all other polarization terms subtracted. It neither calls the coefficient convention-independent nor assumes arbitrary spatial actuation is available in a finite specimen. In the constant-material model of the [companion orientation design](../flexoelectric-identifiability-design/README.md), this transverse coefficient is invisible to every bulk charge probe.
+
+## Model and results
+
+On the flat torus (R/2πZ)^3 let P[u]=g(x) T(u), T(u)=Δu−∇div u, in a chosen constitutive gauge, with constant known dielectric permittivity. Read the whole zero-mean electrostatic potential satisfying, after fixed sign/unit conventions, −Δφ=div P. Because T is divergence free, the source is exactly T(u)·∇g. A constant g remains invisible; take its mean separately fixed. Any smooth real divergence-free zero-mean field V can be implemented as T(u)=V by the mean-zero periodic solution u=Δ^(-1)V (div u=0). The displacements are mathematically prescribed, not merely freely propagating acoustic waves.
+
+Three real displacement fields permit optimal one-derivative loss in the potential inverse, meaning ||g||_(H^-1)≤C∑||φ_j||_(L²). Two explicit real fields already permit uniqueness and a sharp weaker ||g||_(H^-3/2)≤C∑||φ_j||_(L²). No pair of smooth fields can improve this to H^(-s) with s<3/2, and no single field can give any estimate with s<2. These are estimates of full interior data in Sobolev spaces, not counts of individual point measurements. For an H^r prior, r>0, interpolation gives L² error powers r/(r+1) or r/(r+3/2) respectively, sharp in these classes by the same packets.
+
+## Explicit fields and recovery
+
+Use coordinates (x,y,z), parameter A>1, and
+
+     V₁=(cos z, sin z, A sin x),
+     V₂=(−sin z, cos z, A cos x),
+     V₃=(sin(z−x), −cos(z−x), sin(z−x)).
+
+All have zero means and divergence zero. In fact u₁=−V₁, u₂=−V₂, u₃=−V₃/2 implement them exactly. The cross product V₁×V₂=(A sin(z−x),−A cos(z−x),1). Its dot product with V₃ is A+sin(z−x)>0, giving an everywhere invertible frame. Thus ∇g is a smooth linear pointwise combination of −Δφ_i in distributions, so bounded by the L² potentials in H^-2. Periodic Poincaré in Fourier variables gives H^-1 for mean-zero g. No arbitrary fixed finite smooth probes can give better order because their action is first-order before the inverse Laplacian, and plane waves exhibit O(n^-1) potential outputs on normalized inputs.
+
+For X_i=V_i·∇, i=1,2, the coefficient vector of [X₁,X₂] is (A sin(z−x),−A cos(z−x),A sin(z−x)). Hence its dot product with V₁×V₂ is A²+A sin(z−x)>0. The pair is bracket-generating of step two everywhere. Apply the classical step-two energy subelliptic estimate for real vector fields (see [Rothschild and Stein](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6213-11511_2006_Article_BF02392419.pdf)): ||f||_(H^1/2)≤C(∑||X_i f||_(L²)+||f||_(L²)). For the shifted estimate apply it to (I−Δ)^(-1)g; [X_i,(I−Δ)^(-1)] has order −2, so the right side is bounded by C(∑||X_i g||_(H^-2)+||g||_(H^-2)). The lower-norm term can be removed in the mean-zero class: otherwise a unit H^-3/2 sequence with data tending to zero would have an H^-2-convergent subsequence by compactness; its limit is killed by both X_j and by their bracket in distributions, hence has zero gradient, and is zero by mean. The shifted estimate contradicts the unit norm. Since X_i g=−Δφ_i, the potential estimate follows.
+
+## Sharpness against other smooth fields
+
+For any two fields and any fixed point there is a unit covector ξ annihilating both vectors at that point. In a local chart take an L²-normalized bump supported on a ball of radius n^-1/2 centered there and modulate by exp(i n ξ·x); subtract its rapidly small mean. The packet has H^(-s) norm comparable to n^-s at each fixed s and ||X_i g_n||_(H^-2)=O(n^-3/2): the derivative of the bump costs n^1/2, and on the support the carrier phase derivative along X_i is O(n × n^-1/2). The differentiated packets have rapid Fourier tails below c n by integration by parts against the carrier (spatial frequencies are concentrated at distance O(√n) from nξ); thus applying −Δ inverse costs n^-2. This precludes s<3/2. For a single nonzero field choose instead a fixed small flowbox, modulate in a smooth transverse coordinate with Xφ=0, and use a fixed spatial cutoff. The differentiated amplitude costs only O(1), and the phase has nonzero gradient on that compact support, yielding rapid Fourier tails below c n. The resulting potential is O(n^-2); a zero field is trivially no better. Real packets suffice by taking a component or using cosine carriers, whose two frequencies are asymptotically disjoint. Scaling packets by n^-r under an H^r prior gives the stated lower L² powers.
+
+For a sanity check run python3 check.py | cmp - replay.txt. It checks the frame and bracket determinant algebra at exact rational points on the phase circles; the proofs above hold uniformly. No corresponding surface observation or stability with a changed constitutive gauge is asserted.
