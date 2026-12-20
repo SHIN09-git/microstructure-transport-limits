@@ -1,0 +1,3 @@
+Strict oriented kernel slopes: 486
+Arc basis determinant: PASS
+Finite upper-grid exponent: PASS
