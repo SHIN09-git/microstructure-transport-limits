@@ -1,0 +1,2 @@
+Poincare bias and slope-noise error balance at h=sqrt(eta/M)
+mode-phase alias gives M/n profile error at M/n^2 DC perturbation
