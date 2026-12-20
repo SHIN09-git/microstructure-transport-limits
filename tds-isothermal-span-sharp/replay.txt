@@ -1,0 +1,2 @@
+exact angular mixed coefficients; alternating forward-difference normalization
+PASS
