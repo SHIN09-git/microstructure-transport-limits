@@ -1,0 +1,3 @@
+anisotropic quadratic completion with cross-axis terms: exact
+two flat material seams: logarithmic coefficients times pi*sigma = +9/4, -9/4
+first-order coefficients times sigma = -1/4 tangential, +1/4 normal
