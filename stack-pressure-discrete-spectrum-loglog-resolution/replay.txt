@@ -1,0 +1,2 @@
+exact pole derivative formula: all 66 test cases
+two positive 5-atom spectra: four matched harmonics, five moments, certified far-tail envelope

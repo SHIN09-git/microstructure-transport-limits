@@ -1,0 +1,23 @@
+# Sharp log-log over log resolution for a distributed relaxation spectrum on integer harmonics
+
+Author-side checked theorem and rational arithmetic, not independent review or experiment. Apply the [distributed passive spectrum factorization](../stack-pressure-passive-spectrum-identification/README.md) to deterministic measurement error. The usual ill-posedness of relaxation-spectrum recovery from impedance is established; see e.g. [DRTtools, limitations of finite noisy frequency data](https://doi.org/10.1021/acselectrochem.5c00334). Here the assertion is a sharp rate for the specific integer-harmonic, compact positive-support, cycle-curvature observation, not the general DRT problem or a priority claim.
+
+Let ν range over all probability measures of positive rates on fixed 0<a<b, with curvature multiplier B₀ of fixed nonzero lower and finite upper magnitude. Observe H_n=B₀∫ t/(t+s_n)dρ(t), n=1,2,…, s_n=(2πn)², t=λ² and ρ the transformed probability from the preceding note, pushed to [A,B]=[a²,b²]. Every datum has absolute deterministic error ≤ε. For sufficiently small ε, worst-case W₁ ambiguity of ν is
+
+    Θ(log log(1/ε) / log(1/ε)) .
+
+The upper uses O(log(1/ε)/log log(1/ε)) integer harmonics. The lower allows knowing all of them to that absolute error. The same order holds for raw cycle data in the exact quadratic subclass with mean-zero amplitude- or slew-limited waveforms; data from arbitrary nonlinear models do not automatically meet this claim.
+
+## Upper: a rational approximation using the measured poles
+
+Use F_n(t)=t/(t+s_n) and A_N(t)=∏_{n=1}^N(1+t/s_n). The A_N are bounded and Lipschitz uniformly on [A,B] since Σ 1/s_n<∞, and A>0. For a bounded 1-Lipschitz test φ (including the constant 1), the family φ A_N/t is uniformly bounded and Lipschitz. By the standard Jackson polynomial approximation bound on a fixed interval choose P of degree N−1 with uniform error C/N and bounded sup norm. Then R(t)=tP(t)/A_N(t) approximates φ to C/N on the interval. Partial fractions give R=Σ c_n F_n with c_n=P(−s_n)/A_N'(−s_n). Here
+
+    |s_n A_N'(−s_n)|=(N−n)! (N+n)!/[2 (N!)²] ≥1/2.
+
+This follows by factoring |m²−n²| in the derivative product and cancelling the m² factors, with common scale 4π² gone. A polynomial bounded on [A,B] has |P(−s_n)|≤C (C(1+s_n))^(N−1) (e.g. Chebyshev coefficient bounds after affine rescaling). Thus Σ|c_n|≤exp(C N log N). For two feasible signed transforms B₀ρ, their integrals of φ differ by ≤C/N+ε exp(C N log N), using the fixed total variation bound. Set N a sufficiently small multiple of log(1/ε)/log log(1/ε). The φ=1 test controls the unknown signed B₀, bounded away from zero, so division yields this W₁ bound for ρ. The square coordinate and the previous bi-Lipschitz factorization transfer it to ν.
+
+## Lower: simultaneous exact cancellation and high-harmonic hiding
+
+Take 2N+2 equally spaced distinct nodes t_i in [A,B]. Let Q(t)=∏_{n=1}^N(t+s_n) and w_i=Q(t_i)/∏_{j≠i}(t_i−t_j). For any polynomial P of degree ≤2N the sum Σ_i P(t_i)/∏_{j≠i}(t_i−t_j) is zero, by the leading coefficient in Lagrange interpolation on 2N+2 nodes. Therefore w annihilates moments t^j, 0≤j≤N, and also annihilates F_1,…,F_N, since Q times each of these functions is a polynomial of degree N. Normalize the positive and negative parts separately (equal total mass); their supports are disjoint grid nodes so W₁ is at least the grid spacing. For n>N the geometric expansion of t/(t+s_n) through degree N has residual bounded by (B/s_n)^(N+1) on [A,B] (the remaining denominator 1+t/s_n is ≥1). Canceled moments bound transform differences by 2(B/s_{N+1})^(N+1). Choose N of order log(1/ε)/log log(1/ε) so that bound is at most ε, with B₀ fixed. These distinct positive measures therefore admit identical noisy observations at all harmonics. Their W₁ separation persists under the bi-Lipschitz inverse, proving the lower without a density or minimum-separation assumption.
+
+In the quadratic raw-cycle subclass, combine ± sine and cosine readings at each measured harmonic to remove constant/linear terms and isolate mean curvature times |K_n|², including when quadratic curvature varies by phase. The largest rescaling under slew conditioning is O(N²), absorbed by the exponential bound. For the lower use constant curvature and no linear term, so Parseval bounds every waveform's output discrepancy by the sup harmonic difference times ||u||₂². Both control classes have uniformly bounded L² norms, including adaptive experiments. Run python3 check.py and compare stdout with replay.txt. It verifies exact coefficients and transform cancellation in a rational rescaled example.
