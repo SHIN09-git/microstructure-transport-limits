@@ -1,0 +1,4 @@
+128 all three phase-only patterns have the required low-spectrum projection
+256 all three phase-only patterns have the required low-spectrum projection
+512 all three phase-only patterns have the required low-spectrum projection
+PASS
