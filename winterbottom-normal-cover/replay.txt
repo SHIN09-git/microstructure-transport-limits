@@ -1,0 +1,6 @@
+(1, 0, 0) 0.57735027
+(1, 1, 0) 0.70710678
+(1, 1, 1) 0.57735027
+(12, 5, 4) 0.88225755
+cubic optimum 0.88645189
+tetrahedral ellipsoid coverage, overlap registrations: PASS
