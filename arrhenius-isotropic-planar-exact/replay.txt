@@ -1,0 +1,2 @@
+exact folded-interval activation bounds at six anchors; [22/45, 23/45] at contrast 1/4
+PASS
