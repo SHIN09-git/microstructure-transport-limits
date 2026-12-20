@@ -1,0 +1,8 @@
+reads 0 exact worst width 54/427
+reads 1 exact worst width 45/976
+reads 2 exact worst width 36/1525
+reads 3 exact worst width 27/2074
+reads 4 exact worst width 9/884
+reads 5 exact worst width 9/1462
+reads 6 exact worst width 0
+PASS
