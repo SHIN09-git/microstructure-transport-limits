@@ -1,0 +1,8 @@
+drag 1 strong-axis 4/7 scaled weak-axis 2/7
+drag 10 strong-axis 13/25 scaled weak-axis 4/5
+drag 100 strong-axis 103/205 scaled weak-axis 40/41
+drag 1000 strong-axis 1003/2005 scaled weak-axis 400/401
+slit 1/4 screen 1/8 perfect-electrical axial coefficient 2
+slit 1/4 screen 1/3 perfect-electrical axial coefficient 3/4
+slit 1/2 screen 1/8 perfect-electrical axial coefficient 4
+slit 1/2 screen 1/3 perfect-electrical axial coefficient 3/2
