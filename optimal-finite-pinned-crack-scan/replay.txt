@@ -1,0 +1,2 @@
+rational reversals preserve a balanced transfer exactly
+irregular-grid hats use only three node values and the signed difference of two cell averages
