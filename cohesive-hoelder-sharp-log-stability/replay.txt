@@ -1,0 +1,2 @@
+finite high-frequency band, leading multiplier, and exact two-endpoint correction
+PASS
