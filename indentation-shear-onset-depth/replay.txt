@@ -1,0 +1,1 @@
+exact uniform high-k coercivity and onset rescaling exponents: PASS
