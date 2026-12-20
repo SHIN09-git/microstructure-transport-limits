@@ -1,0 +1,4 @@
+optimal scaled first point y* = 0.033833821
+closed large-H rate = 0.024749756; fixed-grid quadrature agrees
+aligned first-trigger probability = 0.796812130
+one-short-window survival H=.1,.5,1: 0.796528668 0.790082945 0.771078087
