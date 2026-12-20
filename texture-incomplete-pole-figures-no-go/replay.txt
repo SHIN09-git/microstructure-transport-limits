@@ -1,0 +1,1 @@
+exact cubic partial-figure multiplier and finite moment sanity checks: PASS
