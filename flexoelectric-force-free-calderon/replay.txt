@@ -1,0 +1,1 @@
+exact force-free Navier realization and Calderón harmonic-pair algebra: PASS
