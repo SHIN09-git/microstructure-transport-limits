@@ -1,0 +1,4 @@
+identical shear, distinct pressure, density-proportional control: PASS
+n=8: log tail bound -27.261
+n=16: log tail bound -73.269
+n=32: log tail bound -186.468
