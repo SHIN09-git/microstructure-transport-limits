@@ -1,0 +1,2 @@
+Exact positive RC ladder fixed point: PASS
+Exact arcsine relaxation mass and first two moments: PASS
