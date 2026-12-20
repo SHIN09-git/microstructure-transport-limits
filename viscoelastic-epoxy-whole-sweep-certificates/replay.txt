@@ -1,0 +1,6 @@
+25 rate-continuum bracket 0.1313 0.1321 components 7
+80 rate-continuum bracket 0.0960 0.0967 components 10
+85 rate-continuum bracket 0.1095 0.1102 components 11
+95 rate-continuum bracket 0.0223 0.0230 components 14
+105 rate-continuum bracket 0.1914 0.1921 components 7
+PASS
