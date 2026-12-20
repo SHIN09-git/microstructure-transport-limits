@@ -1,0 +1,1 @@
+steady endpoint expansion, delay sign gap and minimax exponent: PASS
