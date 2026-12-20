@@ -1,0 +1,2 @@
+two atoms across the threshold: unit mass ambiguity and uniform Cauchy separation <= 2h
+shifted sine packets retain frequencies above the degree-3N cancellation space

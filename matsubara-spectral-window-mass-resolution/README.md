@@ -1,0 +1,32 @@
+# Spectral weight at a threshold: sharp Matsubara resolution requires a local concentration prior
+
+Author-side checked result; not independent review, priority, or experiment. Keep the positive scalar spectral model and deterministic absolute errors of [the W₁ theorem](../matsubara-positive-spectrum-sharp-resolution/README.md). Let x₀ be a fixed interior energy (for compact support, strictly inside the known interval). Measure n≥1 Matsubara values. For a prior enforcing μ([x₀−r,x₀+r])≤C r^α at small r, 0<α≤1, the sharp ambiguity in integrated mass μ((−∞,x₀]) is
+
+    Θ((log log(1/ε)/log(1/ε))^α)   for known compact support,
+    Θ((1/log log(1/ε))^α)           for no upper support bound and a fixed p>1 moment bound.
+
+For the lower assume feasible interior slack for the stated local margin and moment constants (there must be room to place a small positive background near x₀ and mass elsewhere). These are rates for threshold mass, not peak height, density reconstruction, or evidence of a true gap. Without any local prior (α=0) no uniform threshold-mass resolution is possible: two atoms at x₀±h yield Cauchy differences vanishing uniformly over all Matsubara nodes as h→0, yet masses on the chosen side differ by 1.
+
+## Upper estimates
+
+In the unbounded case the previous proof recovers the spectra convolved with a positive kernel J_T of bandwidth T comparable to log log(1/ε), with a negligible L¹ discrepancy, and E|Z|^α=O(T^−α) for Z from J_T. Convolution moves the threshold probability by at most ∫ μ([x₀−|z|,x₀+|z|])dJ_T(z)=O(T^−α); large shifts use the trivial mass bound. Thus total ambiguity has the claimed order, directly for the discontinuous statistic rather than passing through W₁.
+
+For compact support, put x in the usual affine cosine coordinate θ∈[0,π]. Evenly extend the threshold indicator, convolve it with a positive trigonometric Jackson kernel of degree N, and write the result as polynomial P_N(x). It is bounded between zero and one and has pointwise error bounded by C min(1,(N|x−x₀|)^−K) for any fixed desired K using a sufficiently high fixed kernel power. Indeed changing side requires an angular displacement at least c|x−x₀|. A dyadic split about distance 1/N and the concentration prior bound its integrated approximation error by C N^−α, for K>α. Multiply P_N by a polynomial approximating the earlier Q_M(x)=∏_{n≤M}(1+x²/w_n²) with exponentially small error and degree ≤2M−1−N, using M a sufficiently large multiple of N. This approximation is available on a common complex disk since Q_M is entire and uniformly bounded there by exp(CΣw_n^−2). Dividing the product by Q_M gives a rational kernel combination of degree permitted by the M measured Cauchy pairs, with the same integrated error and coefficient norm exp(CM log M). Choosing N of order log(1/ε)/log log(1/ε) proves the compact upper.
+
+## Lower, unbounded support: a Cauchy packet placed at the threshold
+
+Use the right-half-plane Cauchy convention with kernel 1/(w−i x), which only reflects the original spectral axis. Let B_N be the finite Blaschke product with zeros w_1,…,w_N, γ_N=2Σ1/w_n, r=1/γ_N. Construct a signed spectral packet from the boundary real part of the bounded analytic function
+
+    M_N(w)= phase × exp(−w) × B_N(w) × r^(α+d−1)/(w+r−i x₀)^d ,
+
+with integer d large enough for the p-moment and phase of unit modulus. Its Cauchy transform is M_N by the real-part Poisson/Schwarz representation, and total mass is zero from w M_N(w)→0 along the positive axis (there is no additive imaginary constant there). Samples through N vanish and later samples are O(e^−cN). Boundary density magnitude is ≤C r^(α−1)(1+|x−x₀|/r)^−d. Thus it is dominated uniformly in N by a constant times |x−x₀|^(α−1) near the threshold and an integrable algebraic tail. Add and subtract a sufficiently small fixed multiplier of this signed density to a common positive probability baseline dominating the envelope. This meets the margin bound and the given finite moment prior with slack.
+
+At x=x₀+r y, after cancellation of a constant phase, the boundary factor divided by r^(α−1) tends to exp(−iy)/(1+i y)^d: the derivative of the Blaschke phase near x₀ is −γ_N+O(1). The half-line integral ∫_{−∞}^0 exp(−iy)/(1+i y)^d dy is nonzero. Indeed the gamma-integral representation of (1+i y)^−d and an Abel regularization in y give i∫_0^∞ t^(d−1) exp(−t)/(Γ(d)(1+t)) dt. Rotate the phase to make this limit real positive, and use the integrable envelope to pass to the limit. Therefore the two positive laws differ by at least c r^α across x₀, while choosing N proportional to log(1/ε) makes them indistinguishable. This uses no spectral atom at x₀.
+
+## Lower, compact support: a polynomial-window packet
+
+Let θ₀ be the threshold angle, fixed away from 0 and π. Take a fixed even-power trigonometric kernel concentrating on scale 1/N, e.g. J_N(u)=N[sin(Nu/2)/(N sin(u/2))]^(2d), and set h_N(u)=J_N(u) sin(kN u) with fixed integer k>d+4. The even periodicized packet g_N(θ)=h_N(θ−θ₀)+h_N(−θ−θ₀) has no cosine modes through 3N. Define signed weights from N^−α Q_N(x(θ))g_N(θ)dθ on [0,π]. Hence total mass, ordinary moments through N and the first N complex Cauchy measurements all cancel exactly: their products with Q_N become polynomials of degree ≤3N in x. Later observations are hidden by the geometric kernel expansion, O(exp(−c N log N)). As before add/subtract the signed perturbation around a positive baseline; the packet envelope in θ is dominated by C|θ−θ₀|^(α−1) near θ₀, and a harmless fixed density elsewhere.
+
+Across the threshold the scaled packet has nonzero one-sided mass. In scaled coordinate y=N(θ−θ₀), its sine-weighted sinc-to-even-power limit has integral on y>0 strictly positive: represent sinc^(2d) as the Fourier transform of a positive compactly supported convolution of uniforms on [−1/2,1/2], then Abel-regularize ∫₀^∞ sin((k+u)y)dy=1/(k+u), positive because k>d. The reflected packet lies outside [0,π] at fixed distance and contributes o(1) in this scaling; Q_N converges uniformly to a positive function on the compact x interval. Consequently threshold ambiguity ≥c N^−α with exact lower-harmonic agreement. This gives the compact lower, preserving positivity and the prescribed concentration near the threshold.
+
+Run python3 check.py and compare stdout with replay.txt. The proof uses exact functional identities and does not rest on the finite arithmetic illustration.
