@@ -1,0 +1,3 @@
+weak: F<0, short-gap h and eta/g balanced
+strong: r-face F signs, t-face k signs, separate gamma sign
+normalized algebra only; no PDE or physical threshold certified
