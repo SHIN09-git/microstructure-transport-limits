@@ -1,0 +1,7 @@
+single tilted chamber realizes budget lower bound: 8/91 vs chord 2/25
+normalized second reading: 0.76873644
+t=0.36: [0.51261279, 0.58886478], exact model 0.53240548
+t=0.64: [0.76873644, 0.76873644], exact model 0.76873644
+t=0.81: [0.87794423, 0.88853231], exact model 0.88554815
+t=1.00: [1.00000000, 1.00000000], exact model 1.00000000
+all transforms and inequalities: exact rational PASS
