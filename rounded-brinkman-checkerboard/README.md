@@ -1,0 +1,36 @@
+# Rounding the Brinkman checkerboard: an exact joint crossover
+
+Author-checked continuum theorem, not independently reviewed and not a material experiment. It continues the [sharp unrounded checkerboard](https://github.com/SHIN09-git/microstructure-transport-limits/blob/c4a76125a2bcd8dc1ac05a82dbadc5a95276dbfb/logarithmic-brinkman-checkerboard/README.md) and [weighted corner law](https://github.com/SHIN09-git/microstructure-transport-limits/blob/b7a658f7a1baec5b8d0985ab4de87d6927b1c402/brinkman-weighted-corner-graph/README.md). The joint limit distinguishes a true geometrical opening from the finite-drag log leakage of a touching corner.
+
+In the unit 2×2 checkerboard, impose drag α on the odd squares **except** that each of the four centered vertex disks of radius τ is entirely unpenalized. Viscosity is one. Let k_(α,τ) be the scalar periodic Stokes–Brinkman mobility. Define G as the infimum of the full-plane Hessian energy ∫|D²U|² for U∈H²_loc(R²) with finite Hessian energy, fixed at +1/2 and −1/2 respectively on the two opposite penalized quadrants outside the unit disk. There is no restriction on the two complementary quadrants or the inside of the disk. Then 0<G<∞ and, for any α→∞ and τ→0,
+
+    k_(α,τ) ∼ (2/π) (log α)/α + τ²/G.
+
+This is a leading equivalent, including when the two terms have comparable size. G is a variational corner capacity, not numerically evaluated here. The round removed disks are part of the stated model; an arbitrary rounding geometry need not have the same capacity.
+
+## Fixed-flux setup and useful local compactness
+
+As in the unrounded proof, work with a stream function u having affine increments (0,1), so the minimum of ∫|D²u|²+α∫_(E_τ)|∇u|² is 1/k. The four lifted far corner jumps in the E-square constants have sum of squares minimized at 1. The constant G is finite by using bounded smooth blending in the disk and a smooth angular interpolation in the two complementary exterior sectors, flat at their boundaries. It is positive by the affine-function approximation in a fixed annulus-enclosing disk: if the Hessian norm there tends to zero, approximation by affine functions contradicts two distinct prescribed constant values on two positive-area sector subsets.
+
+For later use, a near-minimizer for G can be replaced outside radius M by the fixed angular interpolation at o(1) extra energy as M→∞. Subtract that angular template. In an annulus [M,2M] the difference and its gradient vanish on the two E sectors. Scaled Poincaré twice bounds its gradient divided by M and itself divided by M² in L² by its Hessian. A cutoff to the template therefore costs at most a constant times the annular tail Hessian energy, which tends to zero; the template's own tail is O(M⁻²).
+
+Let λ=lim ατ²/log α along a subsequence, with endpoints allowed. For λ>0, the trial energies below bound τ² times the total energy. Rescale around each vertex by τ. After subtraction of a local mean the functions have bounded H² on every fixed rescaled disk: control the constant part of the gradient by its restriction to the two exterior E sectors, and control its fluctuation by the Hessian Poincaré estimate. The restriction's gradient tends to zero there because the full original E energy is O(1/(ατ²)) and the first-gradient norm is scale invariant in two dimensions. A local weak H² subsequential limit is therefore constant separately in the two E sectors outside unit radius. Its Hessian energy is at least G times its squared inner jump d². On each fixed circle of radius M>2 in rescaled coordinates the corresponding sector means converge to these inner constants by compact H¹ and trace. Independently, the original fixed outer circle means converge to the surrounding E-square constants up to o(1) by Poincaré on fixed connected parts of those squares away from vertex discs.
+
+## Finite positive transition parameter
+
+Split each original vertex disc at Mτ. In its inner part take the scaled Hessian lower limit; as M→∞ this gives G d² after multiplying by τ². In the disjoint outer E sectors, radial Cauchy–Schwarz bounds the first-gradient energy below by the squared change in sector means times (π/2)/log(R/(Mτ)), with outer radius R fixed. Since log(R/(Mτ))∼(1/2)log α, after multiplying total energy by log α/α, the two radial terms are at least π times the sum of squared mismatches between inner and outer sector constants. At fixed far jump Δ and inner jump d, minimizing over their common value shift makes this sum (Δ−d)²/2. The per-corner lower energy is thus at least
+
+    (π/2)(Δ−d)²+(G/λ)d².
+
+Taking limits is legitimate even if only differences of square means are used: the inner jumps are bounded by local H² compactness, and the outer radial bounds then bound the lifted far jumps. The total four-jump squared sum is at least 1.
+
+For the reverse inequality choose the far constants giving that exact sum 1, choose inner jumps minimizing the displayed quadratic, and choose sector means with the optimal common shift. Insert rescaled near-minimizers for G inside each Mτ neighborhood, replacing their far tails by the smooth angular template. In the outer E sectors interpolate logarithmically from the chosen inner values to the far constants, with smooth radial cutoffs and the same flat angular gluing along the C sectors. The outer Hessian cost is O((Mτ)^(-2)), which after normalization is O(1/(M²λ)). The outer first-gradient energy has exactly its angular-radial leading term. First take the scale limit and then M→∞. This gives the matching minimum. Eliminating the inner jump makes the corner coefficient [2/π+λ/G]^(-1) times Δ², so the normalized resistance tends to [2/π+λ/G]^(-1).
+
+## Endpoints and the uniform equivalent
+
+* If λ=0, deleting drag only lowers resistance, so the original checkerboard trial gives the upper resistance bound (π/2)α/log α. For the lower bound choose inner radius max(2τ,α^(-1/2)). A fixed fraction of its surrounding disk lies in E_τ. Its squared radius times the total energy tends to zero, and the E first-gradient energy is O(1/log α); the mean-gradient and circle-trace inequalities from the unrounded proof therefore force the two sector means at this radius together to o(1). Its logarithmic radius is still asymptotic to −(1/2)log α. The original radial lower bound yields the same π/2 constant.
+* If λ=∞, insert the rounded inner profiles with the exact far constants and no outer E gradient. Their Hessian-only cost gives limsup τ² times resistance ≤G. For the lower bound, use the same local scaled compactness. Outer radial Cauchy–Schwarz shows that the mismatch from an inner sector mean to its far square mean is O(sqrt(log(1/τ)/(ατ²)))=o(1), since λ→∞. Hence the four inner jumps obey the same minimum squared sum 1, giving liminf ≥G.
+
+Taking reciprocals proves the claimed equivalent along each convergent λ subsequence; compactness of the extended parameter interval then proves it for every joint sequence. In particular rounding is asymptotically consequential only at τ of order sqrt(log α/α) or larger. This compares continuum geometry/scales, not imaging resolution or manufacturing error.
+
+Run `python3 check.py | cmp - replay.txt`. The exact rational diagnostic checks the series-resistance reduction of the inner and outer jump costs. It is not a numerical estimate of G or a velocity solver.
