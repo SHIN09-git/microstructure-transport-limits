@@ -1,0 +1,4 @@
+R=2: fixed-point exponent approaches 2R/(R-1)
+R=5: fixed-point exponent approaches 2R/(R-1)
+R=10: fixed-point exponent approaches 2R/(R-1)
+all auxiliary steering signs verified by exact rational arithmetic
