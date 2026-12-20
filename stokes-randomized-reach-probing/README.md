@@ -1,0 +1,43 @@
+# Sharp randomized point-probe complexity for 3D no-slip permeability with known reach
+
+Author-checked mathematical sampling theorem, not a microporous imaging or solver-time claim. Boundary geometry preprocessing is taken from the [earlier curvature-limited reconstruction](https://github.com/SHIN09-git/microstructure-transport-limits/blob/b999613341211b991e45cfe9216148dac0769bf8/edge-transport/quadratic-reach-probing.md); the corresponding [scalar conductivity theorem](https://github.com/SHIN09-git/microstructure-transport-limits/blob/01dfe689f737361ca82222db5369b0a85cf2accf/edge-transport/randomized-reach-probing.md) was for a different variational problem. The additions are the second-derivative Piola change, the no-slip collar estimate and the resulting linearization of the Stokes compliance. The prerequisite [relative reach stability](https://github.com/SHIN09-git/microstructure-transport-limits/blob/ff4980fa43f7b674fafc8e612be936b701bc0900/stokes-relative-reach-stability/README.md) supplies the uniform boundary gradient estimate and first shape derivative.
+
+## Statement
+
+Fix the periodic unit three-cell, a known two-sided interface reach floor ρ>0 sufficiently small (e.g. ρ≤1/8), two nonempty phases and normalized forcing e. At chosen exact spatial locations an oracle returns the binary fluid label. For steady, periodic, unit-viscosity no-slip Stokes permeability P, the minimax number of such labels required for relative accuracy ε in k=e·P e with success probability ≥0.9 is Θ_ρ(ε^-2/3) as ε tends to zero. If k=0 the upper algorithm returns zero. Constants may depend on ρ and fixed geometric preprocessing parameters, not on how close k is to zero. Confidence 1−δ uses at most an additional O(1+log(1/δ)) factor in the upper bound. Exact reference geometry operations, PDE evaluation and surface-weight sampling computation are uncharged; these statements concern label complexity only.
+
+## Smooth reference and a second-derivative collar perturbation
+
+The prior label reconstruction gives a signed phase bracket of width O(h) from O_ρ(h^-1) labels in dimension three. A smooth reference Σ0 is obtained by mollifying the signed distance of an intermediate completion at scale ℓ comparable to sqrt(h) for fixed ρ. The signed-distance and curvature argument gives the same topology, reach ≥cρ, and a true normal displacement u(p) over Σ0 with |u|≤Ch and |∇_Σu|≤C√h; both surfaces have bounded second fundamental form. More quantitatively the normalized mollified distance has bounded Hessian and third derivatives O(1/ℓ) on the collar (differentiate the mollifier against the uniformly bounded local true Hessian, and use the O(h) signed-distance error after convolution). Implicit differentiation twice of d_true(p+u(p)n0(p))=0 gives bounded second derivatives of u on Σ0. The only third-reference-level contribution occurs multiplied by u=O(h), so this bound does not demand any unknown third derivative of the true surface.
+
+Choose T=id+V with V(p+s n0)=u(p)ζ(s/ℓ)n0, ζ=1 near zero and supported in a collar. The diffeomorphism maps fluid to fluid. On its support
+
+    |DV|≤C√h,  |D²V|≤C,  measure(support)≤C√h.
+
+For the second derivative note that normal chart curvatures are bounded, and derivatives D²n0=O(1/ℓ) enter multiplied by the shift, the collar height, or a first-height derivative; all are bounded at this scale. Along normal coordinate lines no slip gives ||Z||_{L²(collar)}≤Cℓ||∇Z||_{L²(collar)} for any velocity test Z. This follows from the one-dimensional fundamental theorem of calculus on each normal segment and the bounded chart Jacobian.
+
+## Relative shape linearization
+
+The periodic Piola transform sends divergence-free zero-trace velocities of the reference to those on the true fluid and preserves the velocity mean exactly as in the reach proof. Thus the linear forcing functional is unchanged. With F=DT, J=det F, B=F/J, the transformed gradient is (B∇Z+ the term (∇B)Z)F^-1; here (∇B)Z denotes ordinary multiplication/contraction of the Jacobian of B with Z. In the pulled-back dissipation a_T, first-order terms in DV and D²V are the derivative of the quadratic form, and its pointwise remainder at Z is bounded by
+
+    C ( |DV| |∇Z| + |D²V| |Z| )² .
+
+This follows by expanding F^-1,J,B around identity and noting the differentiated quadratic remainder in B is bounded by C|DV||D²V|. The local no-slip collar inequality makes the perturbation of the bilinear form O(√h) in relative operator norm on the reference energy space. In particular it remains coercive.
+
+Let U0 be the reference velocity, with ||∇U0||²=k0=e·P0 e. The local Stokes estimate at fixed ρ gives bounded |∇U0|≤C√k0 on the collar and |U0|≤Cℓ√k0 by no slip. Hence the first-order *quadratic-form* remainder at U0 is O(k0 h^(3/2)). The first-order change in the velocity optimizer costs no larger order: the bilinear perturbation a_T(U0,Z)−a0(U0,Z) is bounded by C√k0 h^(3/4)||∇Z||₂, by Cauchy–Schwarz, its restricted collar support and the collar inequality for Z. Completing the square in the supremum of fixed mean work minus dissipation proves k_true−k0 is the compliance's first shape derivative plus O(k0 h^(3/2)). The no-slip Hadamard formula therefore gives
+
+    k_true = k0 + ∫_Σ0 |∂_n U0|² u(p) dS + O(k0 h^(3/2)).
+
+Positive height means outward expansion of the fluid. The result can be derived first for smooth surfaces then by C² collar approximation and Piola continuity (the unknown interface has C²); the constants use only the displayed derivative bounds. Mean preservation also shows that if k0=0 then the load functional vanishes on both admissible velocity spaces and k_true=0.
+
+## Upper: one signed-height sample uses one label
+
+Choose a reference boundary point uniformly by area, and independently s uniform in [-Ch,Ch] containing the unknown height there. The quantity 2Ch(1_fluid(p+s n0)−1_{s<0}) has conditional expectation u(p) and magnitude at most 2Ch. Multiply by reference area and W(p)=|∂_n U0(p)|², computed in the known reference geometry. Its expectation is the signed linear correction above, and its magnitude is O_ρ(k0 h) by the uniform Stokes bound and reference area bound. Hoeffding with N=O_ρ(h²/ε²) draws at constant confidence makes this term accurate to O(k0 ε); the deterministically certified remainder is O(k0 h^(3/2)). Take h comparable to a sufficiently small multiple of ε^(2/3). Then O(h^-1) reconstruction labels and the random draws are both O(ε^-2/3). Small relative error referred to k0 is equivalent to relative error to k_true by the displayed estimate and elementary bounds (the first-order integral itself is O(k0 h)).
+
+## Lower: random small wall patches
+
+Use a flat periodic no-slip slit of fixed thickness and choose a coordinate normal for which e has tangential projection squared at least 2/3. Its tangential Poiseuille velocity has strictly positive constant W on the upper wall. The normal part of the forcing is a pressure gradient in the slit and remains so after the small upper-wall modifications. In disjoint tangential sites on spacing 4r, place N comparable to r^-2 possible smooth nonnegative bumps of height γr² and tangential radius r, each independently enabled with probability 1/2. Their C² norm has curvature bounded by Cγ, so the original and modified constructions satisfy reach ≥ρ for small enough γ. Test with the flat reference and cutoff collar width r; then |DV|=O(γr), |D²V|=O(γ). The same expansion with U0=O(r) in this collar has uniform total remainder O(γ²r³). The linear effect per bit is b comparable to γr⁴, so k_true=k0+b times the number of enabled bumps plus that uniform remainder. Choose γ sufficiently small that the remainder is a small fraction of b√N, whose order is γr³.
+
+Even grant a stronger oracle revealing the whole bit of the queried tangential site, if it has one. Fewer than N/2 adaptive reads leave at least N/2 independent fair unseen bits conditional on a fixed algorithm seed and its transcript. Their binomial count has maximum point mass O(N^-1/2). At accuracy ε≤c b√N the relative interval has additive width O(ε) since the family has bounded k. Accounting for the uniform remainder, it can cover only 1+O((ε+γ²r³)/b) count values. For small c and γ the conditional success probability is bounded below 0.9 uniformly; averaging seeds contradicts a uniform high-confidence algorithm. The scale ε comparable to r³ proves N comparable to ε^-2/3 on grid scales with asymptotically unit successive ratios. This is a permeability estimation lower bound, not merely geometry reconstruction.
+
+Replay verifies the dimension-three balance of labels, residual and random fluctuation exponents, not a fluid or imaging solver: python3 check.py | cmp - replay.txt.

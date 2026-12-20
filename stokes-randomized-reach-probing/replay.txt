@@ -1,0 +1,2 @@
+preprocessing/random labels balance epsilon^-2/3
+lower random fluctuation and Piola remainder both order r^3 with distinct gamma powers
