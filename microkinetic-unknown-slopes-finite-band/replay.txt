@@ -1,0 +1,4 @@
+3 DC 28 AC biases 36 positive frequencies 3
+4 DC 52 AC biases 64 positive frequencies 4
+5 DC 84 AC biases 100 positive frequencies 5
+finite nonresonance and frequency denominator checks verified
