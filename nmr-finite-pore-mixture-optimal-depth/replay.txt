@@ -1,0 +1,1 @@
+exact equal-volume parity construction Boolean moments and pulse gap: PASS
