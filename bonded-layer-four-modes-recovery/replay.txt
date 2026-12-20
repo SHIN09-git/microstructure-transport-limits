@@ -1,0 +1,4 @@
+complete compact rectangle interval cover: 185 boxes; maximum split depth 12
+four-mode derivative strictly positive along each first-ratio level
+analytic large-l lower bound: one-half theta/l^2
+PASS
