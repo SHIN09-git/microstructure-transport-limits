@@ -1,0 +1,2 @@
+three positive Arrhenius barrier gaps, fourteen exact complete-monotonicity recurrence orders
+PASS
