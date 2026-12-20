@@ -1,0 +1,1 @@
+exact signed two-center difference with both degenerate amplitudes: PASS
