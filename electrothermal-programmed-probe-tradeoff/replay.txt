@@ -1,0 +1,5 @@
+pair count 2 optimal ranks verified at all 3 nontrivial pattern budgets
+pair count 3 optimal ranks verified at all 5 nontrivial pattern budgets
+pair count 5 optimal ranks verified at all 9 nontrivial pattern budgets
+pair count 8 optimal ranks verified at all 15 nontrivial pattern budgets
+PASS

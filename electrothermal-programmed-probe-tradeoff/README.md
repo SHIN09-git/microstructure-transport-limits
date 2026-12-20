@@ -1,0 +1,25 @@
+# Sharp precision versus number of programmable thermal source patterns
+
+Author self-check; isolated-shell, finite-band electrothermal inverse model with known heat transfer and deterministic bounded errors. Not a noise or implementation guarantee. This extends the [two-port weak-anisotropy precision result](../electrothermal-weak-anisotropy-precision/README.md) and explains what extra independently programmable **spatial heating patterns** buy. These patterns are not merely J point heaters; the upper design requires control of finite-band heat-source projections.
+
+Consider one thermal shell with m conjugate Fourier pairs, real geometry parameter vector g=(g_1,...,g_m), g_j∈R². Known split thermal poles are −(a+δ z_j), a>0, known distinct real offsets z_j fixed, small δ>0. Other modes are absent in this analysis or exactly removed. Source pattern i contributes a bounded, known pair of projection coefficients b_ij∈R². It gives port readout
+
+    R_i(s)=sum_j (b_ij dot g_j)/(a+s+δ z_j).
+
+The spectrum may be observed anywhere on the imaginary s axis, at additive complex error at most ε per observation. The geometry class is a bounded neighborhood of small perturbations of a positive reference. Scaling the heat-source norm is bounded independently of δ, otherwise one could amplify without limit.
+
+For fixed patterns define linear moment rows B_(i,k) g=∑_j z_j^k b_ij·g_j. Let p be the smallest integer such that all rows through k=p have column rank 2m. Then sharp worst-case order is min(1, ε δ^(−p)) as δ↓0. If no such p exists, there is exact nonidentifiability even with entire noiseless curves. For 2≤J≤2m **programmable** source patterns, the optimal p is ceil(2m/J)−1, hence a sharp space-versus-frequency tradeoff. One pattern cannot recover both real components of every Fourier pair. More than 2m patterns need not improve the zero exponent.
+
+## Rank principle and sharp lower bound
+
+If the rows through p−1 are deficient, choose a unit vector v in their common null space (no constraints for p=0). At every imaginary s, expand each denominator to order p−1 in δ. All lower powers in δ from this v cancel and the geometric remainder is bounded by C δ^p uniformly, since the poles are bounded away from the imaginary axis. Perturb the positive reference by ±c min(1,ε δ^(−p))v for small fixed c; both obey the same reference transcript. This yields a matching lower bound irrespective of how often/where frequencies are observed. If the rows never span, a nonzero vector has all moments zero and hence per-pole residues zero in every pattern by distinct-offset Vandermonde, so exact nonidentifiability follows.
+
+For a possibly adaptive program choosing ≤J bounded spatial source patterns, follow the reference data and count rows: Jp constraints through order p−1 cannot eliminate dimension 2m if Jp<2m. Choose v after that recorded probe selection; its bounded perturbation makes every earlier observation consistent, so adaptivity of the pattern schedule cannot beat the dimension lower bound under adversarial error. This assumes a genuinely distinct source profile counts as a distinct pattern and that responses are normalized to the same drive scale.
+
+For upper, fix p+1 distinct physical frequency nodes for each pattern. Expanding R_i at those nodes, the first p+1 terms are a full-rank Vandermonde of (a+s)^(-1) applied to the scaled moments (−δ)^k B_(i,k)g, with linear remainder O(δ^(p+1)||g||). Invert this fixed Vandermonde, then divide each moment by its own known δ^k. The exact linear observation map in these coordinates differs by O(δ)||g|| from the full-column-rank moment operator, so for all small δ its inverse on the range is bounded. Transforming noise through those same divisions costs O(ε δ^(-p)). This is a proof from the true observation map; choosing to simply discard remainder terms would instead incur a bias.
+
+## Programmable optimal design
+
+Allocate the two real components of each Fourier pair to **different** patterns, using the two consecutive slots in the sequence 0,1,...,J−1,0,1,... for successive modes. Every pattern then holds at most ceil(2m/J) components, and no pattern contains two components of the same pole. Choose b_ij to select exactly these components. Within each pattern, its offset moment Vandermonde of orders 0 through ceil(2m/J)−1 recovers its full scalar vector. Hence p≤ceil(2m/J)−1, and rank counting proves equality in the optimal design. Desired finite real Fourier projections can be realized mathematically by a trigonometric source plus a sufficiently large constant to make it nonnegative, all rescaled to satisfy a power bound. The mean contribution can be known or separated at its known distinct thermal pole; in the isolated-shell model it is removed by assumption. This does not show that a laboratory can program arbitrarily localized/patterned heating without affecting the medium, nor that J arbitrary point ports attain the same rank index.
+
+Run `python3 check.py | cmp - replay.txt`. Verifies exact ranks of the programmed moment-row designs.
