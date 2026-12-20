@@ -1,0 +1,7 @@
+generation 0 first transfer coefficient 1 first differing depth moment 0
+generation 1 first transfer coefficient 2 first differing depth moment 1
+generation 2 first transfer coefficient 3 first differing depth moment 2
+generation 3 first transfer coefficient 4 first differing depth moment 3
+generation 4 first transfer coefficient 5 first differing depth moment 4
+generation 5 first transfer coefficient 6 first differing depth moment 5
+generation 6 first transfer coefficient 7 first differing depth moment 6
