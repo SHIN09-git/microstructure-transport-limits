@@ -1,0 +1,5 @@
+isotropic (rho exponent, phi exponent): [(6, -1), (6, -1), (6, -1)]
+Pisot: [(2, 1), (8, -2), (8, -2)]
+coplanar: [(2, 1), (2, 1), (14, -5)]
+determinant exponent pair (18,-3); all merge at rho^4 when phi~rho^2
+PASS analytic geometry is separate
