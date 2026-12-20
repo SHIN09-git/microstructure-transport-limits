@@ -1,0 +1,2 @@
+19 poles: exact interpolation and partial fractions; extra denominators suppress every tested tail
+four-point spectral moment cancellation and residual exact at three scales
