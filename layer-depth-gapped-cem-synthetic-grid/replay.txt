@@ -1,0 +1,5 @@
+48 points/cell: observed quadratic/cubic ratios on 128,256,512 cell sequence
+96 points/cell: observed quadratic/cubic ratios on 128,256,512 cell sequence
+two angular refinements agree within 1% on corrected error
+one deterministic per-real-quadrature noise pattern: gain error <1e-6, contact RMS <1e-5
+PASS
