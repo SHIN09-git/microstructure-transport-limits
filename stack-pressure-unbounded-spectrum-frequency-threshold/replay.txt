@@ -1,0 +1,2 @@
+positive reweighting tail inequality holds on all eight subsets of a rational 3-atom law
+fast-tail aliases: uniform first moment < 2, W1 >= 9/10, bounded harmonic error O(1/R)
