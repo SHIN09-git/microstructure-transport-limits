@@ -1,0 +1,2 @@
+slit nonzero first-order relative change: PASS
+throat dissipation r^-3, permeability r^3, changed volume r^3
