@@ -1,0 +1,2 @@
+106: 27 original rows; max residuals 0.346556, 0.387253 mV; capacity proxy increase 15.083738%
+169: 25 original rows; max residuals 0.204433, 0.202115 mV; capacity proxy increase 14.553700%
