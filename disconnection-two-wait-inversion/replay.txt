@@ -1,0 +1,1 @@
+exact three-by-two and four-plus-two reciprocal-wait recurrence: PASS
