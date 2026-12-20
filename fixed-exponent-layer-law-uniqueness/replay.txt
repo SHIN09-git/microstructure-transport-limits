@@ -1,0 +1,2 @@
+inverse Taylor coefficients and exceptional-subsequence tests pass
+two distinct four-level laws agree exactly at p=2
