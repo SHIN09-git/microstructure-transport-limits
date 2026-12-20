@@ -1,0 +1,6 @@
+005 lower 0.0463558% central mass 8 exact Bernstein leaves
+005 upper 1.6535550% central mass 16 exact Bernstein leaves
+006 upper 0.0021282% central mass 8 exact Bernstein leaves
+006 onset 1.7 feasible: max Matsubara discrepancy 0.000000647683
+006 onset >=1.8 impossible: expectation <= -0.000000153229 11 exact Bernstein leaves
+all source Gaussian weights, reference responses, and candidate residual signs enclosed rationally
