@@ -1,0 +1,3 @@
+Homogeneous flux and amplitude derivative: 27
+Positive local flux eliminations: 162
+PASS
