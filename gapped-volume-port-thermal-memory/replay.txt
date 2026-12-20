@@ -1,0 +1,1 @@
+two-memory example: Poisson slope 42/17 > C throughout modes lambda >= 1
