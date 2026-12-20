@@ -1,0 +1,2 @@
+exact ratio recovers thickness squared 4 under isotropy, while the anisotropic gauge preserves every sheet readout
+PASS
