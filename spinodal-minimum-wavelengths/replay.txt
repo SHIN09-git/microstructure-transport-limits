@@ -1,0 +1,1 @@
+exact three-wavelength alias and rank-two obstruction: PASS
