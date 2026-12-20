@@ -1,0 +1,5 @@
+the resistance-coordinate coefficient equals -15/64 exactly
+lambda=4: scaled gap approaches the exact coefficient
+lambda=8: scaled gap approaches the exact coefficient
+lambda=16: scaled gap approaches the exact coefficient
+lambda=32: scaled gap approaches the exact coefficient
