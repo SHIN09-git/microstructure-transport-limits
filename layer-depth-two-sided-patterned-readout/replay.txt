@@ -1,0 +1,4 @@
+one-face compatible depth diameter < 23/10000
+two-face compatible depth diameter <= 1/37500
+one-drive transmitted-current diameter <= 1/1500
+PASS
