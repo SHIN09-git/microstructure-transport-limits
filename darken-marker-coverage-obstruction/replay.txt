@@ -1,0 +1,3 @@
+outer similarity roots bracketed between +/-1/8 and +/-3/16
+strictly positive intrinsic laws and same D_* exact
+PASS
