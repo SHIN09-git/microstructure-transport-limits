@@ -1,0 +1,1 @@
+exact quadratic relaxation, squared response scaling and release-rate balance: PASS
