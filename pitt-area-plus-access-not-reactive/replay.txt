@@ -1,0 +1,4 @@
+interaction mean in units of 1/(2pi): 2
+centered row-sum square times pi^2: 3/50
+resistance gap coefficient times pi^2 before inverse-L difference: 1/150
+positive reaction penalty: 1/(B*pi) for every fixed finite B
