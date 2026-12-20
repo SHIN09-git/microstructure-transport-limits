@@ -1,0 +1,2 @@
+9 exact moment matches and illustrative opposite MGF extremizers
+PASS
