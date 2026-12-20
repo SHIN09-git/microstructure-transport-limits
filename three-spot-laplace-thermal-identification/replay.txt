@@ -1,0 +1,1 @@
+three-spot ratio for sizes 1,4,9: strictly ranges between 5/27 and 1
