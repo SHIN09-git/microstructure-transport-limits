@@ -1,0 +1,2 @@
+106: 27 two-window readings; max residuals 0.400005, 0.400002 mV; refitted capacity ratio gap 38.751768%
+169: 25 two-window readings; max residuals 0.400009, 0.400001 mV; refitted capacity ratio gap 34.677321%
