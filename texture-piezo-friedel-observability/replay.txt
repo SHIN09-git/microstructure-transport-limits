@@ -1,0 +1,1 @@
+exact odd harmonic sign and Friedel/Bijvoet structure amplitude checks: PASS
