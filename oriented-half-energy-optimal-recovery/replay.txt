@@ -1,0 +1,3 @@
+Rational positive-root checks: 88
+Equal-diagonal transfer reflection: PASS
+One-derivative rate balance: PASS
