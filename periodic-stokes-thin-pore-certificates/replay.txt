@@ -1,0 +1,6 @@
+disk: unit flux, axial energy 8, quadratic coefficient 32/3
+quartic: A^2=-1/9, AB+B^2=-39/9 after periodic integration
+geometry: type-I duration 1/2, inverse sum 27, inverse-cube difference 10125/4
+geometry: both inverse-length control derivatives nonzero
+moving disk: equal speed, curvature correction -1/6, n=2 vs n=1 exact difference prefactor -2
+PASS exact arithmetic; analytic proof and physical validation not replaced
