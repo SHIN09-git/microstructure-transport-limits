@@ -1,0 +1,5 @@
+positive finite local split 50/429
+positive finite local split 1/17952
+positive finite local split 1058/18165
+slab inverse kernel form and weighted tail contraction checked
+PASS
