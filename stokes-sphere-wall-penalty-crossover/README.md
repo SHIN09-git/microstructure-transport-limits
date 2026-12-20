@@ -1,0 +1,39 @@
+# Dilute spherical wall penalties: exact response crossover with unchanged aggregate observables
+
+Author-checked variational model, not independent review, instrument data or a constitutive law for fluid inside particles. Classical [Allaire slip homogenization](https://doi.org/10.1002/cpa.3160440602) retains exact no penetration and has a capacity-controlled critical particle radius of order ℓ³ in three dimensions. Here the radius is ℓ² and both wall velocity components may have finite separately adjustable dissipation. The distinct transition in those penalties is precisely identified and can coexist with the [fixed-positive-contrast exact elastic/electrical calibration](https://github.com/SHIN09-git/microstructure-transport-limits/blob/ac9dda82141541f9b504f17e1f42633f076ffdb6/stokes-hidden-drag-matched-observables/README.md).
+
+## Model and result
+
+Let Y be a smooth fixed fluid region of a unit periodic cell, with a solid complement of positive volume. The old wall has no slip. In each cubical mesh cell of spacing ℓ entirely in the fluid and beyond a fixed number of grid spacings from its boundary, place a detached solid sphere of radius r=ℓ² at its center. One may also include isolated smaller spheres near the selection boundary, staying a fixed multiple of ℓ away from the old wall. On spherical walls define the dissipative form
+
+    Eℓ(v)=2∫_(Yℓ) |Dv|² + ∑_spheres ∫ [β_n|v·n|² + β_t|v−(v·n)n|²],
+
+where D is the symmetric gradient, v is divergence free in the remaining pore and β_n,β_t≥0; an infinite coefficient imposes the indicated zero trace. This allows finite normal seepage at a penalized obstacle, and is **not** conventional Navier slip unless no penetration is imposed. One may require zero total normal flux on each sphere: the conclusions are unchanged. With forcing e define response e·Pℓe as the supremum of 2∫ e·v−Eℓ(v).
+
+* If ℓβ_n→α_n and ℓβ_t→α_t both finite, Pℓ converges to the Stokes–Brinkman response on the clean pore Y, with the same exterior no slip and bulk drag coefficient (4π/3)(α_n+2α_t). The zero pair gives the ordinary clean Stokes response.
+* With B=max(β_n,β_t)>0, the response obeys Pℓ ⪯ C[ℓ+1/(ℓB)] I, interpreting 1/∞ as zero. Thus if ℓB→∞ the cloud quenches flow, including perfectly slipping spherical walls with strict no penetration (β_n=∞, β_t=0).
+* At fixed positive elastic and electrical constituent coefficients, both complementary effective conductivities, the full isotropic elastic tensor, hard volume, true interface area and second area-normal tensor can be made exactly equal in clean and cloud specimens throughout this process. Both retain their old phase winding carriers and fluid connectivity, but the added hard spheres are detached so the entire cloud hard phase is not connected. No reach floor or manufactured material is claimed.
+
+## Uniform estimate including infinite wall penalties
+
+Extend v into each sphere with symmetric-gradient cost bounded by that on its two-radius annulus. To do this subtract an annular rigid motion via the scaled annulus Korn inequality, apply a usual H¹ extension to the remainder (its scaled L² and gradient are controlled), and re-add the rigid motion. After zero extension across the old no-slip wall, the resulting periodic U has ||D U||²≤C Eℓ(v). The full-torus Korn inequality ||∇U||²≤2||D U||² follows mode-by-mode, and the positive-volume zero set gives an H¹ bound by the same energy. No divergence condition on U inside a ball is needed.
+
+On a full cell Q let m_Q be the mean of U. The scaled trace inequality on the spherical shell, followed by the cube mean-zero Sobolev inequality, gives
+
+    ∫_(∂B_r) |v−m_Q|² ≤ C r ||∇U||²_(L²(Q)).
+
+In detail, the trace is bounded by C[r⁻¹∫_shell |U−m_Q|²+r∫_shell |∇U|²], and Hölder bounds the first integral by C r²||U−m_Q||₆². For a constant vector m, the squared normal and tangential traces integrate to (4π/3)r²|m|² and (8π/3)r²|m|² respectively. Use the component with coefficient B and the trace inequality to control ℓ³|m_Q|² by C[(ℓ³/r)||∇U||²_Q+ℓ³/(B r²) times the sphere's penalty]. If B=∞, the specified component of v vanishes and the penalty term drops. Add ordinary cell Poincaré. The missed region is contained in a fixed O(ℓ) smooth-wall collar, whose L² norm is bounded by Cℓ(||U||²+||∇U||²) by the one-dimensional normal trace inequality. Absorb the small term proportional to ||U||². Substituting r=ℓ² yields ||v||²≤C(ℓ+1/(ℓB))Eℓ(v), proving the response upper bound.
+
+## Critical limit
+
+Bounded-energy extensions converge weakly in H¹ and strongly in L² along subsequences. Their divergence is zero outside the inserted balls and macro solid, and the balls have total volume O(ℓ³), so the divergence tends weakly to zero. The limit has zero trace on the old wall. Bulk lower semicontinuity applies to strains multiplied by the remaining-fluid indicator: the bounded strains on the disappearing balls contribute weakly zero, so the lower limit is at least 2∫_Y |Dv|².
+
+For spheres in full mesh cells, replacing their traces by m_Q changes the square root of the summed wall energy by at most [C B r ||∇U||²]^(1/2)→0. Their mean-vector wall energy is exactly (4π/3)r²(β_n+2β_t)∑_Q |m_Q|². Stepwise cell means converge strongly in L² by cube Poincaré and strong convergence of U, and the smooth-wall omitted collar contributes vanishing limit mass. Thus the lower limit is at least the bulk term plus (4π/3)(α_n+2α_t)∫_Y |v|². For the upper limit, restrict any smooth solenoidal no-slip test velocity on Y to the perforated pore. It already has zero integrated normal flux on each sphere by divergence, if this optional condition is imposed. Its energy converges to the same expression by Riemann sums; optional sub-radius spheres within O(ℓ) of the threshold contribute o(1). Approximate general no-slip solenoidal test velocities in H¹ on the smooth pore. The forcing integrals converge; the uniform Korn estimate controls maximizing sequences. These two bounds give the claimed response convergence, with tensor convergence by polarization. This proof does not determine a sharp rate at criticality.
+
+## Keeping the exact calibration
+
+Use the six strict face signs and the reserve volume cap of the linked elastic/electrical/area calibration. Use a periodic cube mesh invariant under its proper tetrahedral rotations. To avoid discontinuous parameter-dependent counts, take sphere radius r times a smooth cutoff of signed wall distance divided by ℓ, equal to zero near the old solid and one sufficiently far in the fluid. Creating or removing a zero-radius sphere changes neither the phase in measure nor area discontinuously. All supports stay separated, and any partial-radius spheres are in O(ℓ) wall neighborhoods. Correct the vanishing volume O(ℓ³) by the old cap and preserve the strict clearance margin. Sphere area is O(ℓ), and the changes in the uniformly elliptic effective fields tend uniformly to zero by the existing primal/dual compactness proof. The same strict box equations yield the exact common tensors, volume and true area. Proper tetrahedral symmetry gives the second area-normal law M=S I/3. The no-slip core trial on the clean specimen keeps its directional response bounded below. The supercritical bound is uniform over the smooth compact clean family. In the finite-penalty regime, take a subsequence of fitted cloud parameters converging to a clean reference: the same proof works along converging smooth macro domains by zero extension and smooth recovery fields transported by the clean-domain maps. The limit is the corresponding clean-domain Brinkman model, not a statement that arbitrary fitted parameter sequences select the same pore shape.
+
+## Reproduction
+
+Run `python3 check.py | cmp - replay.txt`. The exact rational scale checks certify the powers and spherical coefficient ratios; they do not simulate a fluid or verify a wall law experimentally.

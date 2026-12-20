@@ -1,0 +1,2 @@
+eight dyadic grids: volume l^3, area l, symmetric-gradient capacity scale l
+critical normal / tangential wall penalties produce alpha_n + 2 alpha_t in units 4 pi/3
