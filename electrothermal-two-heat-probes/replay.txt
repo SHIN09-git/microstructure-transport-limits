@@ -1,0 +1,3 @@
+one anchored thermal readout distinguishes exact example: 587/360 593/360
+adjacent two-port phase condition checked across both size parities
+PASS
