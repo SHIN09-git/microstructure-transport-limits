@@ -1,0 +1,2 @@
+critical normal spring: curved 23/50 straight 14/5
+exterior unit-displacement energy: curved 69/196 straight 42/43
