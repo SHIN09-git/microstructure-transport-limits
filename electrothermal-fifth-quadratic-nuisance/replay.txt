@@ -1,0 +1,3 @@
+illustrative phase ratio imaginary part -699/1924
+all test imaginary signs strictly negative; real nuisance cannot cancel
+PASS
