@@ -1,0 +1,2 @@
+unit traction and free eigenstrain polynomials: exact over 12 tests
+quadrupole transformed impedance and inverse elastic ratio: exact
