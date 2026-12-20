@@ -1,0 +1,3 @@
+two-row graph coefficients, windings, and vanishing cross term: exact
+staggered cube divergence-free trial bulk=16/15 and face=4/5
+finite r sigma=10: aligned/staggered resistivity >= 165/136
