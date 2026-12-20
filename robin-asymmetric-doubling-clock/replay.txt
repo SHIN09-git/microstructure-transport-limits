@@ -1,0 +1,2 @@
+exact full-spectrum endpoint comparisons and illustrative asymmetric doubling checks
+PASS
