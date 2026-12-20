@@ -1,0 +1,3 @@
+independent cell likelihood factors give the exact product posterior
+periodic divided-difference drift identity is exact
+sup and average observation-budget powers balance
