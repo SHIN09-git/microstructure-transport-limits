@@ -1,0 +1,4 @@
+80 shift ratio strictly greater than 1.14 and conditional Arrhenius kJ/mol > 460
+85 shift ratio strictly greater than 1.15 and conditional Arrhenius kJ/mol > 480
+105 temperature-uncertainty/order witness survives at 0.183
+PASS
