@@ -1,0 +1,2 @@
+Exact phase-curvature and two-sample sign factors: PASS
+Exact 3-phase gap > 0.021 and noise allowance at 1/5000 rad: PASS
