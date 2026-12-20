@@ -1,0 +1,2 @@
+normal-limited cutoff 2 versus tangent-only cutoff 9/4
+q=35/16, x=9/8: real tangent roots but wrong surface spectral sign
