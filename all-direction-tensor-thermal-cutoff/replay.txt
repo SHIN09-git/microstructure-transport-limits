@@ -1,0 +1,1 @@
+axis cutoffs 1/4 and 1/3; strict oblique all-direction cutoff 2/9
