@@ -1,0 +1,4 @@
+known shear plateau ratio 3/2; exactly two passive assignments
+poles: 1 zeros: 3/2
+poles: 4 zeros: 6
+PASS
