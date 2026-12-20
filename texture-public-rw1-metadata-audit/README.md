@@ -1,0 +1,17 @@
+# A pinned public steel pole-figure sample has conflicting embedded and filename index labels
+
+Research note, author self-checked; no independent review, reprocessing of measured intensities, or upstream report. This is a **read-only metadata audit** of the public MTEX sample's three small steel RW1 exports, not an assertion that the original experiment selected the wrong peaks and not a criticism of a real material result. It complements the [cubic reflection sensitivity theorem](../texture-pole-figure-count/README.md) and the separate [public EBSD orientation-row replay](../texture-public-ebsd-replay/README.md). Neither the original sample nor upstream source was modified.
+
+Sources: [mtex-data steel sample directory pinned to f7ae0ba](https://github.com/mtex-toolbox/mtex-data/tree/f7ae0ba795fa5d5a54db7edbac71d4b02bc26a3d/PoleFigure/steel), MTEX Contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The current pinned [RW1 importer](https://github.com/mtex-toolbox/mtex/blob/b29aff9359cfc0f4527c7f838a8456d0a1752e54/interfaces/loadPoleFigure_rw1.m) reads the first 54 bytes as description and takes the indices from its embedded hkl text, not from the filename. For these files the byte geometry falls into its 73-by-18 fallback branch: 3034 bytes, 406-byte leading block, 1314 little-endian signed-16 intensity entries. The import code uses theta 0:5:85 degrees for that grid. We do not interpret the intensity channel, normalize it to mrd, or use it for elasticity here.
+
+| File label | Literal embedded hkl | Candidate encoded 2θ | Lattice a from file label | Lattice a from embedded label |
+|---|---|---:|---:|---:|
+| 110 | 111 | 44.80° | 2.85863 Å | 3.50110 Å |
+| 200 | 200 | 65.15° | 2.86135 Å | 2.86135 Å |
+| 211 | 220 | 82.46° | 2.86275 Å | 3.30562 Å |
+
+The angle and wavelength are **byte-level candidate interpretations**, not a certified manual for every RW1 vendor field: little-endian doubles at zero-based offsets 186 and 54 give the listed angles and the common value 1.54056 Å. Bragg's law with a cubic metric then produces a consistent approximately 2.86 Å lattice across the filename indices (spread under 0.3%) and not across the literal header indices. The filename set is also compatible with body-centered-cubic selection (even h+k+l); embedded 111 would be absent for one ideal monatomic bcc phase. This is strong evidence to investigate the header before treating it as the crystal axis, not independent specimen metadata, and not a license to silently remap an unknown multiphase sample. Requires confirmation against original acquisition or an independently identified phase before using the steel figures as ground truth.
+
+The issue can materially affect the ideal elastic readout: the {111} cubic K₄ is −4/15, versus −1/10 for {110}. For the *same correctly normalized complete pole moment*, using the embedded {111} instead of {110} would scale the inferred fourth harmonic by 3/8. The other mismatch {220}↔{211} happens to leave this particular K₄ factor at −1/10, although the normals are inequivalent and higher harmonics need not agree. Since these raw figures are incomplete, the factor is a sensitivity example, not an inference of the actual sample texture.
+
+Run python3 check.py | cmp - replay.txt. The script includes only the needed byte prefixes (194 bytes per source), immutable Git blob and whole-file SHA256 receipts. Full intensity payloads are not copied. Attribution: MTEX Contributors; changes: truncated metadata prefixes and a derived Bragg check.

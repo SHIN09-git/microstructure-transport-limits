@@ -1,0 +1,4 @@
+AcAR110p.rw1 header 111 2theta 44.80 a(fname) 2.85863 a(header) 3.50110 K4 fname/header -0.10000/-0.26667
+AcAR200p.rw1 header 200 2theta 65.15 a(fname) 2.86135 a(header) 2.86135 K4 fname/header +0.40000/+0.40000
+AcAR211p.rw1 header 220 2theta 82.46 a(fname) 2.86275 a(header) 3.30562 K4 fname/header -0.10000/-0.10000
+pinned RW1 byte-prefix metadata and cubic Bragg candidate checks: PASS
