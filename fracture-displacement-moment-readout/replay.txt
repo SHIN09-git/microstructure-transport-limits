@@ -1,0 +1,1 @@
+two exact antiplane moment coefficients and sharp displacement-noise balance: PASS
