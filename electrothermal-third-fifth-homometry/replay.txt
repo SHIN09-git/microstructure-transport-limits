@@ -1,0 +1,4 @@
+s 0 matched third harmonic 2011/90 fifth-harmonic gap -1/54
+s 1 matched third harmonic 53047/6930 fifth-harmonic gap -3/8855
+s 2 matched third harmonic 404029/86940 fifth-harmonic gap -9/208978
+PASS
