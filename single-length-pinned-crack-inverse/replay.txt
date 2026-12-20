@@ -1,0 +1,6 @@
+same Floquet trace, different positions, both half-line energies agree
+N=8: nonconstant layering signal approaches 2 on the N^(-2) scale
+N=16: nonconstant layering signal approaches 2 on the N^(-2) scale
+N=32: nonconstant layering signal approaches 2 on the N^(-2) scale
+N=64: nonconstant layering signal approaches 2 on the N^(-2) scale
+N=128: nonconstant layering signal approaches 2 on the N^(-2) scale
