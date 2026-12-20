@@ -1,0 +1,3 @@
+same magnitude, different vectors, common anchor, both fixture maps stable
+same-jump traction perturbation is the dual-gradient perturbation divided by 1-A
+PASS
