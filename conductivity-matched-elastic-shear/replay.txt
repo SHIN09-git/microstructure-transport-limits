@@ -1,0 +1,6 @@
+calibration-axis seed 85,97,62 /101; expanded squared-clearance lower bound 49/20402
+strong isotropy knob: exact rational anisotropy signs bracket 3/5
+macro seed offsets /101: axis 92,7,55; body diagonal 73,61,45; reservoirs 19,85,24
+all 24 macro curves plus 13 hub/reservoir centers: squared-clearance lower bound 121/20402
+exact second moment I/3 both; strong isotropic fourth moment; xy-shear energy 4/15 vs zero at disconnect
+PASS rational geometry and moments; analytic neck/area proof is separate
