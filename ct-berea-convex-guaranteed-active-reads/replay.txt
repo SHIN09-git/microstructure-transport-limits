@@ -1,0 +1,3 @@
+512 q milli 1002 linear guaranteed ppm 1339 convex guaranteed ppm 1341 adversarial upper ppm ceiling 1342 convex actual ppm 29732 sum actual ppm 86446 random median ppm 5388
+2048 q milli 1003 linear guaranteed ppm 2404 convex guaranteed ppm 2411 adversarial upper ppm ceiling 2412 convex actual ppm 66224 sum actual ppm 176569 random median ppm 23022
+PASS
