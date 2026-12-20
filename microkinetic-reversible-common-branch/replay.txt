@@ -1,0 +1,4 @@
+2 1080/283 -874 -1007
+3 7290/1307 -17057/3 -21659/3
+5 337500/48131 -312971/5 -87299
+forward predecessor and shifted successor agree
