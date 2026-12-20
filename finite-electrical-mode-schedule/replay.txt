@@ -1,0 +1,7 @@
+rank 1 minimum support 2 on the signed binary cube
+rank 2 minimum support 4 on the signed binary cube
+rank 3 minimum support 8 on the signed binary cube
+J 1 mode settings 24
+J 2 mode settings 96
+J 3 mode settings 320
+J 4 mode settings 960
