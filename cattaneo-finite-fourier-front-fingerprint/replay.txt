@@ -1,0 +1,3 @@
+Exact nonreal branch root coordinates: PASS
+Exact Möbius branch coefficient with nonzero denominator: PASS
+Exact finite-layer difference factor: PASS
