@@ -1,0 +1,2 @@
+Rational normal-rescaling comparison: PASS
+Blind and nonblind strip-width witnesses: PASS
