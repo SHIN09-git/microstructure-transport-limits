@@ -1,0 +1,4 @@
+3 chosen nodes: scattered reciprocal sum is below the first-3 sum
+8 chosen nodes: scattered reciprocal sum is below the first-8 sum
+15 chosen nodes: scattered reciprocal sum is below the first-15 sum
+phase-averaging lower bound on a unit interval is strictly positive for every starting phase
