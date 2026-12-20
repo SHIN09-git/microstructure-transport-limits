@@ -1,0 +1,36 @@
+# Isochoric and single-slip priors in axial diffraction tomography
+
+Author-checked mathematical materials draft; no independent review or experiment.
+
+The [general equilibrium-stress inverse](https://github.com/SHIN09-git/microstructure-transport-limits/tree/8fe46cdafe426cb0123a91ec3dcbd56ccc58f114/eigenstrain-five-axes) requires five full axial scalar fields for a uniformly stable inverse with unrestricted eigenstrain. Here two physically different restrictions have different consequences. Plastic incompressibility alone does **not** remove the counterexamples. A known single slip system in an infinite homogeneous medium strongly improves the inverse, but stresses and slip amplitudes still have different observability. This helps distinguish general equilibrium from constitutive or finite-basis priors in [Uzun–Korsunsky eigenstrain tomography](https://doi.org/10.1016/j.actamat.2025.121872). The fields are ideal resolved axial strains, not raw intensity or an experimental alloy history.
+
+## Merely trace-free eigenstrain preserves the general counterexamples
+
+For homogeneous isotropic C, take any compact double-curl stress σ=inc F from the general lower bound (including constant prefactors/sign changes in F). Its trace is Δ trF−∂_i∂_j F_ij. Let u=(grad trF−div F)/(2μ+3λ), using the Lamé constants and the same double-curl sign convention. Then div u=tr(C⁻¹ σ). Choose ε*=sym grad u−C⁻¹σ. It is smooth, compactly supported and **trace free** by construction; stress and every axial measurement are unchanged, and u vanishes near the boundary. In particular the familiar plastic-incompressibility condition cannot by itself justify a uniform one-, two-, three- or four-axis inverse. This argument does not impose a nonlinear slip history, yield constraint or heterogeneous plastic admissibility, and does not extend the trace correction unchanged to variable C.
+
+## A known single slip direction: exact formulas
+
+Now use an infinite homogeneous isotropic medium, with no additional external loading and the decaying elastic solution for compactly supported scalar amplitude p. The known single slip-system strain tensor is S=(e₁ e₂ᵀ+e₂ e₁ᵀ)/2; ε*=pS. The two e vectors are the known slip direction and slip plane normal up to rotation. They are orthogonal. For unit Fourier direction n=(x,y,z), let P=I−nnᵀ. Equilibrium implies traction components σ n=0, while total compatible strain has zero tangential block. Solving isotropic Hooke's law then yields
+```
+ε̂_e(n) = p̂ [−P S P + q tr(P S P) n nᵀ],   q=ν/(1−ν),  −1/2<q<1 .
+```
+In particular tr(P S P)=−xy and σ̂=C ε̂_e. The symbol vanishes exactly at n=±e₁ or ±e₂: the quadratic form x₁x₂ vanishes identically on a two-dimensional subspace only if that plane is one of its factor planes. Near either compatible direction its norm is comparable to angular distance, because its two tangential-direction derivatives at that normal give linearly independent tangential matrices. For example at e₁ the tangential PSP variations include −y e₂e₂ᵀ and −z(e₂e₃ᵀ+e₃e₂ᵀ)/2.
+
+**Stable stress with three explicit axial views.** Choose normalized v_±=(e₁±e₂)/sqrt2 and v₃=(e₁+e₂+e₃)/sqrt3. The first two give the sum and difference corresponding to
+```
+ε₁₁+ε₂₂ = p̂ xy[2−(1+q)(x²+y²)],
+ε₁₂ = −p̂[z²/2+(1+q)x² y²].
+```
+The bracket in the first formula is uniformly positive. Both vanish together only at the compatible directions. At e₁, the first formula has nonzero y derivative and the v₃ readout has nonzero z derivative (its ε₁₃+ε₂₃ contribution); at e₂ the roles of x,y exchange. These derivatives are independent at both points, and the same holds at their antipodes. Hence by compactness and the local first-order bounds, the joint three-channel amplitude uniformly dominates the full elastic strain (and therefore stress) amplitude. Plancherel gives a bounded stress inverse on this single-slip class. It is not asserted that three is minimal; some more careful two-axis designs might do better than the bisector pair just considered.
+
+**One axial view cannot stably recover single-slip stress.** At a compatible direction the first derivative of the full symbol in the two tangent perturbations is injective, whereas any first derivative of a scalar view has a nontrivial tangent null direction. Approach along that direction: the scalar readout vanishes to second order or higher while full stress vanishes to first order. For each such noncompatible direction form a fixed-support scalar wave packet concentrated at a carrier N n (taking N→∞ first); its observed-to-stress norm ratio tends to the same symbol ratio. Let the angle then approach compatibility. This precludes uniform L² stability even with this mechanically restrictive prior. For the particular pair v_±, perturbing e₁ in the z direction likewise gives quadratic observation versus linear stress, so that two-axis design is not a bounded stress inverse. These are conditioning statements, not claims of an exact invisible compact slip amplitude.
+
+## Optimal bounded-support slip-amplitude rate, even with more measurements
+
+If p has support in a fixed bounded set and a fixed H^s norm budget with s>0, v_± alone already give worst-case L² amplitude uncertainty of order ε^(s/(s+1)), the same exponent possible even with the whole resolved elastic strain tensor. This differs from exact stability of stress using three views.
+
+For the upper bound the above v_± formulas give a uniform positive multiplier lower bound away from the compatible directions. Near ±e₁ the first multiplier controls at least c|ξ₂|/|ξ|, and near ±e₂ at least c|ξ₁|/|ξ|. Exclude the two coordinate frequency slabs |ξ₁|<d and |ξ₂|<d for sufficiently small fixed d. The bounded-support partial-Fourier estimate from the [sparse-axis rate proof](https://github.com/SHIN09-git/microstructure-transport-limits/tree/b2ca902fd8e18d2c3078c44e239519d5d45e06cb/eigenstrain-sparse-axis-rates) puts at most half an amplitude's energy in those slabs. Off them at |ξ|≤N the amplitude is bounded by C N times the joint observation. The H^s tail is O(N^(−s)); absorb the slab mass and optimize. This argument needs support of p, not support of elastic stress (which can extend outside the eigenstrain).
+
+For the lower bound choose p_N=N^(−s) ψ(x) cos(N x₁) for a fixed compact bump. Its amplitude norm is ≍N^(−s), while the whole elastic strain norm is O(N^(−s−1)): the smooth angular symbol is zero at ±e₁ and grows at most linearly nearby; for a shifted Fourier envelope it is bounded by C min(1,|η|/N) when |η|≤N/2 and bounded off that domain. Use the fixed smooth envelope's H¹ norm to control both. Opposite amplitudes can therefore share a midpoint noisy record. If a nonnegative amplitude is required locally, these small perturbations may be superposed around a smooth positive baseline on ψ's support, with no change in the bound. This is an ideal constitutive prior and no such sign or history is assumed in the general problem.
+
+Run `python3 check.py | cmp - replay.txt` with SymPy for the exact elastic-strain symbol and leading derivatives. The infinite-medium setting and known slip-frame prior are substantive and do not describe a finite arbitrary traction-free specimen. No claim is made about experimentally identifying a slip orientation, actual plastic slip signs, journal ranking, or shared novelty of the fixed-angle inverse.
