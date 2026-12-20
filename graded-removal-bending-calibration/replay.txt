@@ -1,0 +1,3 @@
+positive Lyapunov matrix determinant 13/4, identity J^T Q+QJ=-I
+normalized bending trace and endpoint equations verified
+PASS
