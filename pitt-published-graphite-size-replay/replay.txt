@@ -1,0 +1,8 @@
+printed table: Rh=10.532301719 um, Rrms=14.288325654 um, A/V=284838.023071 1/m
+area-equivalent reference D/D_true: early=1, integral=0.543355295, tail=0.084650483; ratio=11.81328162
+hypothetical one-cell sensitivity: 11.73283113
+u=0.25: deficit=7.913587120e-04, normalized slope=1.387104487
+u=0.50: deficit=4.109687052e-05, normalized slope=1.104737407
+u=1.00: deficit=2.202305081e-07, normalized slope=1.033569503
+u=2.00: deficit=9.921713741e-12, normalized slope=1.003838933
+1% tail bound sufficient at dimensionless time 3.80789891
