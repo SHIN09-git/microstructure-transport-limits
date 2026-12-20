@@ -1,0 +1,2 @@
+Half-line Green cancellation: 210
+Endpoint and square-root coefficient: PASS
