@@ -1,0 +1,9 @@
+lambda=0.95, floor=0.9025: 0.925538 0.869604 0.903846
+rounding boxes: [0.910972,0.940231] [0.856418,0.882892] [0.891047,0.916725]
+lambda=0.85, floor=0.7225: 0.795152 0.568317 0.698142
+rounding boxes: [0.781436,0.808987] [0.559127,0.577570] [0.687311,0.709039]
+lambda=0.65, floor=0.4225: 0.430829 0.207742 0.252495
+rounding boxes: [0.419343,0.442421] [0.202524,0.212992] [0.246311,0.258711]
+five strict affine-only exclusions; two rounding-straddling rows
+separate uniform multiplier null: one strict exclusion
+tilted-layer ratios approach and lie above the sharp affine floor
