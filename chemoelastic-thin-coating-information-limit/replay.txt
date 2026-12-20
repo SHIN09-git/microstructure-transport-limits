@@ -1,0 +1,2 @@
+leading normalized thickness and both moduli invert exactly
+18 rational comparisons, including k=10^7 or h^-2: change <= h; at k=0 change > h/10
