@@ -1,0 +1,1 @@
+exact CLM constant translation, invariant bulk coefficient and boundary cross signature: PASS
