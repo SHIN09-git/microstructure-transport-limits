@@ -1,0 +1,4 @@
+recovered kappa,S and two poles: 4/9 4/9 8/9 13/9
+recovered kappa,S and two poles: 1 1 2 13/4
+distinct matched-reference Robin normal impedances at H=1: 229/102 41/18
+PASS
