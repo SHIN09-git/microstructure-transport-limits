@@ -1,0 +1,3 @@
+positive Robin cutoffs strictly increase toward Dirichlet
+exact insulation crossing: pi^2/2
+compressed Green kernel difference: separable
