@@ -1,0 +1,3 @@
+alpha,G,K,c; active stress, flux; drained lateral: 1 2 4/3 3/4 -1/3 -2 11/24
+alpha,G,K,c; active stress, flux; drained lateral: 3/4 3 1/2 7/8 -1/3 -2 23/36
+PASS
