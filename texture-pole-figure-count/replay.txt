@@ -1,0 +1,1 @@
+exact cubic projection normalization, no-blind Miller residues and near-blind Fibonacci family: PASS
