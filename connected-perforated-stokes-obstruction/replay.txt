@@ -1,0 +1,6 @@
+2 area perturbation factor 1/4 volume perturbation factor 1/512 permeability scale 1/32
+4 area perturbation factor 1/16 volume perturbation factor 1/262144 permeability scale 1/1024
+8 area perturbation factor 1/64 volume perturbation factor 1/134217728 permeability scale 1/32768
+16 area perturbation factor 1/256 volume perturbation factor 1/68719476736 permeability scale 1/1048576
+32 area perturbation factor 1/1024 volume perturbation factor 1/35184372088832 permeability scale 1/33554432
+scalings only; matching the two geometric invariants uses the proven nondegenerate variation
