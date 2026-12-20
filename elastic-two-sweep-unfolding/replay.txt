@@ -1,0 +1,2 @@
+shared fold 84/185; second settings 219/500 and 52/125
+exact width cancellation; example finite unfolding in at most 17 steps
