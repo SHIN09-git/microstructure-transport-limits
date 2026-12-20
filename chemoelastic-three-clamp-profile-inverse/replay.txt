@@ -1,0 +1,2 @@
+five exact frequencies: intercept recovers signed response squared and slope recovers spectral moment
+same outputs for a global profile sign flip; finite modal algebra checked independently
