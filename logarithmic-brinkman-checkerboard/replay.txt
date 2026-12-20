@@ -1,0 +1,9 @@
+E-square value difference -1 sum of four squared corner jumps 10
+E-square value difference 0 sum of four squared corner jumps 2
+E-square value difference 1/3 sum of four squared corner jumps 10/9
+E-square value difference 1/2 sum of four squared corner jumps 1
+E-square value difference 2/3 sum of four squared corner jumps 10/9
+E-square value difference 1 sum of four squared corner jumps 2
+E-square value difference 2 sum of four squared corner jumps 10
+leading energy constant / pi 1/2
+leading mobility constant times pi 2
