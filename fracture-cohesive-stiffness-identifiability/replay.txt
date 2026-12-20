@@ -1,0 +1,1 @@
+exact hidden-opening envelope and smooth softening threshold comparison: PASS
