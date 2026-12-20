@@ -1,0 +1,4 @@
+two-mode lift inversion 500
+signed tangent and normal flat-interface checks 39
+fixed thickness does not fix the first vertical moment
+PASS
