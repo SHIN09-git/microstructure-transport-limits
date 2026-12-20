@@ -1,0 +1,5 @@
+theta=0.0, C=0.7: high-frequency coefficient 0.12755102
+theta=0.5, C=2.8: high-frequency coefficient 0.12755102
+theta=0.3, C=0.7: high-frequency coefficient 0.25510204
+theta=1.0, C=0.7: high-frequency coefficient 0.12755102
+all 12 cross-class checks agree; unique low-slope matching split: theta=1/2
