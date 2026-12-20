@@ -1,0 +1,2 @@
+isotropy-tightened theta interval: 0.17588863337338245 0.25061734528354157
+PASS
