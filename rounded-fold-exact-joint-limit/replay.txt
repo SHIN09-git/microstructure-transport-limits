@@ -1,0 +1,2 @@
+Exact finite-log-radius corner coefficient: coth(2 L/pi)
+Exact two-sheet transition: 2 beta/[1+3 beta tanh(2 L/pi)]
