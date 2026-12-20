@@ -1,0 +1,3 @@
+exact adaptive-noise prefix telescopes to last truncated majority 6
+dyadic random-work factor bounded by 2
+PASS
