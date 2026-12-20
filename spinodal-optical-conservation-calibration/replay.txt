@@ -1,0 +1,1 @@
+exact two-snapshot mean-to-amplitude optical calibration ratio: PASS
