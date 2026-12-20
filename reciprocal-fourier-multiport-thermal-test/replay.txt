@@ -1,0 +1,2 @@
+ordinary Fourier chain: cross Im=3/1130, auto Im=-223/1130
+two-port dissipation determinant positive
