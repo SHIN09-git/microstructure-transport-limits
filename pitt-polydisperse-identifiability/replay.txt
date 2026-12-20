@@ -1,0 +1,6 @@
+t=0.004: two-time sqrt coefficient 5.077706219 vs 5.077706252
+t=0.008: two-time sqrt coefficient 5.077556958 vs 5.077706252
+t=0.012: two-time sqrt coefficient 5.074868185 vs 5.077706252
+t=0.020: two-time sqrt coefficient 5.043695370 vs 5.077706252
+Laplace forward inverse contraction norm 0.644934067
+same transient and accessible area, heterogeneous diffusivities remain ambiguous: exact
