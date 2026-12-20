@@ -1,0 +1,35 @@
+# Homothetic pore sizes are identifiable, but an arbitrary two-shape mixture need not be
+
+Research draft, author self-checked; no independent review or experiment. This extends the **ideal long–narrow** diffusion-NMR pore signal studied by [Kuder and Laun, Phys. Rev. E 92, 022706](https://doi.org/10.1103/PhysRevE.92.022706) for shape and size distributions. The model assumes complete centering of the individual pores by the long pulse, a negligible short-pulse width, fixed alignment, sealed pores, and no size-selective relaxation or instrument bias. The probability on pore types is **volume weighted**, not a count law. This is separate from the [finite-time three-pulse support result](../nmr-finite-time-support-encoding/README.md).
+
+## Exact homothetic joint identification
+
+Let every pore be a positive dilation rΩ of one common aligned convex Ω with centroid 0 and nonempty interior, and let ν be the unknown volume-weighted distribution of r. Normalize the largest radius (essential supremum) to 1 by absorbing its original value into Ω. Assume r≥r_min>0. The ideal long–narrow ensemble signal is
+     
+     F(q)=∫ φ_Ω(r q)ν(dr),
+
+i.e., the characteristic transform of X=R U with U uniform on Ω independent of R∼ν. Exact data on an open wavevector set determine the compact mixture law by analyticity. Its support is precisely closure(Ω): all rΩ lie inside it, and exact radii arbitrarily close to 1 have positive probability, so every interior neighborhood has positive mixture mass. This recovers the common **largest** pore shape, even when its exact radius has no atom. Only the trivial scale convention is otherwise ambiguous.
+
+Now use the gauge p_Ω(x)=inf{t>0:x∈t Ω}. For a uniform U, Z=p_Ω(U) has CDF z^d on [0,1] by homogeneous volume scaling (it does not depend on the shape). Thus p_Ω(X)=R Z, with independent Z. Every power moment is
+   
+     E[p_Ω(X)^j] = d/(d+j) E[R^j].
+
+These determine the scale law, and give a shape-independent formula once Ω is identified. Alternatively the spatial density at radius t in the gauge is |Ω|^(−1)∫_(r≥t) r^(−d)ν(dr) almost everywhere; the weighted tail determines ν as an ordinary measure. Counting distribution would need an additional deweighting by r^(−d) and normalization after ν is reconstructed.
+
+## Which noise rates follow from actual priors
+
+For a **known** common shape, volume-weighted scale W₁ resolution under uniform finite-band signal error ε is of sharp order log log(1/ε)/log(1/ε) on arbitrary scale probabilities in [r_min,1]. Along one fixed projection direction, X has even moments M_(2j)(U_e) E[R^(2j)], with the fixed base factors bounded below geometrically in j since a nonzero projection interval of U has positive mass. Analytic continuation from a fixed q subinterval to a small complex circle and Cauchy bound these data moments to degree 2n with at most exp(C n)(2n)! error amplification times ε^τ, as in the [single-pore argument](../nmr-convex-pore-sharp-shape/README.md). Apply degree-n Jackson approximation to any Lipschitz test of r via u=r² on a fixed interval away from zero; polynomial coefficients are bounded exponentially. Hence choose n∼log(1/ε)/log log(1/ε) with small constant. For the lower, signed parity binomial weights on n+1 equispaced radii in an interior subinterval match all polynomial moments below degree n, so all bounded-band F differences are O(C^n/n!). The two normalized laws have exact W₁ equal to the spacing: summing the absolute CDF across gaps uses the alternating-binomial partial sums. This proves the matching order. This scale-rate proof does not claim the same rate with an unknown common shape.
+
+For **unknown shape**, largest-pore support cannot be recovered uniformly without a lower mass of large pores. One counterexample is a common small-pore population with identical spherical support, plus an arbitrarily tiny mass at a substantially larger chosen support radius. But under uniform positive curvature bounds on Ω, an inradius lower bound, and a **two-sided** tail condition c t^β≤ν([1−t,1])≤C t^β for small t≥0 with fixed β≥0, its largest convex shape has sharp Hausdorff resolution of order [log log(1/ε)/log(1/ε)]². Indeed the mixture cap near upper support equals an integral over r; an upper cap forces r≥1−O(t) and base-pore deficit O(t), while a lower bound follows by r≥1−c′ t and base deficit ≤t/2. Thus cap probabilities are comparable to t^((d+1)/2+β). The polynomial endpoint test from the single-pore note works with a higher fixed Chebyshev power greater than that exponent; no extra log is needed because both candidate tails have the same two-sided exponent. A lower bound in the planar class follows by using a common fixed ν satisfying the tail condition and the noncongruent high-symmetry pore alternatives from the single-pore note. Their matched lower spatial moments stay matched under common scaling; their largest supports remain Hausdorff separated. No uniform recovery of the extreme is asserted if this large-pore tail assumption is not established.
+
+## Arbitrary two-population shapes: exact ambiguity for this sequence, not for every sequence
+
+Let U=[−1,1]^2 and choose small η∈(0,1/4]. Let A be U with its opposite NE/SW corner triangles truncated by |x+y|≤2−η, and B truncate the other two corners by |x−y|≤2−η. The truncated regions are disjoint. All four convex bodies A,B,U,I=A∩B have the same centroid at 0 and A∪B=U. Thus exactly
+   
+     1_A + 1_B = 1_U + 1_I.
+     
+Population (A,B) and population (U,I), with pore counts equal within the two pairs and diffusion signal weights proportional to area, have the identical entire long–narrow signal at every wavevector, even though their pore shape populations differ. This ambiguity is not a phase loss: it is equality of the measured spatial mixture itself. The piecewise-flat polygons suffice for this negative example.
+
+A conventional **two-pulse** long-mixing measurement distinguishes this *particular* ambiguity. It averages |φ_j(q)|² over individual pore types, rather than taking the squared modulus of the ensemble-averaged φ. Along the x axis, central symmetry gives the q⁴ coefficient m₂²/4+m₄/12 for each pore. The mixture averages of m₄ and m₂ agree by the indicator identity. A and B have equal individual x second moments. U and I do not: the removed triangles have x² uniformly exceeding 1/3, the untrimmed square's mean, except only improve the strict inequality by choosing η≤1/4. Thus the weighted average of m₂² is strictly larger for (U,I), by strict convexity. This proves signal separation by q⁴ and illustrates why the ambiguity does not automatically extend to double or triple encodings that preserve within-pore correlations. It does not prove general finite-sequence mixture identifiability.
+
+Run python3 check.py | cmp - replay.txt for rational corner moments and the strict mixed q⁴ coefficient gap, plus the exact binomial W₁ arithmetic.
