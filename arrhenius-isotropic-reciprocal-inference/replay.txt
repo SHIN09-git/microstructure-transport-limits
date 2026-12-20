@@ -1,0 +1,4 @@
+x 49/169 reciprocal 169/49 interior
+x 9/49 reciprocal 49/9 endpoint
+x 1/16 reciprocal 16 exterior
+power-diagnostic identity 1/2
