@@ -1,0 +1,4 @@
+m=9, critical [1.089400, 1.091377] subcritical [0.835705, 0.841192]
+m=15, critical [1.028792, 1.030484] subcritical [0.815745, 0.821174]
+m=20, critical [1.005900, 1.007672] subcritical [0.809958, 0.815403]
+finite continuum energy separation >0.19 verified at m=20
