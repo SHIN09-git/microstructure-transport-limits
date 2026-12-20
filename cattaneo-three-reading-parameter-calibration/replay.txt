@@ -1,0 +1,3 @@
+Exact zero-mode imaginary-root and ratio derivative identities: PASS
+Exact one-mode inverse identity: PASS
+Exact unknown-gain scaling symmetry: PASS
