@@ -1,0 +1,3 @@
+three modes; six-component real derivative rank = 6
+independent exact Vandermonde product/determinant: 0 3407872000
+all conductivity derivative prefactors nonzero
