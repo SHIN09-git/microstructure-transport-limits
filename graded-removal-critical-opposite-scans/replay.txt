@@ -1,0 +1,3 @@
+nonconstant E: reconstructed full A,B = 1 7/12
+single-cut E and E' = 1 1
+PASS
