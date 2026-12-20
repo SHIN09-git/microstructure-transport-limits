@@ -1,0 +1,2 @@
+exponential lower bound for selected nonzero inverse factors passed
+signed finite differences annihilate all lower moments exactly
