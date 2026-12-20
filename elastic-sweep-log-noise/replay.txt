@@ -1,0 +1,2 @@
+degree < k and weighted degree < k-4 cancellation: PASS
+bounded-Lipschitz sawtooth separation: PASS
