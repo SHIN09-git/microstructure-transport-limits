@@ -1,0 +1,4 @@
+checker difference 0 Q/pi 1/2
+checker difference 1/2 Q/pi 1/4
+checker difference 1 Q/pi 1/2
+unequal three-sector star: minimizer 11/9 Q/pi 25/27
