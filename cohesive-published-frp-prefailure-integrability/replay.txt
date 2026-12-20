@@ -1,0 +1,4 @@
+mean angular traction needed > 23.484 MPa at 0.04931 mm
+mean total-magnitude envelope < 17.342 MPa
+unavoidable magnitude excess > 6.14 MPa or two-work error sum > 0.475 N/mm
+PASS
