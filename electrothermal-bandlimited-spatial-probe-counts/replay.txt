@@ -1,0 +1,4 @@
+2 dimensions, cutoff 2 modes 25 shells 6 exact optimal ports 8
+2 dimensions, cutoff 8 modes 289 shells 42 exact optimal ports 16
+3 dimensions, cutoff 2 modes 125 shells 10 exact optimal ports 24
+PASS
