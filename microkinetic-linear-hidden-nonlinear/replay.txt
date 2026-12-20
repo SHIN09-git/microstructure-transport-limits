@@ -1,0 +1,4 @@
+1 pulse derivative gap 0
+3/2 pulse derivative gap 1/6144
+2 pulse derivative gap 1/1536
+detailed balance, shared linear response, and nonlinear pulse checked
