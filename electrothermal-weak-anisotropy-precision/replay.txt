@@ -1,0 +1,7 @@
+pairs 2 matched moments 0 readout splitting exponent 1
+pairs 3 matched moments 1 readout splitting exponent 2
+pairs 4 matched moments 2 readout splitting exponent 3
+pairs 5 matched moments 3 readout splitting exponent 4
+pairs 6 matched moments 4 readout splitting exponent 5
+pairs 7 matched moments 5 readout splitting exponent 6
+PASS
