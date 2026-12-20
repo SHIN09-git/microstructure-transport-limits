@@ -1,0 +1,1 @@
+exact rank-one strip gauge residual and anchored scale normalization: PASS
