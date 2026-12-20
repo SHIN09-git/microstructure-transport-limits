@@ -1,0 +1,2 @@
+rational Blaschke model: exact first-N zeros and product at w=1/2 equals 1/(2N+1)
+finite phase slopes bounded by harmonic logarithms at the four tested cutoffs
