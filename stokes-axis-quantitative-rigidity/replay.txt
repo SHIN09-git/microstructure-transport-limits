@@ -1,0 +1,3 @@
+chosen η=d^(1/3): shape, transfer and perimeter contributions balanced
+ellipse r factors 3/2 and 2/3: K/K_cylinder = 72/97
+PASS arithmetic; not a numerical PDE or independent proof review
