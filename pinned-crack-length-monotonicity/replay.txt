@@ -1,0 +1,6 @@
+lambda=9/100, weak layer 1: exact enclosure (1.48,1.49)
+lambda=9/100, weak layer 2: exact enclosure (1.19,1.20)
+lambda=9/100, weak layer 3: exact enclosure (1.28,1.29)
+lambda=1, weak layer 1: exact enclosure (3.07,3.08)
+lambda=1, weak layer 2: exact enclosure (3.13,3.14)
+lambda=1, weak layer 3: exact enclosure (3.00,3.01)
