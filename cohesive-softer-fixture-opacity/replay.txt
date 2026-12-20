@@ -1,0 +1,2 @@
+interior gaps positive in both laws, including equal and softer fixtures
+PASS
