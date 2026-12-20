@@ -1,0 +1,2 @@
+exact folded kernels, curvature reversal and shared rational degree
+PASS
