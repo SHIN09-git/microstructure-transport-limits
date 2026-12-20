@@ -1,0 +1,2 @@
+same squared-energy displacement order: inverse L at closure, inverse L^2 away from closure
+no nonzero prior gap is silently transferred to the closure case
