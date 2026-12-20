@@ -1,0 +1,5 @@
+slab width 1/12 gives the same mean flux 7
+slab width 1/6 gives the same mean flux 7
+slab width 5/12 gives the same mean flux 7
+slab width 1/2 gives the same mean flux 7
+exact equal counts via complete proper-tetrahedral orbit trimming
