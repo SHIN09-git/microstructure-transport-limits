@@ -1,0 +1,1 @@
+Power, third moment, and endpoint cubic separation: 3/8 (exact)
