@@ -1,0 +1,9 @@
+512 0 q milli 1002 guarantee ppm 1341 correct labels ppm 29732 directed flips ppm 29732
+512 4 q milli 1001 guarantee ppm 1104 correct labels ppm 27160 directed flips ppm 24977
+512 16 q milli 1001 guarantee ppm 875 correct labels ppm 20680 directed flips ppm 14057
+512 64 q milli 1001 guarantee ppm 551 correct labels ppm 5627 directed flips ppm 647
+2048 0 q milli 1003 guarantee ppm 2411 correct labels ppm 66224 directed flips ppm 66224
+2048 4 q milli 1003 guarantee ppm 2173 correct labels ppm 59475 directed flips ppm 56514
+2048 16 q milli 1002 guarantee ppm 1943 correct labels ppm 51896 directed flips ppm 44425
+2048 64 q milli 1002 guarantee ppm 1618 correct labels ppm 33545 directed flips ppm 21043
+PASS
