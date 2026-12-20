@@ -1,0 +1,1 @@
+strict asymmetric triangles and paired independent angular shifts: PASS
