@@ -1,0 +1,3 @@
+pair counts match; 48 directed triple entries differ
+both factorizations exact by 23 rational interpolation points
+PASS
