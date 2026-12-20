@@ -1,0 +1,2 @@
+adjacent-swap numerator identity: PASS
+binary moment stability equality: PASS
