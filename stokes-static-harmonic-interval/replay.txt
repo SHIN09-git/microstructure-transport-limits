@@ -1,0 +1,4 @@
+omega=1: with mass [130631/1e6, 141554/1e6]; true 23/168
+omega=3: with mass [116126/1e6, 153493/1e6]; true 23/168
+omega=9: with mass [104761/1e6, 164808/1e6]; true 23/168
+two frequencies and mass [136358/1e6, 137523/1e6]; true 23/168
