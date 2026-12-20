@@ -1,0 +1,4 @@
+reconstructed G,K,c,kappa: 3/2 5/2 2/9 4/9 ; lateral, scaled flux: 5/18 2/3
+reconstructed G,K,c,kappa: 2 4/3 3/4 1 ; lateral, scaled flux: 11/24 1
+three impedances: 13/6 9/4 23/10 ; increment ratio: 5/3
+PASS
