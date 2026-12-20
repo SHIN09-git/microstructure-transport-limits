@@ -1,0 +1,3 @@
+same true uniform global minimizing fields in first fixture (analytic proof)
+second fixture g = 675/256 ; separation in interface displacement at least 3/256
+PASS
