@@ -1,0 +1,2 @@
+120 intervals 2835 shift/overlap 1365 disjoint
+PASS
