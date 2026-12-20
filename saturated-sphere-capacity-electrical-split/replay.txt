@@ -1,0 +1,10 @@
+normal 0 tangential 0 capacity / 4pi 0
+normal 0 tangential 3 capacity / 4pi 4/5
+normal 0 tangential 1000 capacity / 4pi 2000/1503
+normal 3 tangential 0 capacity / 4pi 1/2
+normal 3 tangential 3 capacity / 4pi 1
+normal 3 tangential 1000 capacity / 4pi 3503/2506
+normal 1000 tangential 0 capacity / 4pi 1000/1003
+normal 1000 tangential 3 capacity / 4pi 5012/4015
+normal 1000 tangential 1000 capacity / 4pi 3000/2003
+hard normal/free tangential 4pi; both hard 6pi
