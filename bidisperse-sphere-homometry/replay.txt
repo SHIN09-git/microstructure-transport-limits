@@ -1,0 +1,4 @@
+256/256 active macrocells, all 512 discrete periodic covariance counts match
+subdivisions 32 fine sites per active cell 24288 equal-volume radius^3 / pitch^3 2048/20493
+subdivisions 64 fine sites per active cell 209048 equal-volume radius^3 / pitch^3 65536/705537
+subdivisions 96 fine sites per active cell 719768 equal-volume radius^3 / pitch^3 8192/89971
