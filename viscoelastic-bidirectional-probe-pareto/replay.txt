@@ -1,0 +1,9 @@
+complex probe budget 1 sharp common viscosity/onset exponent 0
+complex probe budget 2 sharp common viscosity/onset exponent 2/3
+complex probe budget 3 sharp common viscosity/onset exponent 2/3
+complex probe budget 4 sharp common viscosity/onset exponent 4/5
+complex probe budget 5 sharp common viscosity/onset exponent 4/5
+complex probe budget 6 sharp common viscosity/onset exponent 6/7
+complex probe budget 7 sharp common viscosity/onset exponent 6/7
+complex probe budget 8 sharp common viscosity/onset exponent 8/9
+PASS
