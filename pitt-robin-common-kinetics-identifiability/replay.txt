@@ -1,0 +1,6 @@
+z= 4: B0hat=8.56486655, B1hat=15.12102207; finite-s bounds PASS
+z= 8: B0hat=8.53178902, B1hat=14.85640191; finite-s bounds PASS
+z=16: B0hat=8.46006109, B1hat=13.70875494; finite-s bounds PASS
+z=32: B0hat=8.44277754, B1hat=13.15568132; finite-s bounds PASS
+z=64: B0hat=8.43877671, B1hat=12.89962814; finite-s bounds PASS
+exact common kinetics K=3 and diffusivity D=4 from calibrated area
