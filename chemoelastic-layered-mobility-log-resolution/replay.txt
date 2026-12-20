@@ -1,0 +1,2 @@
+layered radial determinant: at least 15 roots, nonzero boundary traces, spaced roots
+two-layer Wronskian slopes match independent midpoint integrals at first 15 roots
