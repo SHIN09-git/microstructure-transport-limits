@@ -1,0 +1,2 @@
+25% constant-rate exposure: D_naive/D=1/16; bounded-rate interval factor 9/4
+icosahedral six-axis tensor inversion and condition bound sqrt(5/2): PASS
