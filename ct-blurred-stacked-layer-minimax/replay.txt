@@ -1,0 +1,8 @@
+1 maximal phase-a interval count: exact discrete moment uniqueness 134
+2 maximal phase-a interval count: exact discrete moment uniqueness 1124
+3 maximal phase-a interval count: exact discrete moment uniqueness 2972
+4 maximal phase-a interval count: exact discrete moment uniqueness 3962
+5 maximal phase-a interval count: exact discrete moment uniqueness 4094
+6 maximal phase-a interval count: exact discrete moment uniqueness 4096
+highest contiguous vertical harmonic needed in 5 exact periodic examples
+PASS
