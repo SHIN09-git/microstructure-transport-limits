@@ -1,0 +1,3 @@
+Exact disjoint carrier pairs: 36
+Exact packing, collars and grid-center clearances: PASS
+Exact full-strain matrix square identity: PASS
