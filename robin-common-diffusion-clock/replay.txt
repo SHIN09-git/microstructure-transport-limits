@@ -1,0 +1,2 @@
+exact absorbing-mode resonance, nonnegative loadings and distinct finite-Robin gap endpoints
+PASS
