@@ -1,0 +1,2 @@
+exact Vandermonde cancellation through order N-2
+bounded-band endpoint cross difference starts at order N-1
