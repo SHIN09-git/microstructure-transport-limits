@@ -1,0 +1,4 @@
+depth 1 union upper 1/7 max coupled disagreement 1/7
+depth 2 union upper 3/7 max coupled disagreement 3/7
+fresh BSC adaptive posterior factorization: exact rational PASS
+noisy correction budget agrees with information exponent on four dyadic levels
