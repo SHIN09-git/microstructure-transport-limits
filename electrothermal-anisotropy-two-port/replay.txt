@@ -1,0 +1,4 @@
+2 dimensions cutoff 2 exact paired spectrum; 13 distinct shells
+2 dimensions cutoff 4 exact paired spectrum; 41 distinct shells
+3 dimensions cutoff 2 exact paired spectrum; 63 distinct shells
+PASS
