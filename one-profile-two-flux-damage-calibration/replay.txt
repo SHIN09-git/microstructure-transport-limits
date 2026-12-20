@@ -1,0 +1,2 @@
+Exact equality of the right/left logarithmic flux exponents: PASS
+Reciprocal Taylor identity and rates: PASS
