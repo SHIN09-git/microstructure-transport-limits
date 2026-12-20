@@ -1,0 +1,3 @@
+Exact subintervals certifying positivity: 37931 maximum depth: 24
+Exact negative witness at rho=2.2794, time-rate x=2.1029: PASS
+Exact positive spectral-density tail at rho=2.2793: PASS
