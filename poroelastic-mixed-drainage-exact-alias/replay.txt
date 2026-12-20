@@ -1,0 +1,4 @@
+both Z_d, Z_u, S/kappa: 2 5/2 1
+normal impedances (drained, sealed) at s=3 and k=1: 13/6 7/3
+distinct lateral/normal amplitudes, drained: 5/18 11/24
+PASS
