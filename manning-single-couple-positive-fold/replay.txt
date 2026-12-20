@@ -1,0 +1,5 @@
+ideal reference composition: rational sign bracket PASS
+positive tracer branching factor: 9
+second-drive dissipation ratio: 166220908994619/26424332034619
+fold second derivative: 8152000/175959
+PASS
