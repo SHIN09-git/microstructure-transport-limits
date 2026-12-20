@@ -1,0 +1,3 @@
+5 coefficient full determinant -137101312/25633724484375
+2 nuisance-only leading determinant -32/45
+PASS
