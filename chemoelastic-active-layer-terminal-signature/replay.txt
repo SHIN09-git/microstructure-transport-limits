@@ -1,0 +1,2 @@
+two active layers: low-frequency coefficient 100/39; high-frequency coefficient 0
+rank-one calculation and independent two-layer equilibrium compliance agree exactly
