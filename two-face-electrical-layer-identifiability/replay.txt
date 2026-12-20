@@ -1,0 +1,3 @@
+sixteen two-port modes agree for non-reversed orientation permutations
+three positive frequencies: complex optical length separates both orientation totals
+one accidental impedance collision, later frequencies split it (exact)
