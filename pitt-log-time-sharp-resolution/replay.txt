@@ -1,0 +1,8 @@
+beta=   0.1 first mode weight 0.999830913
+beta=   0.5 first mode weight 0.996030250
+beta=   1.0 first mode weight 0.985534296
+beta=   2.0 first mode weight 0.953440072
+beta=  10.0 first mode weight 0.760717002
+beta= 100.0 first mode weight 0.625920138
+known-kernel multiplier floor 0.215854204
+truncated product-spectral alias checks: PASS
