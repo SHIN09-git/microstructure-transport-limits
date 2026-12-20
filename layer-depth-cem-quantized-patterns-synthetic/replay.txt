@@ -1,0 +1,4 @@
+48 points/cell: low leakage of calibrated 256-level phases removed; stable refined block
+80 points/cell: low leakage of calibrated 256-level phases removed; stable refined block
+two angular discretizations agree within 1.2% in corrected block error
+PASS
