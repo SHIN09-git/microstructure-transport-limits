@@ -1,0 +1,3 @@
+moment order 2 three simultaneous channels available/constraints 11 8
+moment order 3 three simultaneous channels available/constraints 15 11
+moment order 4 three simultaneous channels available/constraints 19 14
