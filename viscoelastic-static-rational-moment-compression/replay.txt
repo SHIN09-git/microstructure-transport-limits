@@ -1,0 +1,1 @@
+exact kernel transform and a shifted static partial-fraction identity
