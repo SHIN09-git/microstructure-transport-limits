@@ -1,0 +1,2 @@
+matched first three terms, differing fifth power sum, and illustrative blind-tail sign change
+PASS

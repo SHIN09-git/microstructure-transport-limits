@@ -1,0 +1,19 @@
+# A blind thickness for three early terms plus the slow tail
+
+Author self-check, not an experiment. Builds on [the one-plate known-uniform-loading expansion](../robin-known-load-early-jets/README.md) and [ground phase equation](../robin-asymmetric-face-tail/README.md). The model is the same linear slab with constant bulk diffusivity, two finite positive asymmetric exchange ratios, and a genuinely known uniform initial perturbation. A question for mixed time-scale designs is whether taking three early mass coefficients and adding the lowest exact decay exponent can replace the fourth early coefficient.
+
+## Result
+Whenever the first three nonconstant early terms have two positive distinct candidates, those candidates coincide in slow-tail rate at **one and only one** thickness, with the ordering of the predicted rates reversed on the two sides of that thickness. In particular for every fixed slab width a positive pair can be tuned to defeat the combined three-jets-plus-one-tail design. A second distinct thickness tail then separates that pair, or the fourth early term separates them at the original width. We do not say that their full mass traces agree under known uniform loading (the fourth coefficients do differ). This is not the unknown-loading full-trace ambiguity from the other design.
+
+## Proof
+Use the known-loading symbols K₁, m₂, m₃, p from the early expansion. The two sum candidates are p<p′ satisfying p+p′=3m₂, p p′=2m₃ with both pairs positive. Their squared-normalized third moment has m₃>m₂²; otherwise nonnegative variance would force both faces equal and only one admissible sum. Write x_i=√D h_i for the first pair and y_i for the second. They have respective p,p′, shared m₂,m₃ and √D=K₁/p or K₁/p′. For z=1/√r the two predicted widths are K₁ z times the normalized phase sums, so equality is precisely a positive zero of
+    G(z)= [Σ arctan(x_i z)]/p − [Σ arctan(y_i z)]/p′.
+The z and z³ Taylor terms cancel by the matched sums and third moments. For a pair with sum p, the fifth normalized moment is
+    m₅=p m₄−q m₃
+       = 3 m₂ (m₃−m₂²) p − m₃² + 2 m₂² m₃,
+using q=p(p−m₂)/2 and the same quadratic identity as in the companion. Thus G starts strictly negative at order z⁵ and tends at infinity to π(1/p−1/p′)>0. Moreover G' is rational in z² with common denominator Π(1+x_i² z²)Π(1+y_i² z²), and numerator degree at most three. Taylor cancellations force the numerator to have a factor z⁴; its remaining factor as a function of z² is affine, with negative constant and necessarily positive slope because G ultimately becomes positive. The derivative hence has exactly one positive zero. G has exactly one positive root z*: it first decreases below zero, then increases until its positive limit. Each candidate's L(z) is strictly increasing, so at that matching z* the slope r=1/z*² matches, and at greater/smaller thicknesses their predicted slow slopes are strictly ordered with the sign reversing. More explicitly, for a given L below the blind value, the smaller-p candidate's width curve lies below the larger-p one at the corresponding z, so its needed z is larger and its decay slope is smaller; above the matching width it is larger. 
+
+The matching physical thickness is proportional to K₁, because the candidates' x_i,y_i and z* depend only on m₂,m₃. Choose e.g. the rational witness m₂=1,m₃=35/32, p=5/4,p′=7/4. Both roots are positive and distinct and yield different fourth coefficients. Scaling K₁>0 then places the unique blind width at any desired positive value, while preserving the three shared early quantities for the resulting model pair.
+
+## Reproduce
+python3 check.py. It checks the exact moment coefficient algebra and gives an illustrative numeric sign reversal for the rational collision. The existence and uniqueness of the blind thickness are proved by the rational derivative argument.
