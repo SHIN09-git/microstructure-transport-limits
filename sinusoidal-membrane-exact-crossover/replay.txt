@@ -1,0 +1,2 @@
+Exact half-strip Euler system, endpoints, and flux stiffness: PASS
+Scalar membrane crossover identity: PASS
