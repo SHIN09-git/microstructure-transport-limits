@@ -1,0 +1,2 @@
+equal static pathway curves; same scheduled pressure gives 73/40 versus 91/40
+illustrative central-direction-error envelope: 5/1024
