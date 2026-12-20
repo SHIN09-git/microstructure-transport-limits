@@ -1,0 +1,6 @@
+time-and-mode refinement: PASS
+two-time extrapolations: 0.499925, 0.500015, 0.500037
+matched dispersion and exact nonlinear constitutive alias: PASS
+two-tone estimates: 0.500045, 0.900067
+finite-time two-tone: 0.480382, 0.490154, 0.495084, 0.497561
+mixed blur max errors: 3.300e-03, 8.229e-04, 2.056e-04
