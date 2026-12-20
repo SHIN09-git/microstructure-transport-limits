@@ -1,0 +1,2 @@
+exact aligned gradients and opposite tangent derivatives pass
+exact electrical normalization and positive quadratic excursion constant pass
