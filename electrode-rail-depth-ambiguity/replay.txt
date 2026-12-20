@@ -1,0 +1,4 @@
+q= 0.1 common cross-rail 10.2499527 electronic-only difference -0.0000567
+q= 1 common cross-rail 1.2496460 electronic-only difference -0.0005148
+q= 10 common cross-rail 0.3471589 electronic-only difference -0.0025598
+q= 100 common cross-rail 0.2490809 electronic-only difference -0.0024229
