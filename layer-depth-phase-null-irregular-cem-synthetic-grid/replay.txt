@@ -1,0 +1,4 @@
+48 angular points/cell: cubic corrected error with fixed footprint irregularity
+96 angular points/cell: cubic corrected error with fixed footprint irregularity
+corrected errors agree under two angular refinements within 2%
+PASS
