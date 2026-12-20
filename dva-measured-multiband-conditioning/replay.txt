@@ -1,0 +1,8 @@
+106, same 27 rows: central sigma <= 0.0027, two-window sigma > 0.0190; four-window sigma > 0.0170
+  central optimal affine residuals 0.297518, 0.296000 mV
+  two-window optimal affine residuals 0.380591, 0.530419 mV
+  four-window optimal affine residuals 0.139996, 0.178067 mV
+169, same 25 rows: central sigma <= 0.0023, two-window sigma > 0.0170; four-window sigma > 0.0160
+  central optimal affine residuals 0.166519, 0.188375 mV
+  two-window optimal affine residuals 0.210940, 0.533149 mV
+  four-window optimal affine residuals 0.102316, 0.189486 mV
