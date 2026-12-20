@@ -1,0 +1,5 @@
+48 points/cell: correct phasor term cubic; magnitude substitute quadratic
+96 points/cell: correct phasor term cubic; magnitude substitute quadratic
+the corrected error agrees within 1% across two angular refinements
+one deterministic noise pattern: corrected complex gain error <1e-6
+PASS
