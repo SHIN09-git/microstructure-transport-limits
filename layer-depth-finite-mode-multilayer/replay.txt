@@ -1,0 +1,4 @@
+3 35 exact positive shifted Vandermonde determinants
+4 70 exact positive shifted Vandermonde determinants
+6 210 exact positive shifted Vandermonde determinants
+PASS
