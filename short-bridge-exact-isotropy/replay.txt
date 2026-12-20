@@ -1,0 +1,2 @@
+axis A/B squared: 2 0; tetra A/B squared, unnormalized: 0 16
+tetra second moment: 4 I; upper and lower switch conditions hold
