@@ -1,0 +1,2 @@
+fixed interface coefficient, bounded area, scalar norm exponent 1/4
+uniform mode: scalar 1/3 straight elastic 15/16 bent elastic 0
