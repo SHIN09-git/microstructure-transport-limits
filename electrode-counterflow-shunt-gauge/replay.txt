@@ -1,0 +1,2 @@
+V=0, nonconstant shunt: T=19/12, capacitance=2/3, M(0)=3/2
+Gauge: fixed endpoint slopes, same capacitance, different physical depth
