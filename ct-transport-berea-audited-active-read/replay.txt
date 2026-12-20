@@ -1,0 +1,5 @@
+64-cube axis 0 rounded-out intervals: eroded .0675026-.0675027; nominal .1100322-.1100323; dilated .1514544-.1514545
+nominal axial cheap-bound gap >150x; zero-label spanning component contains 73186 voxels
+512 queries; guarantee ppm 1093 min-score shrink ppm 28642 sum-score shrink ppm 80053 random median ppm 9162
+2048 queries; guarantee ppm 1867 min-score shrink ppm 81320 sum-score shrink ppm 170322 random median ppm 34123
+PASS
