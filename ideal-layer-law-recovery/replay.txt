@@ -1,0 +1,8 @@
+n=16: L1 interpolant error bounded by constants times n^(-3/2)
+n=32: L1 interpolant error bounded by constants times n^(-3/2)
+n=64: L1 interpolant error bounded by constants times n^(-3/2)
+n=128: L1 interpolant error bounded by constants times n^(-3/2)
+n=256: L1 interpolant error bounded by constants times n^(-3/2)
+n=512: L1 interpolant error bounded by constants times n^(-3/2)
+n=1024: L1 interpolant error bounded by constants times n^(-3/2)
+single-atom beta identity: three points agree
