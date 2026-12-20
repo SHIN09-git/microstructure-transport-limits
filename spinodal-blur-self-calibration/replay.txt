@@ -1,0 +1,1 @@
+exact post-sensor Fourier multiplier and independent conserved mean channels: PASS
