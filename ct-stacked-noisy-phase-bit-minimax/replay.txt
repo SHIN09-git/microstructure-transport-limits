@@ -1,0 +1,5 @@
+exact majority debias checks 20
+dyadic signed residual exact expectation and tail-controlled second moment cases 84
+multilevel sample-count inequality 18
+paired reference cancels additive bias with miscalibrated flip rate
+PASS
