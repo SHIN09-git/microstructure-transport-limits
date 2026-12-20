@@ -1,0 +1,3 @@
+Exact two-frequency factorization: PASS
+Exact negative margin N < -0.00064: PASS
+Exact two-quadrature noise tolerance at 1/2500: PASS
