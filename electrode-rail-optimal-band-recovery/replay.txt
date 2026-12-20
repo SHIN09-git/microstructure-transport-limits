@@ -1,0 +1,3 @@
+target 2 readings 8 tail-filter upper diagnostic 0.000187477 noise weight sum 1.08597e+12
+target 4 readings 16 tail-filter upper diagnostic 6.48728e-08 noise weight sum 4.19969e+33
+target 6 readings 24 tail-filter upper diagnostic 4.30695e-11 noise weight sum 1.82073e+59
