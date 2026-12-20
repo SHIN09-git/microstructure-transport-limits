@@ -1,0 +1,11 @@
+1 -
+2 0
+3 +
+4 0
+6 -
+8 0
+12 +
+illustrative root 2 292.98
+illustrative root 4 316.02
+illustrative root 8 343.0
+sample zero-count bound (rounded up) 21
