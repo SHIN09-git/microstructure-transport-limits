@@ -1,0 +1,2 @@
+passive complex quadratic cancellation; exact quartic coefficient -1/45
+PASS
