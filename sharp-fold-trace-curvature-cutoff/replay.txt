@@ -1,0 +1,2 @@
+Exact third-power cutoff and limiting coefficient algebra: PASS
+Exact cutoff harmonic-sum comparison: PASS
