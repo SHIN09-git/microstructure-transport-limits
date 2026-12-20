@@ -1,0 +1,5 @@
+h=0.5, rank=11: normalized target x-gradient is below -0.4
+h=0.2, rank=24: normalized target x-gradient is below -0.4
+h=0.1, rank=45: normalized target x-gradient is below -0.4
+h=0.05, rank=86: normalized target x-gradient is below -0.4
+h=0.02, rank=212: normalized target x-gradient is below -0.4
