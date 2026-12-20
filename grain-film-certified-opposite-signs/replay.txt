@@ -1,0 +1,8 @@
+N= 32, axis=x, staggered-aligned in millionths: [-1822, -1516]
+N= 32, axis=y, staggered-aligned in millionths: [405, 745]
+N= 64, axis=x, staggered-aligned in millionths: [-649, -575]
+N= 64, axis=y, staggered-aligned in millionths: [154, 237]
+N=128, axis=x, staggered-aligned in millionths: [-213, -194]
+N=128, axis=y, staggered-aligned in millionths: [51, 73]
+N=256, axis=x, staggered-aligned in millionths: [-67, -61]
+N=256, axis=y, staggered-aligned in millionths: [16, 22]
