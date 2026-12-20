@@ -1,0 +1,2 @@
+PASS 80 desingularized exact continuation slabs; anchored overlap with finite certificate
+tracer-two ratio at least 9/(100 u); alternate-force ratio > 1/(128 u), 0<u<=1/100
