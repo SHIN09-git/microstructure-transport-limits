@@ -1,0 +1,4 @@
+1/4 3/5 5/3 16/15
+1/16 15/17 17/15 64/255
+1/256 255/257 257/255 1024/65535
+exact arm brackets and zero-load elimination verified
