@@ -1,0 +1,4 @@
+H=1: R=6/5; A=53/18000; inferred Bprime=-53/100000
+H=2: R=11/5; A=103/60500; inferred Bprime=-103/100000
+two-gap slope difference: -1/2000 exactly
+42 complex half-space transfers and Stieltjes-sign samples: PASS
