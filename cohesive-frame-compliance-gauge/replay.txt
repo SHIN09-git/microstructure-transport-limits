@@ -1,0 +1,3 @@
+common actuator peak 9/16; local peaks 1/2 and 15/32; work 1/6
+known multiplicative, but not additive, reconfiguration fixes scalar compliance
+PASS
