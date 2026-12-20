@@ -1,0 +1,9 @@
+parking-function exact counts: q=1..7 PASS
+fixed-edge scaled P(B>=2): 0.91176 0.92580 0.93512 limit 0.93763
+crossover H=0: P(B>=2)=0.776870
+crossover H=1: P(B>=2)=0.767437
+crossover H=10: P(B>=2)=0.553501
+crossover H=100: P(B>=2)=0.296627
+crossover H=10000: P(B>=2)=0.069684
+crossover H=1e+06: P(B>=2)=0.015266
+large-H scaled coefficient: 1.526583 limit 1.533310
