@@ -1,0 +1,4 @@
+matched scalar normal compliance at s=2: 45451/45000
+rational absolute lateral difference: 33/10000
+rational bulk ratio exceeds 1.24: 1334935/1070288
+PASS
