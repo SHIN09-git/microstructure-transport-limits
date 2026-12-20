@@ -1,0 +1,6 @@
+two endpoint-supported measures reproduce both measured moments exactly
+t=0.36: sharp moment bracket [0.13965517, 0.15625000]
+t=0.64: sharp moment bracket [0.20000000, 0.20000000]
+t=0.81: sharp moment bracket [0.22441652, 0.22639752]
+t=1.00: sharp moment bracket [0.25000000, 0.25000000]
+normalized upper at t=.36: pore-budget 0.62500000, unbudgeted 0.64444444
