@@ -1,0 +1,35 @@
+# Mixed-mode cohesive inverse with only the force component along each drive ray
+
+Author self-check. A normalized **uniform two-component spring fixture** with memoryless potential traction at a stable operating branch, not a proof for a propagating delamination front, a mixed-mode beam experiment, or an unknown fixture stiffness matrix. Axial/radial and transverse refer to the **imposed drive offsets**, not the unknown local displacement jump ratio. Primary context: [Park, Paulino and Roesler’s potential-based mixed-mode model](https://doi.org/10.1016/j.jmps.2008.10.003), [wood mixed-mode experiments with DIC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7828800/), and [experimental research on unsymmetrical coupled stiffness](https://www.sciencedirect.com/science/article/pii/S001379442300173X). We do not claim that real adhesives satisfy a potential law or uniform-fixture approximation.
+
+The earlier [scalar uniform sweep](../cohesive-uniform-sweep-positive-rate/README.md) had linear noise sensitivity. In two components, if only the scalar force along each drive direction is recorded, recovery of the full law instead has sharp error order
+
+    max{N^(−s), ε^(s/(s+1))}
+
+on a compact accessible sector of an annulus, under s-Hölder smoothness of the traction (s=1 Lipschitz or s=m+α>1, 0<α<1), with N directions, a full radial trace on each, and per-read deterministic error ε. A direction here is an entire ideal sweep; N is not the number of scalar data points or experimental cost. Both angular-budget lower examples and noise lower examples preserve the conditioning class.
+
+## Exact reconstruction and noisy upper bound
+
+Subtract pre-calibrated operating drive, jump and traction offsets, and choose scalar fixture units so the equilibrium is h=x+T(x). Here h∈R² is the drive offset, x is the jump offset, and T is the traction offset. Assume T=∇Φ with small Lipschitz norm (<1) on a domain that contains the modeled protocols (a global small-slope extension is sufficient). Then F(x)=|x|²/2+Φ(x) is strongly convex; x(h)=∇P(h), P=F*, is uniformly bi-Lipschitz and in C^s on the accessed drive disk under the corresponding priors. Subtracting offsets does not assume zero **physical** cohesive traction at the operating point.
+
+Write h=r e(θ). The sensor supplies a(r,θ)=e(θ)·T(x(h)), so ∂_r P=e(θ)·x(h)=r−a. Integrate along each drive ray from the same r=0 to obtain P(r,θ)−P(0). In the full noise-free angular data, this determines the gradient and hence the law. The scalar radial displacement component is directly observed; the transverse component is r^(−1)∂_θP. Estimating the latter differentiates noisy data and is the only derivative loss here. A full **vector** load-cell reading would instead give x(h) directly.
+
+With N uniformly spaced directions, the radial data interpolate at each r with bounded-degree local polynomials and error O(N^(−s)+ε), using the C^s prior. Each integrated noisy potential has pointwise error ≤Rε, where R is the maximum driven radius. Work on a compact annulus r≥r_min>0 in the disk. To estimate ∂_θP use local finite-difference polynomial interpolation on grid points at angular spacing δ comparable to max(1/N, ε^(1/(s+1))); a rounded-away-from-zero integer number of grid intervals suffices. Then bias is O(δ^s) by the C^(s+1) bound of P and Taylor's theorem, and error amplification O(ε/δ). This gives the upper rate for x(h). The law graph is T(x(h))=h−x(h), so its error at a common accessible jump has the same order by the Lipschitz bound and nearest-jump graph construction. The argument is local on target interior sectors; it does not promise stable reconstruction of an inaccessible cohesive branch.
+
+## Matching lower bounds
+
+Use the quadratic dual baseline P_0(h)=|h|²/(2a_0) with a_0 close to one, and a smooth fixed radial cutoff χ supported strictly away from 0 and R and equal to one on a target subannulus. Let
+
+    P_n(h)=P_0(h)+η n^(−s−1) χ(r)cos(nθ)
+
+for small fixed η. Its gradient C^s norm remains uniformly bounded and the perturbation Hessian is uniformly small (for s=1 the small factor η is needed). Strong convexity and the small Lipschitz primal traction property survive duality, since the eigenvalues of ∇²P_n remain in a fixed small neighborhood of 1. Physical positive traction on a compact tested branch can be maintained by choosing reference offsets with a fixed positive margin; all claims concern the local offset laws. Radial signals differ by O(n^(−s−1)), whereas transverse gradient components differ by c n^(−s) on the target annulus. The same-jump law separation is exact from T_n(x_n(h))−T_0(x_n(h))=a_0[x_0(h)−x_n(h)]. Taking n proportional to ε^(−1/(s+1)) and the midpoint observation proves the noise lower bound, even with every direction read. These are mathematically stable branches, not prescribed irreversible damage histories.
+
+For finitely many adaptive directions but exact full radial traces, choose an unvisited angular gap of width δ≈1/N in an interior sector of the baseline transcript. Perturb P by η δ^(s+1)χ(r) times a smooth angular bump rescaled inside that gap. Every queried radial trace is unchanged exactly; the jump/law difference is order δ^s. To extend this to randomized directions, choose a uniformly random bump from at least 4N+4 disjoint equal-width sectors before running the policy. For each seed the baseline transcript touches at most N supports; on all other supports the transcript coincides with baseline by induction. Their law alternatives have pairwise sup distance of order δ^s (work at a chosen interior point in one support, using the other law’s baseline graph and small perturbation so the same-jump point remains in that sector). At most one unvisited candidate can be recovered within a sufficiently small constant of the separation. Success under this prior is at most (N+1)/(4N+4)=1/4.
+
+## Necessity of two hypotheses
+
+If only a nonzero-radius annulus is measured along the rays, adding an angle-only function to P supported with a radial cutoff equal to one on the observed annulus gives **exact** radial aliases there with different transverse components, even with a potential. The common origin calibration eliminates those angle-dependent integration constants in the stated protocol.
+
+If a potential is not required, exact radial aliases remain even with the full disk: take the jump map x(h)=h+η χ(r) J h, where J rotates by 90 degrees, χ is smooth and supported in an interior radial band, and η is small. Its inverse exists by the small Lipschitz perturbation, giving a small-Lipschitz but not generally potential traction T(x)=h(x)−x; in a zone where χ is nonzero constant its Jacobian has a nonzero skew part. The radial sensor sees e·J h=0 for every h, so it is exactly unable to distinguish this from T=0. This makes the constitutive potential assumption substantive; it should be checked independently in any application.
+
+Run `python3 check.py | cmp - replay.txt` for a rational defective radial inverse example and budget check. All rate and continuum statements are proved analytically above.

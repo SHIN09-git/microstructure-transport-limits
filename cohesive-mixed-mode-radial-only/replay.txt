@@ -1,0 +1,3 @@
+nonpotential rotated jump: exact radial traction 0 and nonzero transverse traction
+angular hidden-support success <= 1/4
+PASS
