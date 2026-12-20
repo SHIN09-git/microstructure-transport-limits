@@ -1,0 +1,2 @@
+exact positive-walk and first-sideband floor: PASS
+slab conormal transfer and registered two-coordinate shift: PASS
