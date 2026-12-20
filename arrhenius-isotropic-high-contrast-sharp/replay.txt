@@ -1,0 +1,2 @@
+six exact isotropic-volume/contrast tests: spectral constants and coated sensitivity
+PASS
