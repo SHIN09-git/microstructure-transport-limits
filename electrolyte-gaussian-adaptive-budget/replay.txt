@@ -1,0 +1,1 @@
+normal likelihood, posterior all-correct bound and fifth-power balance: PASS
