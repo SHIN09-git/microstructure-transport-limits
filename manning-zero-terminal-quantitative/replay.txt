@@ -1,0 +1,2 @@
+final tracer-two branching factor > 13; alternate-force dissipation ratio > 14
+PASS 960 continuation slabs
