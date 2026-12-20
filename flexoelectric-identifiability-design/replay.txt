@@ -1,0 +1,1 @@
+exact cubic-charge, unrestricted-transverse, shear and supplementary ranks: PASS
