@@ -1,0 +1,5 @@
+1/10 annular capacity / (6 pi r) 1.286196339
+1/100 annular capacity / (6 pi r) 1.023015287
+1/1000 annular capacity / (6 pi r) 1.002255071
+1/10000 annular capacity / (6 pi r) 1.000225051
+six independent Stokes Gram probe coordinates: determinant 1 before rescaling
