@@ -1,0 +1,7 @@
+six rotations from SPD factors give -I in the plane
+h=0.03: even alternating blocks approximate -I to within 24h
+h=0.01: even alternating blocks approximate -I to within 24h
+h=0.003: even alternating blocks approximate -I to within 24h
+h=0.001: even alternating blocks approximate -I to within 24h
+d=2: all 8 signed permutations give a negative scalar average
+d=3: all 48 signed permutations give a negative scalar average
