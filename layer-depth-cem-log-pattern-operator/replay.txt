@@ -1,0 +1,4 @@
+8 Fourier radius; 19 complex patterns with full columns
+16 Fourier radius; 35 complex patterns with full columns
+32 Fourier radius; 67 complex patterns with full columns
+PASS
