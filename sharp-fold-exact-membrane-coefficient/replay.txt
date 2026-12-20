@@ -1,0 +1,3 @@
+Exact decaying half-space and mixed traction work: PASS
+Exact local scalar fold cost: 1 times jump squared
+Exact normalized two-sheet transition: 2 beta/(1+3 beta)
