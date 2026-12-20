@@ -1,0 +1,12 @@
+m= 2.1 trigger=1.000000 contact=1.025354 rate=0.00002074
+m= 2.5 trigger=1.000000 contact=1.139620 rate=0.00265509
+m= 2.9 trigger=1.000000 contact=1.325901 rate=0.01789806
+m= 3.0 trigger=1.000000 contact=1.500000 rate=0.02732554
+m= 3.1 trigger=1.016129 contact=1.500000 rate=0.05800661
+m= 4.0 trigger=1.125000 contact=1.500000 rate=0.30145658
+m= 9.0 trigger=1.333333 contact=1.500000 rate=1.10092389
+delta=0.1000: I/delta^3=0.0207407
+delta=0.0500: I/delta^3=0.0207776
+delta=0.0250: I/delta^3=0.0208031
+delta=0.0125: I/delta^3=0.0208176
+cubic limit: 0.0208333
