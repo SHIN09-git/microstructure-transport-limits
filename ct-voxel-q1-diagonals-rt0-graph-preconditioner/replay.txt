@@ -1,0 +1,2 @@
+all 64 Q1 entries match the positive diagonal graph; RT block norm equivalence and explicit gap exact
+PASS
