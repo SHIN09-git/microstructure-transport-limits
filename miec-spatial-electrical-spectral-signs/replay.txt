@@ -1,0 +1,2 @@
+two even Robin modes bracketed; one sign flip preserves all squared residues
+midpoint reflection flips both signs; fixed mean excludes rail exchange
