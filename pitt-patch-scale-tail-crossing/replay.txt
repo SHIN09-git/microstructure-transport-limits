@@ -1,0 +1,6 @@
+m=  2: tail eigenvalue 0.880511088, scaled gap 0.03470772
+m=  4: tail eigenvalue 0.887680000, scaled gap 0.04073980
+m= 16: tail eigenvalue 0.894851074, scaled gap 0.04822200
+m= 64: tail eigenvalue 0.897072773, scaled gap 0.05069929
+m=256: tail eigenvalue 0.897664289, scaled gap 0.05136906
+homogeneous 0.897864950; limiting constant 0.05159718: PASS
