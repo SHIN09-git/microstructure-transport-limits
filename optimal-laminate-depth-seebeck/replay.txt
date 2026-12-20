@@ -1,0 +1,2 @@
+three relative-product steps verify exactly
+all seven two-regime count scales agree within factor two
