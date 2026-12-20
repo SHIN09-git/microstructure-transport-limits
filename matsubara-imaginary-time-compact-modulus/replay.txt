@@ -1,0 +1,5 @@
+4 W1 floor 1/4 uniform curve ceiling 1/1024
+8 W1 floor 1/8 uniform curve ceiling 1/1073741824
+16 W1 floor 1/16 uniform curve ceiling 1/302231454903657293676544
+32 W1 floor 1/32 uniform curve ceiling 1/1569275433846670190958947355801916604025588861116008628224
+PASS
