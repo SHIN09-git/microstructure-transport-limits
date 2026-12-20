@@ -1,0 +1,2 @@
+1024 uniform jump checks and nine terminal quadratic signal bounds
+PASS
