@@ -1,0 +1,5 @@
+Distinct positive denominator groups: 7
+Common numerator: terms 3222 negative 0 dims (64, 135)
+Common numerator at arbitrary p>0,h=0 positive: True
+Exact parallel-limit coefficient identity: PASS
+All-angle all-length cubic separation: PASS
