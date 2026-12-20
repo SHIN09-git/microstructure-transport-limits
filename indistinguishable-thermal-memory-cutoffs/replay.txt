@@ -1,0 +1,2 @@
+exact DC and complex omega=1 equality, positive weights
+baseline cutoff >=6/11, corrected cutoff <1/50

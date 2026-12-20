@@ -1,0 +1,19 @@
+# Identical finite thermal readings with different relaxation cutoffs
+
+Author-checked research note; not peer reviewed.
+
+A positive-memory Fourier-type constitutive law κ(s)=k∞+∫(s+r)^{-1}dμ(r) defines a [sharp lateral cutoff](../continuous-thermal-memory-cutoff/README.md) for a collocated halfspace. Even with no unknown coating, an arbitrary finite list of exact complex readings cannot determine that cutoff. In the construction below, the whole lateral-mode family agrees at all sampled frequencies, the DC conductivity can also agree, and the heat capacity and instantaneous conductivity are the same.
+
+### Construction
+
+For m distinct frequencies ω_j>0, impose equality of the two real coordinates of κ(iω_j), optionally also κ(0). Let d=2m or 2m+1 accordingly, and start with a strictly positive reservoir mass at each of d distinct positive rates r_i≥R>0. The associated linear map from real reservoir weights to these d data is invertible. Indeed its complexification uses the Cauchy columns 1/(r_i+s_j) with nodes s_j=iω_j,−iω_j and optionally 0. If a linear combination of rows vanishes at the d distinct r_i, multiply the rational function by the denominator of degree d. The numerator has degree at most d−1 and d distinct zeros, so it is identically zero. The residues at distinct poles then force all its coefficients to vanish. Conjugation symmetry turns this complex invertibility into the asserted real invertibility.
+
+Now add ε times any fixed low-rate nonnegative measure on (0,R) with finite ∫dμ/r if retaining DC. Solve once for a signed correction to the reservoir weights to cancel its d data exactly. For sufficiently small ε all corrected reservoir weights are still positive. The response geometry, C, and k∞ do not change. Because the surface impedance in any lateral mode q depends on κ only at the sampled s (and the positive-real branch is fixed by the decaying solution), equality of κ gives equality of every q's sampled surface data. The baseline has a strictly positive cutoff. With a single added reservoir below R at r_s>0, the corrected cutoff is bounded above by C r_s/κ_new(1), which can be made arbitrarily small by first choosing r_s and then ε. With any added continuum down to zero, e.g. density r on (0,R/2), the corrected cutoff is exactly zero. The correction can tend to zero with ε in the sup norm of κ on the closed right half-plane, since each reservoir change is O(ε) and the slow density has finite DC integral. This is a finite-data limitation, not a statistical claim about detecting a given material with infinitely many calibrated modes.
+
+With an infinite or continuous positive baseline reservoir, the conclusion also covers any deterministic protocol that terminates in finitely many frequencies on that fixed baseline. In the discrete case change any d existing positive masses. In the continuous case use d disjoint smooth test densities concentrated about distinct support locations in an interval where the baseline density is bounded below; their data matrix tends to the invertible point matrix as widths shrink. Freeze the reference path, construct its identical alternative readings, and induct on the observed history; this is not a claim about arbitrary randomized protocols.
+
+### Exact arithmetic example
+
+Take C=1, k∞=0, baseline unit masses at 2,3,4, and require κ(0) and κ(i) unchanged. Add a mass 10⁻⁸ at r_s=1/100 and correct the three reservoir weights by exact rationals with the bundled checker. The baseline cutoff is at least 6/11 (evaluate at x=1); the corrected cutoff is below 1/50 (evaluate the upper bound using κ_new(1)>1/2), yet the two sampled constitutive values are exact matches. Uniform small sup-norm error of κ and many or noisy measurements are distinct issues.
+
+Replay: python3 check.py | cmp - replay.txt.
