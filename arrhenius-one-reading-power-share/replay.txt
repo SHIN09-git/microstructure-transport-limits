@@ -1,0 +1,4 @@
+3/2 100/841 271/841
+2 300/841 8139/15979
+12/5 490/841 9631/15979
+both contrast signs and exact spectral bounds verified
