@@ -1,0 +1,2 @@
+strict prototype: normal fraction < 47/100; blind length/g < 4/100
+bounded spring coefficient and passive blind shielding zeta/h
