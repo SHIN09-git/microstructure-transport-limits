@@ -1,0 +1,3 @@
+all pairwise determinants positive; full determinants -284639/1800000000 163129/800000000
+spring/dashpot positive control; full determinants strictly positive
+PASS
