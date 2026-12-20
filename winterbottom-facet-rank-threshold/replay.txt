@@ -1,0 +1,9 @@
+near threshold: 3 added triangles, 12 total vertices; area²=3η⁴/64, Hausdorff²=3η²/8, volume loss η³/8
+scaled support equalities: null direction killed by any extra indexed facet
+  0 DBT: eta=+0.716183
+450 DBT: eta=+0.939029
+450 SCV: eta=-0.292406
+600 DBT: eta=+1.020704
+600 SCV: eta=+0.238676
+800 DBT: eta=+1.129261
+800 SCV: eta=+0.958084
