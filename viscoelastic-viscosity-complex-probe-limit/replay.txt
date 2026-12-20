@@ -1,0 +1,5 @@
+exact real/imag aliases at 1 frequencies; viscosity gap nonzero
+exact real/imag aliases at 2 frequencies; viscosity gap nonzero
+exact real/imag aliases at 3 frequencies; viscosity gap nonzero
+exact real/imag aliases at 4 frequencies; viscosity gap nonzero
+PASS
