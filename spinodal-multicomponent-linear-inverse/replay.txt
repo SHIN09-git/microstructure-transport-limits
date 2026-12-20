@@ -1,0 +1,1 @@
+exact noncommuting symmetrizer, rank-one ambiguity and eigenvalue-only alias: PASS
