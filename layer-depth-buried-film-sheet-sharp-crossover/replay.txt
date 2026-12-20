@@ -1,0 +1,5 @@
+candidate response scale 1/64
+candidate response scale 1/64
+candidate response scale 1
+candidate response scale 1
+PASS
