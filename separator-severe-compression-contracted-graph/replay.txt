@@ -1,0 +1,6 @@
+one-dimensional attaining model: exact all-t lower bracket
+t=0.01: exact graph 0.11639344; contracted 0.11666667
+t=0.10: exact graph 1.14285714; contracted 1.16666667
+t=1.00: exact graph 10.62500000; contracted 11.66666667
+t=5.00: exact graph 50.89285714; contracted 58.33333333
+vertical contraction and horizontal matrix bound: PASS
