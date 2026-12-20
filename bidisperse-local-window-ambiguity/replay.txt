@@ -1,0 +1,5 @@
+entire finite local window distribution agrees in the separated-motif toy
+fine pitch 1/8 collar 1/4 window-to-grain-order 2
+fine pitch 1/64 collar 1/16 window-to-grain-order 4
+fine pitch 1/512 collar 1/64 window-to-grain-order 8
+fine pitch 1/4096 collar 1/256 window-to-grain-order 16
