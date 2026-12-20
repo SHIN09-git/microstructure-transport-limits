@@ -1,0 +1,7 @@
+dyadic depth 0 sharp slab fraction width 0
+dyadic depth 1 sharp slab fraction width 1/2
+dyadic depth 2 sharp slab fraction width 3/4
+dyadic depth 3 sharp slab fraction width 7/8
+dyadic depth 4 sharp slab fraction width 15/16
+dyadic depth 5 sharp slab fraction width 31/32
+PASS
