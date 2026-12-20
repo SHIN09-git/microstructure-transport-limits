@@ -1,0 +1,3 @@
+Exact weak-calibration identities: 882
+Matching of both cellwise means: PASS
+Sharp noise exponent balance: PASS
