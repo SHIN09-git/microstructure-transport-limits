@@ -1,0 +1,2 @@
+opposed curvature variance, logit slope and three-point calibration identities verified
+PASS
