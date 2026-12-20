@@ -1,0 +1,3 @@
+common numerator identity at 11 exact arguments; no zero for positive imaginary frequency
+zero DC fifth gap, positive-real s=1 contrast 56104/482118399
+PASS
