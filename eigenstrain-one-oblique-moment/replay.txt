@@ -1,0 +1,1 @@
+four-axial stress pencil and rank-one exclusion: PASS
