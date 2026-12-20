@@ -1,0 +1,3 @@
+nonlinear graph, actuator, and equilibrium energy gauge identities verified
+compact hidden-support prior retains four-to-one sample obstruction
+PASS
