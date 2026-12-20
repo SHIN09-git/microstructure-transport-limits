@@ -1,0 +1,3 @@
+exact 12-cycle difference multisets identical; continuous Fourier powers identical
+finite cubic centers 0.0032354672, 0.0034918054; certified J_A-J_B upper -0.0001130577
+strict finite-contrast cubic distinction, η=1/1000: PASS
