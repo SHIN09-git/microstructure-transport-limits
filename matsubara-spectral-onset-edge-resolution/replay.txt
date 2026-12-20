@@ -1,0 +1,2 @@
+midpoint and trapezoid cosine quadratures: exact-order moment rules replayed to 1e-12
+edge displacement scales J^-2 both with and without the zero gridpoint
