@@ -1,0 +1,2 @@
+Gaussian baseline margin >1/9 exceeds certified diffuse error <=216/10000
+zero-ended density trace endpoint integrals are +1/2 and -1/2
