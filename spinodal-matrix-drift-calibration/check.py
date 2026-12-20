@@ -1,0 +1,20 @@
+import sympy as s
+I=s.eye(2)
+G=s.Matrix([[2,1],[0,1]])
+D0=s.Matrix([[2,0],[1,1]])
+Dt=s.Matrix([[3,2],[0,1]])
+Ds=s.Matrix([[1,2],[3,1]])
+Phi=s.Matrix([[2,1],[1,1]])
+Ft=Dt*D0.inv()
+Fs=Ds*D0.inv()
+Obs=Dt*G*Phi*G.inv()*Ds.inv()
+assert s.simplify(Ft.inv()*Obs*Fs-(D0*G)*Phi*(D0*G).inv())==s.zeros(2)
+A=s.Matrix([[3,1],[2,4]])
+B=s.Matrix([[2,3],[1,5]])
+K=s.Matrix([[4,5],[6,7]])
+W=s.Matrix([[1,-p,-p**2] for p in [1,4,9]])
+Js=[K-p*B-p*p*A for p in [1,4,9]]
+assert all(sum((W.inv()[i,j]*Js[j] for j in range(3)),s.zeros(2))==b for i,b in enumerate([K,B,A]))
+from fractions import Fraction as Q
+assert 1-Q(1,3)==Q(2,3)
+print("exact conserved reference and three-mode optical intercept: PASS")
