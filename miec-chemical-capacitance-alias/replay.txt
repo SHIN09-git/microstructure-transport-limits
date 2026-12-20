@@ -1,0 +1,2 @@
+12 exact-model complex checks: total and both left currents agree; DC storage differs; silent control passes
+generic three-slope reconstruction: C=11/7 exactly
