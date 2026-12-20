@@ -1,0 +1,3 @@
+exact positive cutoff profile endpoint modulus: 100020001/100040004
+matching rigidity on [1/2,1] by normalized flow; distinct on the observed interval
+PASS
