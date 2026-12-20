@@ -1,0 +1,3 @@
+two exact moment cancellations for localized self-balanced stress
+signed normalized curvature and bending formulas verified
+PASS
