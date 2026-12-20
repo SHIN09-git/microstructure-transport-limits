@@ -1,0 +1,12 @@
+m=0, R=16: certified ratio > 60
+m=0, R=256: certified ratio > 14443
+m=0, R=65536: certified ratio > 942812202
+m=2, R=16: certified ratio > 9
+m=2, R=256: certified ratio > 1983
+m=2, R=65536: certified ratio > 128853124
+m=5, R=16: certified ratio > 1
+m=5, R=256: certified ratio > 61
+m=5, R=65536: certified ratio > 3902403
+m=9, R=16: certified ratio > 1
+m=9, R=256: certified ratio > 1
+m=9, R=65536: certified ratio > 29238
