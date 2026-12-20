@@ -1,0 +1,2 @@
+729 symmetric-load torque and quadratic tests: PASS
+conductivity-normalized isotropy share: 2/5
