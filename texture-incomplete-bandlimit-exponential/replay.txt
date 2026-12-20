@@ -1,0 +1,1 @@
+exact monic interval Legendre norm and belt exponential-base sanity checks: PASS
