@@ -1,0 +1,2 @@
+free and s=6 moving mode factors 117/4 and 477/16; unchanged orthogonal modes 30
+five exact spring responses strictly ordered; factors multiply each selected mobility eigenvalue
