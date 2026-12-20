@@ -1,0 +1,2 @@
+six separated polynomial bumps: five underlying moments canceled exactly
+after positive rational-denominator reweighting: mass, two moments, and two harmonic reads match
