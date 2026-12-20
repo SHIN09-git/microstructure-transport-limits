@@ -1,0 +1,2 @@
+uniform 3-root alias: coefficient gap (120/343)*delta^3, root gap (3/7)*delta
+pointwise exactly repeated reference: pair split produces delta^2 coefficient gap
