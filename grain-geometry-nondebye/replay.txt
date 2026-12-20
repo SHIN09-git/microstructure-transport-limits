@@ -1,0 +1,3 @@
+passive Debye regrouping with equal intrinsic tau: rational algebra PASS
+positive dyadic resolvent shell bound: PASS
+matched staggered cubes: real log-tail prefactor = sigma*r0^2/(pi*tau^2)
