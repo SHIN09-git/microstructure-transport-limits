@@ -1,0 +1,2 @@
+denominator order 3 rate trace 71/10 Hankel determinant -542725414/3125
+first dispersive coefficient -43/10 unaffected by degree-0/1 additions
