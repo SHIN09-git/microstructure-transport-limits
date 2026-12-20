@@ -1,0 +1,7 @@
+retained orientations 1058; truth fourth harmonic Frobenius norm 0.319208
+(1, 0, 0) K4 +0.4000000; belt retained 0.6005; naive belt relative error 0.5765; artificial 1e-4 intensity distortion relative error 0.000042
+(1, 1, 0) K4 -0.1000000; belt retained 0.5670; naive belt relative error 2.4039; artificial 1e-4 intensity distortion relative error 0.000178
+(1, 1, 1) K4 -0.2666667; belt retained 0.5600; naive belt relative error 0.9306; artificial 1e-4 intensity distortion relative error 0.000078
+(13, 8, 0) K4 +0.0015399; belt retained 0.5395; naive belt relative error 140.8660; artificial 1e-4 intensity distortion relative error 0.012739
+(34, 21, 0) K4 +0.0002241; belt retained 0.5397; naive belt relative error 968.9541; artificial 1e-4 intensity distortion relative error 0.087428
+public orientation-row algebra and controlled synthetic perturbations: PASS
