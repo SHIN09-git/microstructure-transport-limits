@@ -1,0 +1,5 @@
+2 known-level first visible order 2 unknown-level threshold 3
+3 known-level first visible order 4 unknown-level threshold 5
+4 known-level first visible order 6 unknown-level threshold 7
+6 known-level first visible order 10 unknown-level threshold 11
+exact moment cancellations and distinct stationary support verified
