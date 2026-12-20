@@ -1,0 +1,4 @@
+tetrahedral force and conductivity balance exact, initial winding index 2
+exact nonaffine vertex translations eliminate the stretch of a representative trace-free load
+axis/body auxiliary families give opposite exact cubic anisotropy signatures
+PASS rational graph check; fixed-node stress, beam and reach estimates are analytic
