@@ -1,0 +1,33 @@
+# A two-branch theorem and a calibrated sign test for the Manning marker inverse
+
+Author self-check. Builds on the positive-pair and whole-profile construction in [the frozen companion](../manning-single-couple-positive-fold/README.md). Everything below concerns the specific Manning vacancy-wind closure used in [Sadhu et al., Acta Materialia (2024) 120000](https://doi.org/10.1016/j.actamat.2024.120000), not the general Onsager inverse or any claim about their fitted data.
+
+## Complete nonpole classification (any number of species)
+Orient the drive/flux so the total intrinsic response Q=Σ q_i is positive. Write κ=λ/(1+λ), w=A/(κQ)=1/z>0, with λ>0 and A=Σ c_i D_i*. If all q_i are nonzero, define the open sign-feasible interval
+
+    I = { w>0 : q_i(1+g_i w)>0 for all i },
+
+and test the single inequality/equality function
+
+    Φ(w) = Σ q_i/(1+g_i w) − κQ.
+
+The physical weights are a_i=w q_i/(1+g_i w). Its derivative and curvature exist on I and
+
+    Φ''(w) = 2 Σ [q_i/(1+g_i w)] [g_i/(1+g_i w)]² > 0
+
+for nonzero chemical drive g. Therefore I empty means no solution, and otherwise there are at most two strictly positive tracer vectors for exact data, independent of the number of species. This is sharp by the exact pair in the companion. Restricting I can rule out an additional solution if independent tracer bounds are supplied; do not use this as an assumption about any experiment.
+
+If all g_i are nonzero and there is **no** i with q_i>0 and g_i<0 in this orientation, I (if nonempty) has no finite right endpoint, since every upper bound would require such a species. Φ tends to −κQ<0 at infinity, and tends to a positive number or +∞ at the left endpoint (w=0 gives (1−κ)Q>0; a positive left endpoint is a sign-requiring pole). Strict convexity then gives exactly one simple root. If there **is** a species with q_i>0 and g_i<0, I (if nonempty) has a finite right boundary where Φ tends to +∞, while the left is again positive or +∞. There are no roots, one double root, or exactly two simple roots according as the infimum is positive, zero, or negative. In the last two cases the minimum is attained in I. If the derivative is everywhere positive, the infimum can occur at w=0 but remains positive. If some g_i=0, the direct strictly convex test still works but the infinite-end asymptote changes by Σ_{g_i=0}q_i; do not apply the first automatic existence condition without checking it.
+
+Nonzero Q with one or more q_i=0 forces a pole: for strictly positive a_i each zero response requires the same positive z=−g_i. Then solve the other weights and distribute the known positive residual mass among all these zero-response species; hence there may be a simplex of solutions when more than one species is silent. No nonpole solution coexists in that case. Q=0 separately identifies a_i=q_i/g_i where g_i≠0; all jointly zero species are unobserved and have arbitrary positive a_i. Wrong signs or nonzero q_i at g_i=0 mean no solution. These exceptions matter when clipping small fitted fluxes to zero.
+
+## Why the end-member design helps only with a force-sign check
+When every component is absent on exactly one terminal side and the nonnegative concentration profile is nontrivial, the standard marker flux integral [open manuscript, Eq. (6) and §3.1](https://arxiv.org/pdf/2401.10684) shows the signs of q_i match the directions of each nonzero end-member composition jump; there is one integral with a positive coefficient, not a difference of two noisy integrals. For example with c_i^-=0<c_i^+, it gives q_i≥0, strict if the concentration is positive on a set of positive measure to the left of the marker. With c_i^+=0<c_i^-, interpret the canceling normalization to obtain an integral of c_i to the right with the opposite sign. This does not establish the sign of ∂x log(activity_i) at the marker. If independently verified force signs agree (or the weaker no-adverse-sign condition above holds and all g_i are nonzero), exact positive tracer inversion is unique. For multicomponent nonideal alloys, force directions also depend on cross thermodynamic derivatives. With ideal activity, a locally monotone component gradient suffices for that component. The existing exact counterexample uses a full incremental couple rather than the zero-terminal special design. A single-factor branch diagnosis for a real alloy requires the actual forces and intrinsic fluxes or sufficient error margins for the sign test, not just the fact that a numerical optimizer converged. The Acta case comparisons and reported marker-location sensitivity are not reanalysed here.
+
+## Conditioning and a noise-aware branch diagnostic
+If g,q are exact, locate a minimizer of Φ on I by the monotone derivative and then use two independent sign brackets. Retain both candidates when both pass all physical constraints. For uncertain input, on any fixed compact interval J inside the sign-feasible interval of every admitted input, compute a pointwise enclosure for Φ using interval arithmetic. Specifically each term is q_i[(1+g_iw)⁻¹−κ]; at a fixed w its extrema on the rectangular independent data box occur at corners. Sum the termwise extrema. If thermodynamic constraints couple data coordinates, the same box enclosure remains conservative; it is not an exact feasible interval in that coupled case. Also verify coverage of the complement of J, or report that possible branches outside it were not excluded. Resolving the sign of small q_i, denominator poles and c_i near zero is not implicit in this procedure.
+
+A uniform enclosure |Φ_data−Φ_ref|≤E on J certifies that each candidate root of the true curve in J lies in the set |Φ_ref|≤E. For a separated simple root neighborhood with |Φ'_ref|≥d>0 the width scales no worse than E/d in the w coordinate; at an interior attained zero minimum with Φ_ref''≥m>0 the radius is bounded by √(2E/m), from strong convexity. On J with all denominators bounded away from zero, compact bounded inputs, w strictly positive, and observed c_i bounded away from zero, a_i/c_i is Lipschitz in (w,g,q,c), so the corresponding model-output interval has the same exponent for simple roots and folds. The sharp fold in the companion shows the loss of exponent generally occurs. Detection of a positive or negative minimum beyond an error bound is distinct from experimental validation; no instrument noise budget or unconditional uniqueness is asserted.
+
+## Reproduce
+Run python3 check.py. Exact rational arithmetic checks the two positive branches and curvature in a ternary case, the missing/unique alternatives for a sign-aligned case, and the equality of the transformed fold curvature.
