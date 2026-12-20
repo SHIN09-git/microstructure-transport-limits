@@ -1,0 +1,4 @@
+8 Fourier radius; 156 complex patterns including calibration
+16 Fourier radius; 564 complex patterns including calibration
+32 Fourier radius; 2148 complex patterns including calibration
+PASS
