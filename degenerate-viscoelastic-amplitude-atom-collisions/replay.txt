@@ -1,0 +1,1 @@
+degenerate intrinsic rate retained mass 0, collided effective mass 2/9
