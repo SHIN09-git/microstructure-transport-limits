@@ -1,0 +1,2 @@
+strict harmonic/arithmetic gap, exact low-mode inversion, and positive limiting determinant pass
+PASS
