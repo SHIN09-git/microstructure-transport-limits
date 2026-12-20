@@ -1,0 +1,2 @@
+pure-to-binary terminal geometry, moment margins, positive fold and nonzero thermodynamic Jacobian
+PASS
