@@ -1,0 +1,2 @@
+Nonintersecting cells: exact volume, normals and packing checks PASS
+Crossing-sheet volume, cubic packing and Frobenius count: PASS
