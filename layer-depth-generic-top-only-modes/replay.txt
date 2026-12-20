@@ -1,0 +1,3 @@
+four exact reflection errors decrease; final < 1/1000
+four chosen positive spatial modes have full tangent rank on the exact toy
+PASS
