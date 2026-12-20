@@ -1,0 +1,17 @@
+global groups 1 exact count shrink ppm 42657 one label count error per group ppm 42649
+slabs 0 thickness 8 groups 8 exact count shrink ppm 47987 one label count error per group ppm 47913
+slabs 0 thickness 2 groups 32 exact count shrink ppm 52115 one label count error per group ppm 51800
+slabs 0 thickness 1 groups 64 exact count shrink ppm 53134 one label count error per group ppm 52501
+slabs 1 thickness 8 groups 8 exact count shrink ppm 52958 one label count error per group ppm 52885
+slabs 1 thickness 2 groups 32 exact count shrink ppm 55474 one label count error per group ppm 55179
+slabs 1 thickness 1 groups 64 exact count shrink ppm 56130 one label count error per group ppm 55540
+slabs 2 thickness 8 groups 8 exact count shrink ppm 86669 one label count error per group ppm 86589
+slabs 2 thickness 2 groups 32 exact count shrink ppm 89298 one label count error per group ppm 88981
+slabs 2 thickness 1 groups 64 exact count shrink ppm 89727 one label count error per group ppm 89093
+tiles 32 groups 8 exact count shrink ppm 76922 one label count error per group ppm 76836
+tiles 16 groups 64 exact count shrink ppm 127716 one label count error per group ppm 126735
+tiles 8 groups 411 exact count shrink ppm 215478 one label count error per group ppm 208251
+score grid 8 groups 64 exact count shrink ppm 284819 one label count error per group ppm 283671
+score grid 32 groups 1024 exact count shrink ppm 364854 one label count error per group ppm 344208
+score grid 128 groups 16384 exact count shrink ppm 411149 one label count error per group ppm 152690
+PASS
