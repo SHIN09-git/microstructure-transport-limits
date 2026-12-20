@@ -1,0 +1,2 @@
+hidden-chain orders 3–10, exact alternating release and reordered null
+PASS
