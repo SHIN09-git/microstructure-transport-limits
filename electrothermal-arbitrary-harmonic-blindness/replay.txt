@@ -1,0 +1,7 @@
+spatial frequency 2 identical through electrical order 3 first distinguishing 5
+spatial frequency 3 identical through electrical order 5 first distinguishing 7
+spatial frequency 4 identical through electrical order 7 first distinguishing 9
+spatial frequency 5 identical through electrical order 9 first distinguishing 11
+spatial frequency 6 identical through electrical order 11 first distinguishing 13
+spatial frequency 7 identical through electrical order 13 first distinguishing 15
+PASS
