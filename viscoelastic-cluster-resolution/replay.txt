@@ -1,0 +1,5 @@
+modes 1 matched moments 0 W1 1/32 response exponent 1
+modes 2 matched moments 2 W1 1/32 response exponent 3
+modes 3 matched moments 4 W1 1/32 response exponent 5
+modes 4 matched moments 6 W1 1/32 response exponent 7
+PASS
