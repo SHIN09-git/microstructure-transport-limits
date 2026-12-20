@@ -1,0 +1,4 @@
+exact sphere alias: (r,t)=(1,0) and (5/4,3/4)
+ellipsoid silhouette inradius 0.86602540; shifted views quadratic: PASS
+truncation-aware ellipsoid projection rejects radial exterior: PASS
+larger-ball invariant square radius 139/100: exact
