@@ -1,0 +1,7 @@
+harmonic order 2 matched lower coefficients; s^4 gap -16/2835
+harmonic order 3 matched lower coefficients; s^4 gap -16/567
+harmonic order 4 matched lower coefficients; s^4 gap -32/405
+harmonic order 5 matched lower coefficients; s^4 gap -32/189
+harmonic order 6 matched lower coefficients; s^4 gap -176/567
+harmonic order 7 matched lower coefficients; s^4 gap -208/405
+PASS
