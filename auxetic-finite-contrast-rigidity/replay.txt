@@ -1,0 +1,4 @@
+2 required condition for 0.01 199
+3 required condition for 0.01 298
+5 required condition for 0.01 496
+scalar optimum and averaging bounds verified
