@@ -1,0 +1,3 @@
+ordered exact input responses 230/109 305/109
+recovered tail 5
+tail masking upper bound 64/225
