@@ -1,0 +1,3 @@
+column normalization, pore/solid squared-energy budgets: exact
+illustrative all-blocked upper at lambda=.02: exact 403/5000
+tilted stripe corroborates lambda^2 order where a robust blocker is known
