@@ -1,0 +1,1 @@
+exact smooth-density moment cancellation and threshold accumulation scale: PASS
