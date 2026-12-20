@@ -1,0 +1,1 @@
+exact long-wave matrix coefficient, reversed schedule and adjoint projection: PASS
