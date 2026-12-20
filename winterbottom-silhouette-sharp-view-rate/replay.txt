@@ -1,0 +1,5 @@
+N=32: max sampled interpolation error 0.015530141
+N=64: max sampled interpolation error 0.004429165
+N=128: max sampled interpolation error 0.0011306101
+N=256: max sampled interpolation error 0.00028277362
+positive-curvature perturbation margin (worst t=0): exact rational PASS
