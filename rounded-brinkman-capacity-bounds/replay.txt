@@ -1,0 +1,2 @@
+1024 outward trial energy interval 13.419033 13.844445
+4096 outward trial energy interval 13.575474 13.681806
