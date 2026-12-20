@@ -1,0 +1,3 @@
+Exact Lagrange denominators and contour contraction: 24
+Weighted Bernstein coefficient norm: PASS
+Touching-threshold packet geometry: PASS
