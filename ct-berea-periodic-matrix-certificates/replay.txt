@@ -1,0 +1,8 @@
+initial diagonal lower ppm 148406 43806 32102 upper ppm ceil 273962 156511 226093
+nominal diagonal lower ppm 204407 86705 140606 upper ppm ceil 213422 95638 167036
+uncertain 4698
+128 1007 trace guaranteed ppm 3430 trace actual maximin-score 17109 sum-score 67952 random median 9720 sum-score three diagonal gains 66028 125992 35478
+512 1009 trace guaranteed ppm 4778 trace actual maximin-score 49990 sum-score 140257 random median 39933 sum-score three diagonal gains 145638 210990 95679
+128 uniform guaranteed relative Loewner shrink ppm 19 uniform true conservative design 3825 uniform true sum-score design 34820
+512 uniform guaranteed relative Loewner shrink ppm 42 uniform true conservative design 35546 uniform true sum-score design 95167
+PASS
