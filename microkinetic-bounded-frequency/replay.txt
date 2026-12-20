@@ -1,0 +1,4 @@
+20 -8.566776477
+100 -8.982147156
+500 -8.999285035
+capacitive cancellation and rational denominator verified
