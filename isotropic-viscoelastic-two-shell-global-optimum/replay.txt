@@ -1,0 +1,1 @@
+strict two-shell improvement; exact derivative root bracket 0.270--0.271
