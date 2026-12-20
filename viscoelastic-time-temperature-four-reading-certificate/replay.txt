@@ -1,0 +1,1 @@
+four exact rational bounded-error readings reject a horizontal master curve
