@@ -1,0 +1,6 @@
+1 exact nonzero off-diagonal with one exponential, high block with two
+2 exact nonzero off-diagonal with one exponential, high block with two
+4 exact nonzero off-diagonal with one exponential, high block with two
+8 exact nonzero off-diagonal with one exponential, high block with two
+16 exact nonzero off-diagonal with one exponential, high block with two
+PASS
