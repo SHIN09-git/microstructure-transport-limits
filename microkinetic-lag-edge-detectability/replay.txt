@@ -1,0 +1,2 @@
+rate gap 1/35 maximum rate 9/7
+common modes and adaptive lag acceptance checks pass
