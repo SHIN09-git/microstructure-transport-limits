@@ -1,0 +1,5 @@
+1 normalized unanchored/anchored 0.7534246575342466
+2 normalized unanchored/anchored 1.9224323677280344
+4 normalized unanchored/anchored 3.9968726943881583
+8 normalized unanchored/anchored 7.9999975530775815
+local value anchor and pole-free division checks pass
