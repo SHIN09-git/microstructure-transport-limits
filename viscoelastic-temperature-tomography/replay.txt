@@ -1,0 +1,4 @@
+16 disjoint activation/prefactor points per family; common barycenter
+complete projection agreement at: 1/3 2/3 3/4 5/4 3/2
+strict separation on reciprocal-temperature control: 4
+PASS
