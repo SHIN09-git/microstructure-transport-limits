@@ -1,0 +1,3 @@
+T-line charge directions: positive along y, negative along x
+aligned cross-junction charges cancel; four T-lines, volume 2
+filled-film Hodge quadratic completion: exact rational checks PASS
