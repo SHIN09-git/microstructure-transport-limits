@@ -1,0 +1,7 @@
+loss: two modes each; three aliased squared frequencies 1/4 1 4
+equal increments: 123/56
+storage low/high known: True True aliased samples: 2
+storage low/high known: True False aliased samples: 3
+storage low/high known: False True aliased samples: 3
+storage low/high known: False False aliased samples: 4
+PASS
