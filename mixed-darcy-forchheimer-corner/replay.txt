@@ -1,0 +1,5 @@
+power 3 beta exponent 0 log length coefficient 1/2 resistance coefficient / pi 1/2
+power 3 beta exponent 1/2 log length coefficient 1/2 resistance coefficient / pi 1/2
+power 3 beta exponent 3/4 log length coefficient 1/4 resistance coefficient / pi 1
+power 4 beta exponent 0 log length coefficient 1/2 resistance coefficient / pi 1/2
+power 4 beta exponent 1/2 log length coefficient 1/4 resistance coefficient / pi 1
