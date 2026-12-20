@@ -1,0 +1,2 @@
+radius=2, d=3, g=4; support readings 3, 11/3, 4 recover C,U,V=5,4,2
+three exact shell inverses: support pole, core deembedding, physical root and both moduli
