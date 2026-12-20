@@ -1,0 +1,1 @@
+AFFINE CALIBRATION: exact atomic gauge and finite-band near-gauge coefficients PASS
