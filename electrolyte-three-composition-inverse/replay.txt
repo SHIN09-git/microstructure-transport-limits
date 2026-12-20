@@ -1,0 +1,1 @@
+interrupt voltage scale, admissible Fibonacci shifts and odd-coefficient alias: PASS
