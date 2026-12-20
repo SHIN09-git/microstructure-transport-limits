@@ -1,0 +1,4 @@
+discount 0 unconstrained-total interval 145/306 77/130 known-total interval 53/108 197/378
+discount 1 unconstrained-total interval 29/92 461/1300 known-total interval 137/425 349/1060
+discount 5 unconstrained-total interval 145/1076 1073/7020 known-total interval 29/209 319/2276
+PASS
