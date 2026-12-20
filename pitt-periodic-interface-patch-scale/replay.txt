@@ -1,0 +1,3 @@
+H=None: m*deficit at m=256 0.03943676, limiting value 0.03961043
+H=1.4: m*deficit at m=256 0.03440028, limiting value 0.03455139
+same histogram rescaling: positive-real flux convergence and joint limit PASS
