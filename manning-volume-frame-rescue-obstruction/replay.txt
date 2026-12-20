@@ -1,0 +1,2 @@
+exact positive Manning pair; volume-frame equality at algebraic u in (0.920, 0.921)
+PASS
