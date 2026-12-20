@@ -1,0 +1,4 @@
+s 1 slew 2/5 amplitude only 2/3
+s 2 slew 4/7 amplitude only 4/5
+s 3 slew 2/3 amplitude only 6/7
+piecewise-constant a: median antiderivative value 1/4, exact first-order optimum 1/8
