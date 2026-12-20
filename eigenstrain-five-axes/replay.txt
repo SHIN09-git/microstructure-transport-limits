@@ -1,0 +1,1 @@
+five-azimuth readout frame and divergence-free double-curl symbol: PASS
