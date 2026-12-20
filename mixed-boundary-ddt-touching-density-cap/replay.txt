@@ -1,0 +1,3 @@
+50 exact half-interval moment witnesses and cosine cancellations: PASS
+Density embedding geometry and analytic Taylor ratio: PASS
+Weighted Chebyshev norm checks: PASS
