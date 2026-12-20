@@ -1,0 +1,4 @@
+exact plane + sphere alias; same fixed-D area and volume
+cylinder coefficients first four: 1/2 1/8 1/8 25/128
+pure-sphere moment controls 2/5 1 14/5 cubic gap 6
+PASS
