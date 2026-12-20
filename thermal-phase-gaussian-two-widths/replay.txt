@@ -1,0 +1,3 @@
+closed-form nonconstant profile, a=1: T^-3 coefficient 3/2, quadrature Richardson within 0.001
+closed-form nonconstant profile, a=2: T^-3 coefficient 9/4, quadrature Richardson within 0.001
+PASS two-width rational inversion, Volterra algebra, and one-width null control; no measurement inference
