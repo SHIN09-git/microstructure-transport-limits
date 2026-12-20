@@ -1,0 +1,2 @@
+Exact symmetric embedding and Chebyshev exterior identities: PASS
+Squared approximation degree accounting: PASS
