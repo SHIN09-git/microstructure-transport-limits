@@ -1,0 +1,3 @@
+envelope toy M 3/2
+exact binomial toy coverage checks 473
+PASS

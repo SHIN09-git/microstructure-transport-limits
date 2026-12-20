@@ -1,0 +1,14 @@
+matched sampling envelope M rounded down ppm 1568320
+32 split confidence shrink min median max ppm 86279 230971 418643 median distinct reads 32.0 median acceptances total 32.0 side failures 1 certain nominal bracket covers 12
+32 linked confidence shrink min median max ppm 128231 228716 335298 median distinct reads 32.0 median acceptances total 41.5 side failures 0 certain nominal bracket covers 12
+64 split confidence shrink min median max ppm 164027 268640 362385 median distinct reads 64.0 median acceptances total 64.0 side failures 1 certain nominal bracket covers 12
+64 linked confidence shrink min median max ppm 165756 301661 362240 median distinct reads 64.0 median acceptances total 80.5 side failures 0 certain nominal bracket covers 12
+128 split confidence shrink min median max ppm 254269 299456 393704 median distinct reads 126.5 median acceptances total 128.0 side failures 0 certain nominal bracket covers 12
+128 linked confidence shrink min median max ppm 257579 324754 441362 median distinct reads 127.0 median acceptances total 162.5 side failures 1 certain nominal bracket covers 12
+256 split confidence shrink min median max ppm 294228 331986 358714 median distinct reads 251.5 median acceptances total 256.0 side failures 0 certain nominal bracket covers 12
+256 linked confidence shrink min median max ppm 268965 359311 420019 median distinct reads 250.5 median acceptances total 327.0 side failures 1 certain nominal bracket covers 12
+512 split confidence shrink min median max ppm 335241 357322 425098 median distinct reads 492.0 median acceptances total 512.0 side failures 1 certain nominal bracket covers 12
+512 linked confidence shrink min median max ppm 336911 372811 420880 median distinct reads 495.0 median acceptances total 657.5 side failures 1 certain nominal bracket covers 12
+1024 split confidence shrink min median max ppm 367587 389958 403568 median distinct reads 958.0 median acceptances total 1024.0 side failures 1 certain nominal bracket covers 12
+1024 linked confidence shrink min median max ppm 354611 380792 401372 median distinct reads 959.0 median acceptances total 1316.0 side failures 0 certain nominal bracket covers 12
+PASS
