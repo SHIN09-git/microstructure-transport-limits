@@ -1,0 +1,5 @@
+Fourier-packet low-order cancellation degree verified for 14 finite N
+physical moment 5/4 logarithmic exponent 1/4
+physical moment 3/2 logarithmic exponent 1/2
+physical moment 2 logarithmic exponent 1
+physical moment 3 logarithmic exponent 1
