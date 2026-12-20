@@ -1,0 +1,4 @@
+modes l = 7 8 : certified lower log-ratio derivative 1/1000000
+modes l = 3 4 : certified lower log-ratio derivative 1/3000
+prior half-space alias: bonded-layer finite-mode ratio gap > 1/200
+PASS
