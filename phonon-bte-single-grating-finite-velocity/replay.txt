@@ -1,0 +1,1 @@
+exact nonvanishing fixed-cut sign certificates: PASS
