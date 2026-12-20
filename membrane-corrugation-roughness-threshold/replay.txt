@@ -1,0 +1,2 @@
+Exact diagonal compliance and crossover minimizer: PASS
+Exact even-dyadic divergence scale: PASS
