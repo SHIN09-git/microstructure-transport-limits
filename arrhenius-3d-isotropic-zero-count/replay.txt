@@ -1,0 +1,6 @@
+2 0
+3 2/3
+4 1
+12 5/3
+uniform 3D bound 81
+equal-contrast local monotonicity certificate passed
