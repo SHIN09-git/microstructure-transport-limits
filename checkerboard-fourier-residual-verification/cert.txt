@@ -1,0 +1,1 @@
+alpha=32 certified mobility in [0.066416826,0.066427739]
