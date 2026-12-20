@@ -1,0 +1,5 @@
+m 3 certified wide-band error 1/32 W1 1/6
+m 7 certified wide-band error 1/8192 W1 1/14
+m 15 certified wide-band error 1/536870912 W1 1/30
+m 31 certified wide-band error 1/2305843009213693952 W1 1/62
+PASS
