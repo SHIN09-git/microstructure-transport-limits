@@ -1,0 +1,2 @@
+finite two-rate cutoff: x*=2/3, q*=2/27
+exact doubled R factor, ordered positive band and constant 1/3
