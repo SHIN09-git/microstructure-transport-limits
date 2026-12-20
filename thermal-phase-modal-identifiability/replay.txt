@@ -1,0 +1,4 @@
+thermal coordinates: κ=9, C=4; g²=6, κ/C=9/4
+distinct modal weights reconstruct p=9/4 and Q0=5/7
+finite complex sample modes plus all conjugates have 8 distinct squared exponents
+PASS exact arithmetic; not an inverse solver or experiment
