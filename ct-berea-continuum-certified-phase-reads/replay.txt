@@ -1,0 +1,6 @@
+lo outward continuum certificate .0699487 .0989798
+mid outward continuum certificate .1125506 .1423931
+hi outward continuum certificate .1541715 .1987178
+512 guarantee ppm 1375 min-score shrink ppm 32549 sum-score shrink ppm 138788 random median ppm 7434
+2048 guarantee ppm 2209 min-score shrink ppm 109832 sum-score shrink ppm 252235 random median ppm 31011
+PASS
