@@ -1,0 +1,4 @@
+three summaries matched exactly through approaching doubling
+window gap 0.01 sample spectral discrepancy divided by gap 0.002582
+window gap 0.005 sample spectral discrepancy divided by gap 0.002615
+PASS
