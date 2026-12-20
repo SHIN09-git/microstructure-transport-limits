@@ -1,0 +1,2 @@
+one-sided stiffness invariant over three positive/negative admissible amplitude gauges
+inverse string normalization uses physical Robin continuation by a massless segment
