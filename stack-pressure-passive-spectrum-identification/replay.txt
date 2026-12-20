@@ -1,0 +1,2 @@
+two-atom reweighting 5/8,3/8 gives harmonic square 13/20 at normalized omega=1
+inverse positive scaling recovers both original masses to < 1e-48 (Decimal illustration)
