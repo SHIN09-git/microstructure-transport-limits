@@ -1,0 +1,2 @@
+two-layer decimal replay: exact-form stripping reproduces interior admittance at five frequencies
+nominal thickness 0.6; one finite high-frequency log estimate 0.621845
