@@ -1,0 +1,6 @@
+feasible gap 7/4 2 moments; maxima 9.24279436427e-07 9.00000000445e-07
+feasible gap 17/10 3 moments; maxima 8.81069785803e-07 9.00000000157e-07
+gap >= 1.75 with three moments impossible; signed upper -1.60166527651e-07 Bernstein leaves 13
+feasible gap 7/4 3 moments; maxima 9.99000991828e-07 1.27415069005e-05
+gap >= 1.75 with third tolerance 12.50e-6 impossible; signed upper -8.75991357505e-08 Bernstein leaves 27
+PASS: all bounds checked with rational interval arithmetic
