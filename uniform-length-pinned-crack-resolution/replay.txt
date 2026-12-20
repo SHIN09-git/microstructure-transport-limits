@@ -1,0 +1,4 @@
+N=32: transfer differences carry the simultaneous lambda^(-2) factor
+N=64: transfer differences carry the simultaneous lambda^(-2) factor
+N=128: transfer differences carry the simultaneous lambda^(-2) factor
+direct/indirect crossover scales checked
