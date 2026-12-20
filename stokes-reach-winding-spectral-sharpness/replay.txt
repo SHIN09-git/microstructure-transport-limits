@@ -1,0 +1,8 @@
+N 4 scaled least-direction energy bound 0.9377289377
+N 16 scaled least-direction energy bound 0.9960938094
+N 64 scaled least-direction energy bound 0.9997558594
+N 256 scaled least-direction energy bound 0.9999847412
+N 1024 scaled least-direction energy bound 0.9999990463
+N 4096 scaled least-direction energy bound 0.9999999404
+determinant one, exact annihilation of both high windings, square projection of order h^8
+tetrahedral macro loops: 12 pairwise disjoint on the torus
