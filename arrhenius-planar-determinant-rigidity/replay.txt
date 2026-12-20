@@ -1,0 +1,2 @@
+exact secant deficit and planar reciprocal determinant identities
+PASS
