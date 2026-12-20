@@ -1,0 +1,7 @@
+T=270 ms delta=0.00 ms: 0.0003 0.0000 0.0000 0.0000 ; width proxy 1.000
+T=270 ms delta=3.36 ms: 0.0264 0.0111 0.0046 0.0040 ; width proxy 0.964
+T=50 ms delta=3.36 ms: 0.2110 0.0497 0.0151 0.0081 ; width proxy 0.927
+T=270 ms delta=10.74 ms: 0.0800 0.0314 0.0075 0.0073 ; width proxy 0.899
+T=270 ms delta=35.79 ms: 0.2347 0.0687 0.0124 0.0062 ; width proxy 0.741
+lambda1=1.51782/mm^2; instantaneous mixing envelopes 0.4912 and 0.00102
+rectangle-reflection FFT forward replay: PASS
