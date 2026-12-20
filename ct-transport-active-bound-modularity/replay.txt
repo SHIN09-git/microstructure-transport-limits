@@ -1,0 +1,2 @@
+all eight outcomes obey exact trial brackets and positive outcome-independent minimum improvement
+PASS
