@@ -1,0 +1,24 @@
+# Exactly removing arbitrary cell-average contact variations with a periodic current pattern
+
+Author-side checked conditional result, not an electrode model validation. [Demidenko et al.](https://doi.org/10.1109/TBME.2011.2125790) already exploit Toeplitz and spectral structure to estimate electrode contacts in a homogeneous disk using their gapZ model. Here a simple cyclic symmetry gives **exact** spatially variable contact removal for any laterally invariant layered slab with independently prescribed stepwise current, and a distinct high-mode calibration supplies the missing contact mean in a known-constant-depth but unknown-strength top collar. This is an extension of the [ideal uniform-contact calibration](../layer-depth-one-grid-contact-calibration/README.md), not a first result on contact estimation.
+
+## Single alternating drive: exact contact deviations without a slab fit
+
+Let N be divisible by four, on the periodic flat top boundary with N equal cells θ_j=2π(j+1/2)/N. The grounded layered slab's continuum Neumann-to-Dirichlet operator commutes with lateral shifts by a cell. The read voltage is the slab voltage plus c(θ) times the imposed current density; c is an arbitrary bounded real function fixed over all patterns, possibly varying within each cell. Only cell averages c_j are sought. This assumes a local additive contact drop under controlled current, not real equipotential electrode boundary constraints.
+
+Inject the real piecewise-constant alternating pattern f_j=(−1)^j. It is a shift eigenvector, and its slab voltage **after averaging each cell** is the same eigenvector times a real scalar z_(N/2), since the finite cyclic shift has a one-dimensional (complex or real in this case) eigenspace at −1. The measured cell average is thus f_j(z_(N/2)+c_j). Multiplying by f_j and subtracting the cell average of the transformed vector yields c_j−c̄ exactly. With cell-read absolute error ε the resulting maximum deviation error is ≤2ε, without knowing the bulk profile or making any assumption on how rapidly c varies. A shift eigenmode argument also works for complex exp(imθ_j) using two real quadratures. No zero current division is needed with the alternating real drive.
+
+## Same grid: calibrated contact mean and a low spatial-mode gain
+
+Suppose an unknown constant a>0 describes at least a known thickness ρ>0 at the top, with a in a fixed strictly positive compact interval. Use the alternating mode s=1/2 and the two real quadratures of m=N/4 (s=1/4). Each complex unit-modulus mode produces demodulated cell mean V_s=c̄+z_(sN). For s=1/2 only one real alternating drive is needed; the complex phase of exp(i(N/2)θ_j) is global. Shift covariance still holds for slab averages and the c_j term is exact even if contact varies at subcell scales.
+
+The exact bulk gain after averaging injection and read cells is
+z_(sN)= ∑_{ℓ∈ℤ} [sin²(πs)/(π²|ℓ+s|²)] Z(κ N|ℓ+s|).
+The weights sum to one by Parseval for the unit-modulus step mode. The collar expansion therefore gives z_(sN)=h J_s+O(N⁻¹ exp(−C N)) where h=(κN√a)⁻¹, J_s=(∑|ℓ+s|⁻³)/(∑|ℓ+s|⁻²). Here high modes stay ≥N/4 and C can be chosen uniformly by the collar lower bound. There is an exact special ratio **J_(1/4)=2J_(1/2)**: the quarter offsets visit each positive odd numerator over 4 once in absolute value, while half offsets visit each positive odd numerator over 2 twice. Then
+ĉ̄=2V_(1/2)−V_(1/4),
+ĥ=[V_(1/4)−V_(1/2)]/J_(1/2)
+give contact mean and the high-mode collar coefficient h with errors O(ε+N⁻¹exp(−C N)); no division by N⁻¹ is required to estimate h. Adding the alternating-mode deviations gives each c_j to the same error, not subcell information.
+
+For the desired low m=1 gain, use the two quadratures of exp(iθ_j). Its demodulated mean V_low has additive contact c̄ and bulk Fourier gain equal to |sinc(π/N)|² times [Z(κ)+∑_{m≥2, m≡±1 mod N}Z(κm)/m²]. Subtract ĉ̄, divide by this known nonvanishing sinc², then subtract NB_N ĥ with B_N the cube alias sum of the predecessor. The remaining error is O(ε+N⁻¹exp(−C N)), since the low alias residual is smaller and NB_N=O(N⁻²). Altogether there are **five real prescribed patterns** on one cell array (1 alternating, 2 quarter, 2 low), for N≥8. Same-contact state across those patterns, ideal known current densities, signed phase readback, laterally invariant bulk and common flat geometry are necessary here. Contact drop that feeds back on the injected current, nonlinear contacts, and actual finite electrode gaps require another model. Lower-order pure Hölder top regularity gives a power residual in place of the exponential as in the previous note.
+
+Run `python3 check.py | cmp - replay.txt` for exact rational checks of the odd-denominator identity, the fully heterogeneous contact demodulation, and the mean-cancellation algebra. No sample was measured.

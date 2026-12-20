@@ -1,0 +1,2 @@
+exact finite odd-denominator ratios, arbitrary cell contact deviations, and mean cancellation pass
+PASS
