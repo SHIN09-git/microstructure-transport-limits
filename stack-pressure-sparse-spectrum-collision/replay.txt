@@ -1,0 +1,2 @@
+alternating two three-atom laws: five matched moments, grid separation 1/32
+five fixed harmonics cannot identify six unknown-weight/site parameters including curvature
