@@ -1,0 +1,2 @@
+Exact fold trace continuity, periodicity and balancing: PASS
+Exact scale-invariant neighboring and opposite ring factors: PASS
