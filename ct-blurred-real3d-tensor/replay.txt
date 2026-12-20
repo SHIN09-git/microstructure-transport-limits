@@ -1,0 +1,5 @@
+4 Q1 mapped nodes 34496 45472 tangential and normal difference ratios, rounded ppm 994291 1048417
+8 Q1 mapped nodes 45472 58016 tangential and normal difference ratios, rounded ppm 994866 1048965
+16 Q1 mapped nodes 58016 70560 tangential and normal difference ratios, rounded ppm 995010 1049104
+32 Q1 mapped nodes 70560 83104 tangential and normal difference ratios, rounded ppm 995046 1049138
+PASS
