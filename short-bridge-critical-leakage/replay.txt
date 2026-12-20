@@ -1,0 +1,2 @@
+contact: straight 2 critical curved 35/17 zero-leakage matched 1
+unit outer voltage: straight 2/5, curved 35/87; large-tau excess 1/8
