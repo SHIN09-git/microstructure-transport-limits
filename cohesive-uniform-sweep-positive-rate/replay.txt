@@ -1,0 +1,3 @@
+bi-Lipschitz drive slope floor 1/4; readout-noise amplification 3/2
+uniform-width randomized hidden support success <= 1/4
+PASS
