@@ -1,0 +1,5 @@
+matched square-face grade: exact common B0(h) = (1-4h)^2
+s=0.0001, h=1e-07; cutoff log=9.210340
+s=1e-05, h=1e-05; cutoff log=11.512925
+s=1e-07, h=0.001; cutoff log=6.907755
+dimensions: sharp prefactor sigma/pi multiplies r^2 times cutoff log
