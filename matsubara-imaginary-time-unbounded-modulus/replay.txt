@@ -1,0 +1,5 @@
+4 tentative curve <= 2^(-7)
+8 tentative curve <= 2^(-112)
+12 tentative curve <= 2^(-1792)
+16 tentative curve <= 2^(-28672)
+PASS
