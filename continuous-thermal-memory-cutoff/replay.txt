@@ -1,0 +1,2 @@
+memory rate 1, q=1/2: nonnegative Taylor cap has radius >=41/10
+constitutive coefficients enforce radius <=1/10; exact contradiction
