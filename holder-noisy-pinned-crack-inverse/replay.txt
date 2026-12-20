@@ -1,0 +1,2 @@
+beta=0.5: nonlinear matched-trace scan differences have the predicted scale
+beta=1: nonlinear matched-trace scan differences have the predicted scale
