@@ -1,0 +1,4 @@
+16 effective contact, zero-mean extension difference, and cubic-compatible geometry yield checked
+64 effective contact, zero-mean extension difference, and cubic-compatible geometry yield checked
+256 effective contact, zero-mean extension difference, and cubic-compatible geometry yield checked
+PASS
