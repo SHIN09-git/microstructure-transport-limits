@@ -1,0 +1,3 @@
+exact traditional stiffness moments unchanged, nonzero local modulus difference -135/16777216
+inactive release strain -1/2880 with distinct local residual stresses
+PASS
