@@ -1,0 +1,5 @@
+first visible order 2 states 3 kernel 8/35
+first visible order 3 states 4 kernel -16/105
+first visible order 4 states 5 kernel 128/1155
+first visible order 7 states 8 kernel -2048/36465
+reversible higher-order blindness checks passed
