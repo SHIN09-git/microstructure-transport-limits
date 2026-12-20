@@ -1,0 +1,3 @@
+Exact log-parity conditioning inequalities: 2770
+Exact dilation moment factors: PASS
+Chebyshev exterior normalization: PASS
