@@ -1,0 +1,5 @@
+scale exponent 12 particle/capacity-shell/core hierarchy verified
+scale exponent 24 particle/capacity-shell/core hierarchy verified
+scale exponent 36 particle/capacity-shell/core hierarchy verified
+scale exponent 48 particle/capacity-shell/core hierarchy verified
+mobility/(ell log(1/ell)) = 1/(3 pi^2) in the proof normalization
