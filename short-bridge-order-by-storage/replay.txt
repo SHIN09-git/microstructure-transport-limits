@@ -1,0 +1,2 @@
+gap resistance 7/12
+prototype ordering derivative difference: bare -1/7 with both slabs -1/31
