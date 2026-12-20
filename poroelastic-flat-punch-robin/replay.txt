@@ -1,0 +1,4 @@
+certified: normalized total-force impedance A < 2.272
+certified: normalized total-force impedance B > 2.282
+strict gap > 0.010; unit-disk capacity 4; s=3, H=1
+PASS
