@@ -1,0 +1,1 @@
+one, two and four centers: exact nonzero determinants 540 9/125 108/3125
