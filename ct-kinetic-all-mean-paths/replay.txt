@@ -1,0 +1,5 @@
+lambda in (0,0.001] ratio > 481 /100
+lambda in [0.001,0.1] ratio > 223 /100
+lambda in [0.1,0.65] ratio > 263 /100
+lambda >=0.65 ratio > 22/10
+PASS
