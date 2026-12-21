@@ -1,0 +1,2 @@
+Exact rank: 6 terminal + 2 locations x 2 dipole directions x 3 drives + area = 19
+Illustrative rational field calculations, not a physical apparatus or continuum verification.
