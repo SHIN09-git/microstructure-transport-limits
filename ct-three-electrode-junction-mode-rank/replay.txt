@@ -1,0 +1,10 @@
+3 arcs: minimum sign switches 4
+4 arcs: minimum sign switches 4
+5 arcs: minimum sign switches 6
+6 arcs: minimum sign switches 6
+7 arcs: minimum sign switches 8
+8 arcs: minimum sign switches 8
+9 arcs: minimum sign switches 10
+Two arcs need not force a crossing.
+Exact monochromatic noncrossing component lower bound for 2,4,...,14 alternating points.
+Finite combinatorics only; the PDE and topology proof is analytic.
