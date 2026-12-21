@@ -1,0 +1,27 @@
+# Commensurate finite tilt views can fail even for one fluid channel
+
+Research stage, author-side proof and replay. A fixed finite family of commensurate tilt slopes in the x direction can have two smooth, uniformly separated **single-channel** pore candidates with exactly equal through-ray records and equal *entire* axial marginals, but different no-slip Stokes tangential permeability. One sufficiently shallow selected side-entry family can also agree exactly. This strengthens the [arbitrary real finite tilt result](../ct-finite-tilt-stokes-switching/README.md) in channel count, but does not cover an arbitrary incommensurate finite angle family; equality here concerns full-height through rays (and the specified shallow side family), not all partially clipped side-entering rays at the finite angles. No scanner, experiment or practical gap claim.
+
+## A flat apparent thickness at every selected tilt
+
+Let channel walls be b+t w(x), b+H+t w(x) with b,H>0 fixed and enough margin from the exterior, in the unit periodic horizontal plane and with w smooth and periodic of period ell=1/M. Suppose each prescribed through slope u_i satisfies u_i,x H ∈ ell Z. This is possible for any finite list of rational x slope components and rational positive H, by taking M a common denominator; the y components are unrestricted. At a ray of slope u_i, if z solves the lower-wall intersection equation z=b+t w(x+u_i,x z), then z+H solves the upper equation since w shifted by u_i,x H does not change. For t small the intersections are unique by monotonicity, and every through chord therefore has length exactly H in depth coordinates. This remains true if Euclidean path length is included as a common factor. Horizontal translations of the wall are not read out by those slopes.
+
+Choose w_A and w_B each to consist, in one period, of two disjoint translates of a fixed nonnegative smooth bump. In one pair set their distance to 3e with bump support radius e; in the other set their center distance to a fixed d∈(0,ell/8), and let e be small. Keep both pairs of bumps in (ell/4,3ell/4). These height functions are exactly equidistributed because nonoverlapping identical translated bumps have the same value histogram. Hence for every fixed z the lateral open fraction in the two channels is the same, giving equal axial marginals including porosity. One side family of slope (u_0,0) with 0<u_0<ell/8 can only reach 0≤x≤u_0 inside the slab from the chosen x=0 face; there are no bumps there. It reads the identical flat geometry. The actual wall gaps remain exactly H at each horizontal coordinate.
+
+## The Stokes response distinguishes the spacing of the identical bumps
+
+Apply unit y body force and viscosity mu. The velocity is a scalar Dirichlet Poisson solution in the x,z channel, directed along y. Translate the lower nominal wall to zero and call P=z(H-z)/(2mu). For common wall displacement t w, the first Eulerian correction has lower data −H w/(2mu), upper data +H w/(2mu). At horizontal Fourier frequency k>0 it is the antisymmetric hyperbolic extension about z=H/2; its vertical derivative on **both** walls is (H/(2mu)) k coth(kH/2) times the corresponding w mode. For k=0 its derivative is w/mu. This ordinary Poisson shape differentiation follows by fixed-domain smooth pullback at any fixed w.
+
+The first Hadamard derivative of mobility is the difference of upper and lower squared wall shears integrated against mu w; at t=0 it is zero. For smooth graphs the surface area factor cancels the vertical-to-normal displacement factor, and orientation changes do not affect first-order shear because P has no horizontal derivative. Both walls have shear derivative (H/(2mu))Aw−w/mu, where A multiplies by |k| coth(|k|H/2), with A(0)=2/H. The opposite signs of the baseline shears therefore give the exact second derivative
+```
+K''(0) = (2H/mu) integral w² − (H²/mu) <w,Aw>.
+```
+This gives zero for a constant translation, as required. The first term and the two single-bump self terms are identical for w_A,w_B. The only comparison is their cross term.
+
+On one period A=|D|+B, where the Fourier coefficients of B decay exponentially except its finite constant coefficient; B has a bounded continuous kernel. The periodic |D| off-diagonal convolution kernel at displacement r is
+```
+−pi/ell² csc²(pi r/ell),
+```
+using Lebesgue measure, obtained by Abel summation of the cosine Fourier series. For the two bumps with centers 3e apart, all pairwise displacements have magnitude between e and 5e for small e, and the kernel is bounded above by a negative constant times e^-2, whereas the product of the integrals of unit-height rescaled bumps is a positive constant times e². Thus their cross term is bounded away from zero on the negative side as e→0 (the bounded B contribution is O(e²)). For center distance d the kernel is bounded on all inter-bump differences and the entire cross term is O(e²). The cross terms differ for all sufficiently small fixed e, so the second derivatives of mobility differ. Finally take sufficiently small fixed nonzero t to realize strict response inequality; no assertion is made that the difference is macroscopic in a particular apparatus. The bumps can be taken C∞ and t as small as needed to meet any positive slope or curvature bound with slack.
+
+Run `python3 check.py | cmp - replay.txt` and `sha256sum -c SHA256SUMS`. Toy rational tilt and period choices verify exact resonance and separation, not a claim for arbitrary real slopes.

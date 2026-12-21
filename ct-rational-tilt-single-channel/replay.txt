@@ -1,0 +1,4 @@
+exact rational tilt resonance checks 4
+single period and side margin 1/1890 1/15120
+two disjoint equal-histogram cap pairs; flat shift derivative cancels
+PASS
