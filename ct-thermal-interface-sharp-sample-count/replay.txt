@@ -1,0 +1,3 @@
+Four fixed samples: the local inferred endpoint derivative is positive on all illustrative pairs.
+One additional Laplace magnitude suffices once the shared contact amplitude has been anchored.
+Finite arithmetic only; sample-count proofs are analytic.
