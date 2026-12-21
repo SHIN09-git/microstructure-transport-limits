@@ -1,0 +1,3 @@
+finite cone recovery: convolution supports checked 144
+flat obstruction common fraction 1/4; tangential mobility ratio 7/4
+PASS
