@@ -1,0 +1,3 @@
+six directions certify a hit when d<=h/3; any hit has d<=h
+seven neighboring dyadic radii suffice after a safe step, before endpoint clipping
+step radius in [d/12,d/2], capped more conservatively in the far region
