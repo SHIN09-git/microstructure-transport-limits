@@ -1,0 +1,3 @@
+FCC skeleton >.71 solid before reserves; disjoint scaled extension annuli
+zero-frequency monopole / (D eps) = b/(1+b)
+fixed surface reactivity exponent 16; fixed positive Biot number exponent 8 for eight encounters
