@@ -1,0 +1,4 @@
+all signed center differences match exactly
+positive row-square separation 614050367258482703/7153229866438656000
+dipole and exact mean-flux coefficients match at four contrasts
+PASS
