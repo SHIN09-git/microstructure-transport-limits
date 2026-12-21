@@ -1,0 +1,15 @@
+FEM voltage derivative relative check 1.27e-08
+Ground truth photographs: 4 training, 21 held-out; sampling stride 3, radius .108 m, official labels
+lead 0 0.1 0.99440156 0.97237316
+lead 1 0.1 0.99443525 0.97238023
+lead 9 0.1 0.99445711 0.97215953
+lead 99 0.1 0.99445953 0.97185701
+lead inf 0.1 0.99446944 0.97156911
+scatter 0.25 0.1 0.99445575 0.97234183
+scatter 0.5 0.1 0.99445091 0.97221943
+scatter 0.75 0.1 0.99445036 0.97194432
+scatter 0.9 0.1 0.99445276 0.97149476
+scatter 0.98 0.1 0.99446065 0.97103238
+lead-family trained pick lead inf paired mean -0.00080405 wins/losses 5 16
+scatter-family trained pick scatter 0.98 paired mean -0.00134078 wins/losses 10 11
+both trained pick lead inf paired mean -0.00080405 wins/losses 5 16
