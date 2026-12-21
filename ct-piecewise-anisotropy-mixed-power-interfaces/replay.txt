@@ -1,0 +1,4 @@
+exact physical contact-normal trace identity verified at det(A) = 121/45
+exact physical contact-normal trace identity verified at det(A) = 41/16
+exact physical contact-normal trace identity verified at det(A) = 129/98
+Only algebraic transmission arithmetic, not a simulated material image.
