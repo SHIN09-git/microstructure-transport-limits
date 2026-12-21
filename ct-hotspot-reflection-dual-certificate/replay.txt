@@ -1,0 +1,3 @@
+rigorous B bounds: 0.40627 < B < 0.40675
+interval endpoints (display only): 0.406281827950316566921952 0.406738302533607090162016
+finite trial-space certificate from two conforming upper energies; no floating-point solve needed
