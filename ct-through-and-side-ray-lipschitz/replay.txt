@@ -1,0 +1,3 @@
+side-entry cutoff and Jacobian checks 12
+zero-total flat null direction detected by side tail
+PASS
