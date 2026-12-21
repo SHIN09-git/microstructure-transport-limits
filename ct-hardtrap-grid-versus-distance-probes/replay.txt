@@ -1,0 +1,3 @@
+integer-rational annular probability and mean barriers PASS
+flat-slab second moment is bounded below linearly in first-hit overshoot distance
+dyadic per-term second-moment times query-work lower product grows as h^(-1/2)
