@@ -1,0 +1,5 @@
+exact solid fraction 67/100; both pore phases connected and vertically spanning
+500³ certificate valid narrow vertical edges 142
+bulk diffusivity ratio lower bound 10508/499
+inverse tortuosity A lower / B upper 74/125 499/17750
+PASS
