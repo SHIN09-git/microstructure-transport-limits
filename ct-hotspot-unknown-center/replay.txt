@@ -1,0 +1,2 @@
+PASS symmetric lower family and midpoint cubic coefficient
+PASS 18 exact coefficient recovery identities
