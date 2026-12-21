@@ -1,0 +1,4 @@
+exact Piola and statistical scale identities 5
+endpoint bad-ancestor Hessian moment partial sum < 4/3
+normalized shear lower witness kH=4
+PASS
