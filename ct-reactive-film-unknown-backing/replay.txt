@@ -1,0 +1,3 @@
+350 exact absorbing-curvature intervals: matching reflecting logarithmic slope strictly larger
+reflecting compact-cover and absorbing high-argument tail both certify threshold 3/10
+cross-backing affine inversion has one curvature crossing at most
