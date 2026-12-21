@@ -1,0 +1,3 @@
+ordered local eight-center Newton weight: 3033594247/13608000
+A=1 and B=0 full cells; 2592 varied traps each
+eight distinct sites use seven cross links; any further reflection costs at least two radius powers
