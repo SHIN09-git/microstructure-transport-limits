@@ -1,0 +1,2 @@
+PASS geometric weights k=1..12, exact moments, noise amplification <= 3
+PASS exact shifted-disk fourth-order residual and open-circuit energy algebra
