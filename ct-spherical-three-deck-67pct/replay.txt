@@ -1,0 +1,3 @@
+exact three-point center deck and axial cubic separator 21
+mixed terms use only the same low-order reciprocal-residue decks
+PASS
