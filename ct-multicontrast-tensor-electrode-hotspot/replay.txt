@@ -1,0 +1,2 @@
+PASS exact spectral trace/deviatoric ranks for two contrast values and first derivatives
+PASS joint rank 28: terminal/tensor contrast jets, area/centroid and scaled perimeter
