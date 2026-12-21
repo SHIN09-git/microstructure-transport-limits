@@ -1,0 +1,2 @@
+contrast 4: active exponents (0.59,0.60); complementary exponents (1.40,1.41)
+the leading complementary angular exponents sum to 2 exactly
