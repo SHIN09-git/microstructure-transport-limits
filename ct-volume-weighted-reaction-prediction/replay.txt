@@ -1,0 +1,3 @@
+exact three-atom reference Stieltjes value 27/56
+8 alternating Taylor and Chebyshev pointwise/relative enclosures pass
+Chebyshev coefficient l1 norm <=1; weighted moment errors do not amplify in that basis before reciprocal conversion
