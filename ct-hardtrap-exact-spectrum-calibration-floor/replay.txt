@@ -1,0 +1,3 @@
+exact homometric pair: nine distinct centers; ordered differences match
+three-vertex Newton coefficient derivative: -4187/324000 with repeated-terminal contribution zero
+three shifted middle spheres establish a local volume-preserving calibration ambiguity
