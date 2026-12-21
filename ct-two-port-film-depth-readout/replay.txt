@@ -1,0 +1,2 @@
+front change (1.7e-14,1.8e-14); back change (6.1e-5,6.3e-5)
+through-channel fractional change (.0037,.0038), absolute change (3.0e-10,3.2e-10)
