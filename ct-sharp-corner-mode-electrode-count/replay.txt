@@ -1,0 +1,3 @@
+Exact count of simple-pair angular zeros: 72 rational representatives of the open intervals
+Four axis-centered electrodes annihilate the simultaneous odd-odd subspace.
+Angular arithmetic and finite group check only.
