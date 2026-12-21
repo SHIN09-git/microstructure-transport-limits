@@ -1,0 +1,3 @@
+exact coarse kinetic contact and interior conductance scaling
+four crossover scales and collar-frequency relationships checked
+PASS
