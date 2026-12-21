@@ -1,0 +1,2 @@
+periodic n=33: |S_A| in (1665,1668)e-9 and |S_B| in (407,409)e-9
+strict actual normal-incidence squared-frequency gap ratio > 4 at 0 < eta <= 1e-9
