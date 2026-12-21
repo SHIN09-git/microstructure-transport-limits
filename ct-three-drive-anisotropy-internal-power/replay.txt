@@ -1,0 +1,4 @@
+Unit-Jacobian shears preserve two affine-drive power matrices, but not an independent third gradient descriptor.
+Exact elliptic-trace-free Hessian fixtures have negative determinant as expected.
+Exact tensor-normalization recovery up to a positive scalar, in two rational nonisotropic fixtures.
+Local affine arithmetic only; the finite-contact construction and gauge argument are analytic.

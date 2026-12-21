@@ -1,0 +1,68 @@
+# Two internal-power drives miss anisotropy; a third resolves it under a finite-contact collar prior
+
+Theoretical author-side result, not peer reviewed. In the same finite-contact planar geometry as the [scalar internal-power result](https://github.com/SHIN09-git/microstructure-transport-limits/tree/d6a895132024e0acb34bdc62c5849db99846c8eb/ct-robin-internal-power-self-calibrated-conductivity), two registered pointwise power fields **and their cross field**, even together with the **entire finite terminal voltage response**, need not determine a tensor-valued conductivity. We realize this in the real complete electrode model with fixed contacts and a fixed homogeneous collar, rather than substituting affine Dirichlet traces for electrode voltages. A third independent drive with its two mixed fields removes this compactly supported gauge, and an explicit algebraic reduction gives exact tensor and contact uniqueness on the observed region under a homogeneous isotropic collar prior. This does not assert stability across a degenerate third-field derivative. Three-drive anisotropy reconstruction has important continuous-Dirichlet precedents; the scope here is exact algebraic reduction and finite-contact anchoring.
+
+## 1. Make an exactly constant internal data patch using real finite contacts
+
+Fix a unit disk with at least three finite separated electrodes, and prescribe the two convex electrode voltage profiles. Start from homogeneous scalar conductivity \(I\) (the \(2\times2\) identity) and its coordinate map \(U_0=(u_1,u_2)\), a global diffeomorphism onto its interior image by the [finite-contact coordinate theorem](https://github.com/SHIN09-git/microstructure-transport-limits/tree/e2d7016fdaeb7b26d2b9f666e014bc4d780c3e54/ct-convex-voltage-complete-electrode-coordinates). Write \(y=U_0(x)\); the push-forward tensor
+\[
+ M_0(y)=\frac{DU_0(x) A_0(x)DU_0(x)^T}{\det DU_0(x)}
+\]
+is symmetric positive definite and has divergence-free columns, because the two coordinate functions \(y_i\) are solutions of the push-forward equation. Work only in a small ball around an interior \(y_0\). A smooth symmetric divergence-free planar tensor has a local Airy potential, \(M_0=J^TD^2\Phi\,J\), by integrating the two curl-free rows of its cofactor. Replace \(\Phi\) by its quadratic Taylor polynomial near \(y_0\), cutting the cubic-and-higher remainder off smoothly across a small annulus. The Hessian change is \(O(r)\) on a ball of radius \(r\), so the resulting \(M_1\) stays positive definite, is exactly constant near \(y_0\), is unchanged outside this small ball, and still has zero column divergence.
+
+At \(x_0=U_0^{-1}(y_0)\), replace \(U_0\) near \(x_0\) by its affine tangent map \(L\) without changing it elsewhere. This can be done preserving the global diffeomorphism: locally \(U_0^{-1}\circ L\) equals the identity to first order at \(x_0\); multiply its displacement by a local smooth cutoff to obtain a compactly supported \(C^1\)-small perturbation of the identity and then compose with \(U_0\). Call the result \(U_1\). Take the affine patch sufficiently small that its image lies within the constant \(M_1\) ball, and put
+\[
+ A_1(x)=\det DU_1(x)\,DU_1(x)^{-1}M_1(U_1(x))DU_1(x)^{-T}.
+\]
+This is a smooth positive tensor, equal to the initial homogeneous scalar conductivity near the specimen boundary. By the Piola change of coordinates both components of \(U_1\) solve the bulk equation. They satisfy the original applied finite-voltage contact relations because \(U_0\) and \(A_0\) are unchanged in the collar. Coercivity makes these the actual CEM bulk solutions. Their observed physical power-density matrix is
+\(H_1=DU_1 A_1 DU_1^T=(\det DU_1)M_1\circ U_1\), **exactly constant on the smaller affine patch**. This creates a local invariant-data patch while retaining the correct finite-electrode conditions. It does not assume the two affine traces themselves meet the Robin conditions on the outer specimen.
+
+## 2. Exact anisotropic alternatives with the complete terminal map unchanged
+
+Choose a nontrivial smooth area-preserving diffeomorphism \(F\) supported inside the constant-data patch (e.g. the small-time flow of a compactly supported Hamiltonian with nonzero shear there). Push forward \(A_1\):
+\[
+ A_2(F(x))=\frac{DF(x) A_1(x)DF(x)^T}{\det DF(x)} .
+\]
+It can be chosen different from \(A_1\) in the patch and is identical in a boundary collar. The contact impedances and arc geometry are unchanged. For *every* electrode current or voltage, its bulk solution transforms by composition with \(F^{-1}\), with unchanged trace and flux near the actual electrodes. Hence the whole finite terminal matrix is **exactly equal**; this is ordinary anisotropic change-of-variables invariance. For the two chosen profiles,
+\(H_2(F(x))=H_1(x)/\det DF(x)\). The physical coordinates of observation are registered and common, but \(\det DF=1\) and \(H_1\) is constant in the only patch moved by \(F\). Thus the two full internal matrices \(H_2,H_1\) agree pointwise throughout the specimen. If \(E=3\), these two profiles span all available nonconstant electrode drives, so their full power matrix already encodes all possible drives in that experiment.
+
+This argument specifically changes a smooth **tensor** conductivity. It does not contradict the scalar self-calibration theorem. The two bulk coordinate maps themselves differ inside the patch; measuring their potentials pointwise would be additional data.
+
+## 3. A third drive's two mixed fields obstruct any nontrivial registered gauge
+
+Suppose now that the first two profiles are electrical coordinates \(U=(u_1,u_2)\) of a smooth symmetric positive tensor, with \(U\) an orientation-preserving diffeomorphism on the observed connected region (as in the construction). Add a third independent electrode drive \(u_3\) and observe \(H_{13},H_{23}\), along with the full \(2\times2\) first-two matrix \(H^{(2)}\). The new descriptor
+\[
+ m=(H^{(2)})^{-1}(H_{13},H_{23})^T
+\]
+is independent of the common Jacobian scaling of the \(H_{ij}\), and satisfies \(\nabla u_3=m_1\nabla u_1+m_2\nabla u_2\). In electrical coordinates it is the gradient \(\nabla_y v_3\), where \(v_3=u_3\circ U^{-1}\). The push-forward tensor \(M\) again has divergence-free columns, so the third PDE gives
+\(M:D_y^2v_3=0\). At a point with nonzero Hessian \(B\), the two Hessian eigenvalues have opposite signs with comparable absolute values on each compact subregion, because \(M\) is positive definite and the weighted trace vanishes. Consequently
+\(\|D_y m\|^2\le C(-\det D_y m)\)
+locally; for instance diagonalize \(B\) and bound the ratio of its eigenvalues from the two Rayleigh values of \(M\). After a fixed reflection of the target coordinates this makes \(m\) a locally quasiregular map. It is nonconstant: if the descriptor were constant in an open region, \(u_3\) would be a linear combination of the first two potentials plus a constant there, hence throughout by unique continuation, contradicting independent electrode drives. The planar Stoilow factorization (as recalled in [Alessandrini–Nesi](https://arts.units.it/retrieve/handle/11368/2931681/244264/98%20Alessandrini%20Nesi.pdf)) implies only isolated topological branch points and local homeomorphism elsewhere. We do not assume the ordinary derivative is nonzero at every unbranched point.
+
+Consider an orientation-preserving gauge \(F\) carrying the observed region onto itself, fixing an open subset of it and preserving these registered mixed power fields as well as the first-two matrix. The ratio construction gives \(m\circ F=m\) on the observed region, using its physical-coordinate representation \(m\circ U\) from the preceding electrical-coordinate calculation. The set where this physical descriptor is locally one-to-one is connected: its complement is a discrete branch set, invariant under \(F\). Within it the fixed-point set of \(F\) is relatively closed and open, because near any fixed nonbranch point the descriptor is locally injective and \(m\circ F=m\). It is nonempty by the open registration set. Hence \(F\) is the identity on the regular set and then on the entire connected observed region by continuity. No area-preservation hypothesis is needed for this last argument because the descriptor cancels the common Jacobian factor.
+
+Thus the compactly supported area-preserving ambiguity constructed for two drives cannot survive the third independent drive's two mixed fields. This conclusion concerns a **known coordinate-gauge class**; finite terminal data alone do not say that any two data-fitting anisotropic conductivities must be related by a diffeomorphism. Nor does a single additional unpolarized power \(H_{33}\) supply the two mixed fields used here. The next section goes further using internal algebra and a known geometric collar, rather than assuming the finite terminal map fixes a gauge class.
+
+## 4. Full exact tensor and impedance identification with a homogeneous isotropic collar
+
+There is a direct pointwise calculation which does not have to compare two specimens by a gauge. In physical coordinates write \(C=D_xm\). With \(B=D_y^2v_3\) as above and \(H=H^{(2)}\),
+\[
+ C=B DU,\qquad CAC^T=BHB,\qquad
+ \operatorname{tr}(HB)=0 .
+\]
+Set \(Q=H^{1/2}BH^{1/2}\). Since \(Q\) is a symmetric trace-free \(2\times2\) matrix, \(Q^2=qI\) where \(q=\operatorname{tr}(Q^2)/2\), so \(BHB=qH^{-1}\). Wherever \(C\) is invertible,
+\[
+ \boxed{\displaystyle
+ \frac{A}{\sqrt{\det A}}
+ =\frac{ C^{-1}H^{-1}C^{-T}}
+        {\sqrt{\det(C^{-1}H^{-1}C^{-T})}} .}
+\]
+This uses just the mixed-field descriptor derivative and the first-two power matrix. In particular \(H_{33}\) is not needed. The set where \(C\) is invertible is dense: if \(B\ne0\), the elliptic trace-zero condition makes it indefinite and invertible; if it is zero on an open set, the third potential is affine in \(U\) there, forcing a global drive dependence by unique continuation. The known continuity of \(A/\sqrt{\det A}\) extends the identity from the dense regular set. These calculations require only **local** orientation-preserving electrical coordinates on the observed region to define \(B\); a global coordinate chart is not necessary for this algebraic recovery. They do require sufficient regularity there to differentiate \(m\) and \(v_3\), e.g. locally \(C^{1,\alpha}\) coefficients.
+
+For exact uniqueness of the scalar factor and contacts, assume a common **geometric** collar of the rim known to be homogeneous isotropic in each specimen, with possibly different unknown scalar values. Put all the internal field observations on one connected region \(X\) which intersects this collar in an open patch, as in the [scalar-and-contact anchor theorem](https://github.com/SHIN09-git/microstructure-transport-limits/tree/2493e3eb1c0b39f5b4b93024b2aacd8d306a67a6/ct-joint-contact-conductivity-internal-power). The two comparison tensors have the same normalized tensor on \(X\) by the boxed formula and equal \(I\) as normalized tensor in the collar. Choose one common isothermal coordinate change for this known normalized tensor on \(X\cup\text{collar}\). For the uniqueness proof one can extend it as the normalized tensor of the first specimen elsewhere and as identity just outside the original disk; a constructive implementation may take any admissible extension. Planar isothermal coordinates for a determinant-one positive tensor send it to identity (see [Astala–Lassas–Päivärinta](https://doi.org/10.1081/PDE-200044485)). The change is conformal on the homogeneous isotropic collar, hence its boundary correspondence is smooth and conformal there; postcompose by a conformal map of the image specimen back to the disk if desired.
+
+In the resulting common coordinates the two materials are isotropic on \(X\) and on their collar, with unknown scalar factors \(\sqrt{\det A}\) composed with the inverse coordinate change. Both observed power matrices transform by the same scalar division by the coordinate Jacobian. The contact impedances transform by multiplication with the same positive boundary arclength factor (currents integrate invariantly, flux density divides by that factor), while the applied voltage values and gaps retain their order. The *scalar* power and Robin anchor proof uses isotropy on the observed region and collar only; unique continuation allows measurable anisotropy in the remaining exterior. It therefore identifies the two scalar factors on \(X\cup\text{collar}\) and the two transformed impedances along the contacts. Applying the inverse transformation gives equality of the original tensor **on the observed region**, and equality of the original impedances. It does not recover the tensor in arbitrary unobserved regions outside this collar.
+
+This is an exact uniqueness argument. The boxed formula is stable on compact patches with a certified positive lower singular value of \(C\), but it is not a uniform stable inversion across its possible zeros or a claimed stability estimate for the subsequent global isothermal reduction. [Monard–Bal (2012)](https://doi.org/10.1088/0266-5611/28/8/084001) already reconstruct planar anisotropy from internal power data, with suitable gradient hypotheses on solution pairs, including a three-solution example. The distinction here is the elementary mixed-field normalization on a dense regular set, combined with the concrete finite Robin electrode and unknown-contact calibration setting. No priority over the three-solution power-density literature is asserted.
+
+Replay: `python3 check.py | cmp - replay.txt`. The check verifies shear invariance and the nonconstant third descriptor in local affine fixtures, not the continuum contact solve or a numerical inverse problem.
