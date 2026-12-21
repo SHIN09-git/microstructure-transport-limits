@@ -1,0 +1,3 @@
+Exact two-vector Robin comparison identity verified on unequal impedances.
+Noncollinear contact drops recover the vector offset by exact planar elimination.
+Arithmetic only; analytic continuation and inverse stability are not numerical claims.
