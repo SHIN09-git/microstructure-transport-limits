@@ -1,0 +1,4 @@
+In this example the single-point holomorphic products have rank 5 < 6
+Exact inside-minus-outside trace relation checked at three points on each of two circles
+Exact point-evaluation rank: 6 terminal + 2*6 zonal power + area = 19
+This rational smooth bounded Dirichlet example does not simulate electrodes or a thermal camera.
