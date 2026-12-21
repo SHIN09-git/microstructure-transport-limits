@@ -1,0 +1,2 @@
+middle-layer swap fractional through difference in (3.8e-8,3.9e-8)
+both absolute face-admittance differences are less than 2e-8
