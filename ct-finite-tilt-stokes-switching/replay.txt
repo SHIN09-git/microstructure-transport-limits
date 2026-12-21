@@ -1,0 +1,3 @@
+rational tilt projections with exact signed cancellation 4
+separated depths, two caps each 16
+complete axial marginal cancellation PASS
