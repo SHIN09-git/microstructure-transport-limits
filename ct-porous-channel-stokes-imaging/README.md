@@ -1,0 +1,51 @@
+# From conductivity pixels to no-slip Stokes permeability: a sharp layered result
+
+Research stage, author self-check, not a rock experiment. Here the target is actual **Stokes mobility/permeability** in the continuum model, not a resistor-network or scalar-conductivity proxy. The unit periodic box has p fluid layers separated by solid layers, with uniformly separated registered graph interfaces as in the [stacked phase-image result](../ct-blurred-stacked-layer-minimax/README.md). The graph priors are noninteger C^β with β>2, fluid viscosity μ fixed, and velocity zero at the fluid–solid interfaces. Use a constant unit body force as the pressure-gradient loading, and periodic flow along the stack. With μ fixed, multiplying mobility by μ gives the conventional normalized permeability. The normal direction is blocked in this graph-stack class, so the nontrivial target is the two tangential responses.
+
+The sharp worst ambiguity in that tensor from horizontal Fourier cutoff Q and vertical indices 0…p is Θ(Q^{−(2β−1)}). With fixed Gaussian image blur and adversarial L² noise δ it is Θ((log(1/δ))^{−(β−1/2)}). Lower examples allow small corrugations of a flat stack. This note does not claim the C¹,¹ endpoint for Stokes. It also does not cover partly unresolved pores outside the graph class, slip, compressibility, or inertial flow.
+
+## 1. Sharp upper rate: Piola comparison, not a scalar conductivity assumption
+
+For pore set Ω and load e let u be the steady incompressible no-slip velocity. The scalar response is the maximum over divergence-free periodic zero-boundary test velocities
+```
+K_Ω(e) = max_v [ 2 integral_Ω e·v − μ integral_Ω |Dv|² ].
+```
+Its maximizer solves −μΔu+∇p=e and div u=0. A vertical pressure gradient is an exact gradient force in each layer (use the vertical lift there), so its work on all solenoidal no-slip fields is zero. Uniform Dirichlet Stokes regularity on the separated C^{k,α} graph domains gives u up to C^{k,α}, pressure up to C^{k−1,α}, with fixed normalization per layer. This is the usual [Agmon–Douglis–Nirenberg elliptic boundary estimate for systems](https://doi.org/10.1002/cpa.3160170104) for the Stokes Dirichlet system. Its flat complementing condition follows from uniqueness of the decaying homogeneous Dirichlet mode by the energy identity. Pressure is controlled modulo its layerwise mean by the inf-sup estimate (uniform here by mapping the reference strips with bounded smooth graphs). The constants use the prior fixed geometry and viscosity bounds; there is no narrowing throat limit.
+
+As in the preceding geometric theorem, the p+1 vertical moment fields determine the stack endpoints locally with a uniformly smooth left inverse. Exact band agreement makes their suprema of graph changes O(Q⁻ᵝ), gradients O(Q^{1−β}), and second derivatives O(Q^{2−β}) by the smooth-cutoff approximation. Gaussian data give the same statements at Q chosen a small constant times √log(1/δ), with low-band residue negligible. For the upper bound use the same comparison Φ=I+V with vertical displacements supported in strips of width h=Q⁻¹. It has
+```
+||DV||∞ = O(h^{β−1}),     ||D²V||∞ = O(h^{β−2}).
+```
+The Piola velocity pushforward u'(Φ)=DΦ v/det(DΦ) preserves **incompressibility** and the zero trace. The force integral is exactly unchanged:
+```
+integral_(ΦΩ) e·u' = integral_Ω e·DΦ v = integral_Ω e·v
+```
+because the extra term is integral ∇(e·V)·v=0. In the transformed gradient, the differentiated Piola matrix term contains D²V times v. For zero-boundary v, integration along the vertical segments in a wall strip gives ||v||_{L²(strip)}≤C h ||Dv||_{L²(strip)}. The bilinear form perturbation is therefore O(h^{β−1}) as an H¹-energy operator, even though the Piola derivative has a factor of h⁻¹. Since the base field has bounded gradient and vanishes on both walls, its gradient norm on the perturbed strips is O(√h) and its velocity norm there is O(h^{3/2}). The optimizer difference in gradient energy is O(h^{β−1}√h). Expanding the Piola expression and using the same strip Hardy bound for its quadratic terms gives an O(h^{2β−1}) energy remainder after the first shape variation. The correction of the optimizer costs that same squared norm by the variational identity. This is not a comparison using a compressible auxiliary velocity.
+
+The first shape derivative is the classical no-slip Hadamard density μ|∂_n u|² times wall normal displacement (cf. [Pironneau](https://doi.org/10.1017/S002211207300145X)). A direct check for this response: the fixed-field Eulerian Piola derivative z is divergence-free and its boundary value is −(V·n)∂_n u. Differentiate 2∫e·u−μ∫|Du|². Integrating the cross term by parts against the Stokes equation produces the traction μ∂_n u−pn. Its pressure contribution vanishes because n·∂_n u=0 at a no-slip incompressible wall. The moving-domain contribution from the unperturbed energy then leaves +μ|∂_n u|² V_n, with the sign of the graph orientation absorbed in V_n dS. This density is C^{β−1} with uniform norm. Thus the same spectral pairing as in the [two-moving-layer proof](../ct-blurred-two-moving-layer-minimax/README.md) gives O(Q^{−(2β−1)}): its high-pass O(Q^{1−β}) coefficient multiplies the O(Q⁻ᵝ) unknown graph data, and the low part is measured. The estimates are uniform on unit tangential loads, hence tensor bounds.
+
+## 2. Actual Stokes lower witness and its leading directional gap
+
+Take one flat fluid layer 0<z<H, corrugate only its upper wall to H+g(x), and keep the other layers flat. Let g=ε cos(kx), k=2πm. Compare g with the same-amplitude wave at 2k. Their vertical height distributions coincide, so all full phase-image modes of magnitude below m coincide. Gaussian distance is at most C√ε exp(−c_σm²). Take ε=κm⁻ᵝ to stay in the prior class.
+
+Write P(z)=z(H−z)/(2μ) and take a unit tangential load e. The particular velocity P e is solenoidal and solves the volume equation. If v=P e+w is the true velocity then w is homogeneous Stokes with top data −P(H+g)e and zero bottom data. Its boundary flux is compatible because integral P(H+g) e·∇g=0 by periodicity. The variational value has the exact decomposition
+```
+K(e) = integral_D P + μ integral_top P P'(H+g) dx
+       − μ integral_D |Dw|² .
+```
+To verify it, expand 2∫e·v−μ∫|Dv|² and integrate by parts against the scalar polynomial P; w=−P e on the moving wall and P=0 at the bottom. The graph formula n_z dS=dx produces the indicated top term. This geometric polynomial depends only on the distribution of g and is exactly the same for the two compared waves.
+
+Flatten the moving domain in a strip of width O(1/k), with a cutoff of zero derivative at the reference top. The flat Piola boundary data have tangential part −P(H+g)e and normal part P(H+g)e·∇g. Their difference from the first tangential harmonic (H/(2μ)) ε cos(kx)e has size O(kε²) and consists of finitely many harmonic multiples. The mean normal boundary flux vanishes. For nonzero prescribed boundary data b, vertical integration now gives ||v||_{L²(strip)}≤C(k⁻¹/²||b||₂+k⁻¹||Dv||₂), instead of the zero-trace Hardy bound. Consequently the Piola comparison changes the gradient norm by at most C[kε||Dv||₂+k^{3/2}ε²], relative O(kε) on the minimizing fields whose gradient scale is √k ε. The small additional flat boundary modes likewise have energy-norm size O(k^{3/2}ε²): extend their trigonometric data with solenoidal exponential modes in the flat strip. The zero horizontal normal mode is absent and a zero tangential mode has a bounded linear extension. This gives an O(k² ε³) energy error in using the flat leading harmonic for the curved correction.
+
+For the tangential component of e **across** the wavevector, the leading harmonic is a scalar decaying shear, whose unit complex wall trace costs μk per Fourier mode in half-space. For the component **along** the wavevector it is the incompressible pair with streamfunction ψ(s)=B s exp(−ks) into the fluid (fixed tangential trace B and zero normal trace), velocity (ψ',−ikψ), and cost 2μk|B|² per complex mode. These are the limiting flat-strip coefficients by rescaling the depth to kH; zero far-wall conditions admit truncated decaying shear and streamfunctions for matching upper bounds, and finite-energy compactness gives the corresponding lower limits. The polarizations decouple. Summing the two complex signs of the cosine and combining with B=Hε/(2μ) therefore gives the wall correction
+```
+μ integral |Dw|² = H² k ε²/(8μ)
+    [ |e|² + (e·q̂)² ] + O(k² ε³) + o(k ε²).
+```
+Thus the **faster** wave lowers both tangential permeabilities relative to the slower wave by order m ε_m². The two leading drops are in ratio 2 (along versus across the corrugation) in contrast to treating both as a scalar conduction problem. At δ blur noise the midpoint argument gives the sharp logarithmic lower power, and at hard cutoff choose m just above Q. This does not assert that Stokes mobility is monotone under arbitrary reshaping.
+
+As an additional check on the required vertical cutoff, translate an entire vertically p-periodic flat pore pattern by the same horizontal nonconstant g(x) on each ray. Vertical phase moments 0…p−1 are exactly unchanged, including pore thickness. For transverse forcing the mobility reduces to scalar Dirichlet torsion. Dropping the nonnegative horizontal-gradient energy in the variational expression would give the sum of one-dimensional parabolic capacities of the planar strips. Equality would require both zero horizontal velocity derivative and the shifted vertical parabola at every x, incompatible with a nonconstant translating wall. Hence fewer vertical indices cannot determine even this permeability entry.
+
+## Replay and scope
+
+Original phase images are not used in this proof. The script approximates the **transverse** case by the exact scalar reduction, using P1 elements for the harmonic correction in one wave period. The table checks the coefficient ratio across m, not the parallel polarization or physical measurement. Run `sha256sum -c SHA256SUMS` and `OPENBLAS_NUM_THREADS=1 python3 check.py | cmp - replay.txt` with NumPy/SciPy. Classical no-slip shape calculus is credited above; the proposed bridge is the sharp resolution rate and fixed-topology pore example, not a claim of novelty priority, publication tier, or device validation.

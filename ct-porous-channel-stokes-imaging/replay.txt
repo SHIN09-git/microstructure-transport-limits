@@ -1,0 +1,6 @@
+4 P1 nodes 7296 9088 transverse mobility difference / leading value ppm 1000898
+8 P1 nodes 9088 10880 transverse mobility difference / leading value ppm 1001195
+16 P1 nodes 10880 12672 transverse mobility difference / leading value ppm 1001272
+32 P1 nodes 12672 14464 transverse mobility difference / leading value ppm 1001292
+64 P1 nodes 14464 16512 transverse mobility difference / leading value ppm 1001297
+PASS
