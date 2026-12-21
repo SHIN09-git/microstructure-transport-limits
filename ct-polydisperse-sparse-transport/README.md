@@ -1,0 +1,34 @@
+# Sparse diffusion readout with unknown radii, and why the radius histogram is not enough
+
+Research stage, author-side proof. In the [small unknown misregistration model](../ct-spherical-readout-subvoxel-registration/README.md), also let each occupied catalog site have an unknown radius in a known range [c epsilon_*,epsilon_*] for fixed c>0, and center shift at most delta≤c epsilon_*/4. From q exact-coordinate phase queries with conditional nonanticipating correctness gap g, we still obtain fixed-confidence continuum transport error O(f_*/sqrt(qg²)), with f_* the all-catalog volume at maximal radius and a deterministic dilute majorant. No exact individual radius or center data need be supplied. If exact solid volume is known, subtract the full zero-reflection term to gain one interaction factor. Conversely, exact **unmarked positions of all centers** plus exact particle-radius histogram cannot remove the first interaction term: a three-sphere witness below separates the same positions and histogram. This is a registered sparse oracle theorem for balls, not a practical CT or particle segmentation result.
+
+## 1. Estimate radius and center jointly without a virtual instrument
+
+At a truly occupied site, the nominal point is in the sphere. On its three coordinate lines, the nominal positive/negative crossing ranges are bounded by the extreme radii plus the certified delta margin. Conduct the same noisy bisections as before, with first occupancy test and projection of the estimated center into the prior center ball. The opposite chord endpoints give each center component by their midpoint. If w_x is the first chord's half-width and a_y,a_z the transverse center components relative to nominal, the radius is exactly sqrt(w_x²+a_y²+a_z²); this Euclidean norm is Lipschitz, then clip it into the known radius interval. Keep a fixed nominal placeholder center and radius for vacancies. At level l the resulting conditional L² errors of both center and radius are O(epsilon_*·2^-l) for all sites (including a vacant site), by the same geometric accuracy and O(2^-4l) failure probability. Its deterministic read count is O(g^-2(l+1)^2). Other particles cannot intersect the chosen query intervals under the stated separation.
+
+## 2. Private debiasing for both operator and output-radius factors
+
+Use unit-sphere coordinates for every actual sphere. The isolated transmission inversion is unchanged by radius at the fixed contrast. For i≠j the exact regular transfer R_ij is formed by integration with r_j² surface factor and a zero-mean source density, evaluated at points of radius r_i on the target. For near estimates of the same centers/radii, a direct derivative bound gives
+```
+||Delta R_ij|| <= C epsilon_*^2 |Delta r_j| dist_nom^-3
+  + C epsilon_*^3 (|Delta x_i|+|Delta x_j|+|Delta r_i|+|Delta r_j|) dist_nom^-4 .
+```
+Indeed the area factor and one source Taylor shift combine to leading r_j³; differentiating that shift/area gives r_j² order, whereas moving a source or target location/radius in the already subtracted kernel costs one more gradient. For i=j the regular Green kernel is smooth and translationally invariant; the corresponding derivative costs O(epsilon_*²) per radius error. Therefore the same randomized-level telescope yields exact conditional mean R_ij for every visited edge, L² majorant C epsilon_*³ dist_nom^-3 off diagonal (using epsilon_*≪dist), and O(g^-2) expected reads. The placeholder interpretation is used on vacant sites and then their occupancy factor kills every exact path expectation visiting them. Clamp the approximants before computing transfers, and use fresh blocks for each geometric or bit factor as in the previous proof.
+
+The mean flux density now pairs each scaled sphere density with r_i³ times the fixed angular test weight. At the initial site i of a path separately debias the function (r_i/epsilon_*)³ using the same private geometric telescope. It is bounded in L² because it is Lipschitz in r_i/epsilon_*, including the just-defined vacant placeholder. Each path has exactly **one** such output factor, giving a common variance constant rather than an additional factor per edge. Conditional means multiply through the successive fresh blocks, and second-moment factors multiply by uniform conditional bounds; no independence of the label corruption is presumed. The same geometric length law, catalog radial proposals and fixed-budget coupled abort argument yield rate O(f_*/sqrt(qg²)). These are actual variable-radius layer transfers, not a point-dipole model. The deterministic majorant may take the maximum over all radii and offsets, and the catalog size is not the count of physical reads.
+
+## 3. What knowing volume or a histogram does and does not buy
+
+The j=0 reflection is exactly proportional to sum_i r_i³, independent of positions and all higher shape features within identical spherical material. Exact solid volume therefore allows sampling only positive-length paths and improves the upper by rho exactly as in the [known-count monodisperse proof](../ct-sphere-readout-known-porosity/README.md). In contrast, the next correction already uses *which radius is paired with which position*. At fixed separated centers and radii scaled by a common small epsilon_*, the first reflection is exactly
+```
+(c_k² / V) sum_ij r_i³ r_j³ e^T T_ij e
+```
+with the periodic Hessian T including the regular self term. This follows from exact first-harmonic dipoles on unequal spheres and the radius-cubed volume-mean flux weighting. The next reflections are O(epsilon_*^9) at fixed geometry.
+
+For a witness choose three collinear centers at 0,d,4d along x in a unit torus, with d small and two radii a epsilon_* and b epsilon_* for fixed a>b>0. Put the large sphere at 0 in A and at 4d in B; all other radii are the small value. The unmarked centers and complete radius list coincide, and the self terms cancel. The two first-reflection sums differ by
+```
+2 (a³−b³)b³ epsilon_*^6 [ T_xx(d)−T_xx(3d) ] ,
+```
+as the common 4d pair drops out. The bracket is positive for small d by the free Hessian singularity, so the actual conductivities differ by a nonzero leading epsilon_*^6 term at sufficiently small radius. Thus a volume correction and a marginal size distribution, even with all unmarked position correlations available, do not determine the weighted pair response. A pair readout carrying **both radii attached to their respective centers** does determine the first reflection term. Later terms likewise need joint marked path information, not merely a denser histogram.
+
+Run `python3 check.py | cmp - replay.txt` and `sha256sum -c SHA256SUMS`. The checks use exact chord algebra and the finite first-reflection weight at the three-center example. This is not a model of non-spherical, overlapping, or unidentified particles.

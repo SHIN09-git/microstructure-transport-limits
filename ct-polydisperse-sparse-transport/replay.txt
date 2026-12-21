@@ -1,0 +1,3 @@
+exact chord center and radius recovery identities
+same radius histogram and sites; distinct marked pair weight
+PASS
