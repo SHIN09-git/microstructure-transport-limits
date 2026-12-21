@@ -1,0 +1,3 @@
+exact deck-radius weights and geometric tail checked for m=1..11
+leading witness orders: 9, 12, 24
+PASS
