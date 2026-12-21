@@ -1,0 +1,4 @@
+two-mode Jacobian is strictly positive at every finite nonnegative backing
+absorbing-endpoint log-difference starts at cubic order, exact toy coefficient 3/2
+all higher odd-power coefficients of the near-absorbing contrast are positive
+compensated thickness derivative in u^3 has a bounded rational coefficient at perfect absorption
