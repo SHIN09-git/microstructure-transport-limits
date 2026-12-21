@@ -1,0 +1,1 @@
+PASS exact packing and halo exponents; Gaussian budget excludes 3/4 success
