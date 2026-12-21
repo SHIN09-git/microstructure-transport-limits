@@ -1,0 +1,4 @@
+one-coordinate Jacobian checks 9
+explicit scalar quadratic panel error h²/4
+orthogonal scan nonzero frequency coverage 1680
+PASS
