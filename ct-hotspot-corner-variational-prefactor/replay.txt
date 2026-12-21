@@ -1,0 +1,2 @@
+quadratic and p-power terms have the same corner rescaling
+both optimal prefactor terms scale with amplitude exponent 2/(1-gamma), independently of p
