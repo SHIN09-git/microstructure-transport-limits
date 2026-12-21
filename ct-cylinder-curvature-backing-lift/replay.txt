@@ -1,0 +1,3 @@
+exact cylinder weighted normal-profile moment is in (0.068,0.070) at D=L=1
+azimuthal-minus-axial curvature coefficient and compensated derivative are both negative
+curved signature linear in epsilon*u competes with the flat cubic u^3
