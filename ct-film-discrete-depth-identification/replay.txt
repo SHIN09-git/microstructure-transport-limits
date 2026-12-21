@@ -1,0 +1,2 @@
+finite modal derivative determinant matches exact Vandermonde, nonzero
+any fixed collection of depth-polynomial totals adds independent constraints
