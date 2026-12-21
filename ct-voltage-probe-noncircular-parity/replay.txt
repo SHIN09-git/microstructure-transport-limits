@@ -1,0 +1,2 @@
+PASS exact area centroid and nonzero electrical centroid 5/232
+PASS rotated boundary map and voltage row equal the negative-radius continuation
