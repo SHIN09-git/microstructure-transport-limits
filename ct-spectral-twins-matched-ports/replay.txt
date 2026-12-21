@@ -1,0 +1,5 @@
+both 500x500 ports identical, 2 voxel planes each
+exact full connectivity and common solid fraction 67/100
+narrow proof edges 142 bulk ratio lower 10508/499
+matched-port geometry retains the previously checked all-lambda kinetic constants
+PASS
