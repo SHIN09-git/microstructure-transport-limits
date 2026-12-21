@@ -1,0 +1,4 @@
+exact generalized eigenvalues 2/21 7/6 ; mixture inverted
+exact generalized eigenvalues 1/2 25/18 ; mixture inverted
+exact generalized eigenvalues 1 1 ; mixture inverted
+Toy rational mixture only; Gaussian-interface error control is analytic.
