@@ -1,0 +1,3 @@
+4096 exact three-deck entries match
+path orders zero through two match; cubic short-period difference 21
+PASS
