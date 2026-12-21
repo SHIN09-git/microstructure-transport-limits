@@ -1,0 +1,3 @@
+exact symmetrized Kelvin-axis Hessian and normal block determinant
+invertible at every stable 1<tau<7 by the displayed affine factors
+PASS
