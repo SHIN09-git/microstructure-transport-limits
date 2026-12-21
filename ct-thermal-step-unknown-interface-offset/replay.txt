@@ -1,0 +1,3 @@
+Exact separation of adjacent interval-pair moment slopes on rational sample triples.
+Distinct offset/diffusion examples do not reproduce the same three interval ratios.
+The three-root uniqueness proof and conditioning estimates are analytic.
