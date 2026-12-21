@@ -1,0 +1,31 @@
+# KTC2023: improved voltage consistency did not improve this reconstruction
+
+Author-side reproducibility audit; not peer reviewed. This is a negative result about one linearized complete-electrode implementation, not a claim that the data are defective, that electrode 31 is at fault, or that removing it is never useful.
+
+The [fixed voltage audit](https://github.com/SHIN09-git/microstructure-transport-limits/tree/342267a414fb63af240a93bfec2422522dd207b0/ct-ktc2023-real-voltage-audit) identified electrode 31 **from the pure-water reference alone**: the two adjacent receiver differences were strongly anticorrelated in the residual orthogonal to the nominal linear source responses. Replacing those two differences by their half-sum reduced the incompatibility in all 21 other target-minus-reference files. The question here is whether this electrical diagnostic actually improves images against independent target labels.
+
+## The held-out test
+
+The [v3 KTC2023 release](https://zenodo.org/records/10986692) supplies the raw measurements, mesh and corrected segmented photographs. See the [challenge paper](https://doi.org/10.3934/ammc.2024009) and [organizers' correction notice](https://fips.fi/data-challenges/kuopio-tomography-challenge-2023/). We used the full-acquisition archives, not the official difficulty-dependent masking or scoring. All 21 evaluation phantoms were held out from regularization selection; all three comparison models share the four non-reference training phantoms, and the pure-water measurement is identical as a numeric array in the archives. The paper's pixel-centre convention and the example's image orientation are applied; central-radius 0.108 m and a deterministic 3-pixel stride are used to score. No reconstructed images, photographs, or instrument files are redistributed here.
+
+The comparison is full 31 adjacent receiver differences, their 30-feature version bypassing electrode 31, and a sham 30-feature version bypassing electrode 16. We perform the same transformation on the forward derivatives and the data, without dropping any current drive. With the 1602-node coarse mesh, each conductivity derivative is the triangle gradient-product integral with linear nodal phase parameters. A centered difference checks the implementation at relative discrepancy about **1.27e-8**. We fit \(\delta\sigma\) by weighted ridge with fixed penalty \(K_\triangle+0.05 I\), and choose a multiplier from 11 candidates on the four training labels. We score each evaluation phantom by averaging its present-class one-versus-rest AUCs using \(-\delta\sigma\) for resistive, \(+\delta\sigma\) for conductive, and then weigh those 21 scores equally. This is not trinary SSIM, a segmentation challenge entry or a statement about out-of-distribution performance.
+
+| Illustrative weighting | All 31 | Bypass 31 | Sham bypass 16 |
+|---|---:|---:|---:|
+| Reference-amplitude variance proxy | .9691116 | .9686384 | .9689807 |
+| Equal raw voltage weights | .9723732 | .9715691 | .9722231 |
+| Equal unit-current weights | .9723449 | .9715459 | .9722128 |
+
+The bypass-31 paired effect for the reference-amplitude proxy is **−.0004733** mean, **−.0001047** median, with 10 improved and 11 worsened. It also has slightly lower means than both comparisons with the other two weights. These differences are small; no inference about a population or calibration precision is warranted. Variance propagation for the bypass assumes uncorrelated constituent errors for constructing weights only; none of the weights are an instrument noise estimate. A reconstruction robust to arbitrary correlated and/or nonlinear apparatus error was not tested.
+
+## Why the diagnostic need not track image quality
+
+Let \(Q\) hold the independent source coordinates and use consistently normalized voltages \(Y\). Nominal responses have the form \(H Q\). For squared loss, decompose measured data orthogonally into the model's linear source subspace and its orthogonal complement, in the chosen observation metric. For any prediction \(Jx\) in that subspace and any common regularizer, the rejected component contributes a constant to the objective, not an estimation gradient: it can be conspicuous in the linear consistency audit without influencing this fitted image. With separable metrics this is weighted right projection along the injection axis; arbitrary positive-definite weights instead induce an orthogonal projection on the vectorized subspace. Deleting a receiver direction, unlike projecting out a pure source residual, also removes some information about the scene.
+
+Conversely, a **synthetic** additional series-like voltage on receiver 31 proportional to its simultaneous injected current has form \(M^T e_{31} e_{31}^{T} I\) in raw units. This contributes **zero** source-cycle error and is compatible with algebraic reciprocity, since the added electrode-response term is symmetric. It is removed exactly by the bypass; the stress check changes the raw all-channel fit if such a term is added only to the target (an equally present stable term would cancel in reference subtraction). Using a peak perturbation equal to the largest absolute normalized target difference, the all-channel mean AUC shifts from .9691116 to .9661344, but the bypass result is exactly unchanged in the check. The artifact, its magnitude and its apparent mechanism are hypothetical; there is no evidence this was present in the actual scans.
+
+The transferable result is a distinction: voltage feasibility is a useful **quality-control test**, not an image-quality surrogate. A useful artifact diagnosis needs independent repeats, calibration or held-out image/physical evidence. The earlier incompatibility bounds are unchanged.
+
+## Replay
+
+Python 3 with NumPy and SciPy. Run `OPENBLAS_NUM_THREADS=1 python3 check.py`, optionally passing a directory hosting the original `Codes_Python.zip` and `EvaluationData_full.zip`. Both are checked against the fixed v3 public MD5 values; no downloaded code is executed. The transcript uses the last shown significant digits from this environment, which can differ around numerical ties across BLAS versions. The synthetic stress table is intentionally separate from the measured-data comparison.
