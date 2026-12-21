@@ -1,0 +1,3 @@
+robust inward query has depth at least 7h/72; location error h/32 is inside
+dyadic state bracket (h/3,33h/16] is preserved after clipping
+identical shifted-label slab transcript leaves strict linear true-lifetime ambiguity
