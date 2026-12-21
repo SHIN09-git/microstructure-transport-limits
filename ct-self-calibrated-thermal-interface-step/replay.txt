@@ -1,0 +1,4 @@
+Exact step traces, relative effusivity and capacity recovery checked.
+The diffusivity ratio is strictly decreasing on eight illustrative samples; proof is the normalized Gaussian interval identity.
+Three Laplace rates eliminate the affine terms and recover the decay slope after contact curvature.
+No material images or temperature measurements were used.
