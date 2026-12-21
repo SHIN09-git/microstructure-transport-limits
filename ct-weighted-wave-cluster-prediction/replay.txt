@@ -1,0 +1,2 @@
+exact finite section: all centered moment coefficients through order 2 match
+first cubic centered-moment coefficient difference (B-A) = 3/512
