@@ -1,0 +1,2 @@
+exact deep-layer increment at DC is in (1.7e-14,1.8e-14)
+the same increment at lambda=9 is in (1.2e-14,1.3e-14)
