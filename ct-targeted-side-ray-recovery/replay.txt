@@ -1,0 +1,4 @@
+exact triangular/cropped plateau traces 16
+no separation: phase L1 proportional to side L2^(2/3)
+known separation: plateau gives linear conditional stability
+PASS
