@@ -1,0 +1,2 @@
+PASS six electrode derivatives, 18 interior value/jet derivatives, area and perimeter: exact rank 26
+excludes coefficient changes at prescribed sensor sites
