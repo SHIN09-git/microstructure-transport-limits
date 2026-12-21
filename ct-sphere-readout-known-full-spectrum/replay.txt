@@ -1,0 +1,4 @@
+four prime-row spectral supports intersect only at zero
+positive exact cluster second-reflection difference
+all marked higher paths have tail order rho^3
+PASS
