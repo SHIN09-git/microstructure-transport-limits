@@ -1,0 +1,6 @@
+homogeneous consecutive groups central elements 2055 sign + / - 2055 0 range 5.87 87.79
+homogeneous convex circular voltages central elements 2055 sign + / - 2055 0 range 73.66 74.43
+homogeneous interleaved groups central elements 2055 sign + / - 1903 152 range -50.72 154.17
+smooth synthetic consecutive groups central elements 2055 sign + / - 2055 0 range 6.02 92.49
+smooth synthetic convex circular voltages central elements 2055 sign + / - 2055 0 range 44.07 77.91
+smooth synthetic interleaved groups central elements 2055 sign + / - 1906 149 range -50.76 154.16
