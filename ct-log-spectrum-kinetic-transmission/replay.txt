@@ -1,0 +1,5 @@
+lambda None kinetic ratio strictly exceeds 12
+lambda 2 kinetic ratio strictly exceeds 7
+lambda 1 kinetic ratio strictly exceeds 4
+lambda 1/2 kinetic ratio strictly exceeds 13/10
+PASS
