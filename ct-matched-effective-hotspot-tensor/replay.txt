@@ -1,0 +1,3 @@
+interior-disk affine energy trial: determinant strictly below 25
+spanning-cross channel bound: determinant strictly above 25
+half volume, two-point equality and planar reciprocal duality then give the same full tensor
