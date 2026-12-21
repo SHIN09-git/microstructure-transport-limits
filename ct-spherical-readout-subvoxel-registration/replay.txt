@@ -1,0 +1,3 @@
+exact centered-chord recovery and masked-level telescoping
+quadratic per-level read costs sum to geometric cost 12
+PASS
