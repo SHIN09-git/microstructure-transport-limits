@@ -1,0 +1,7 @@
+canceled per sign 1 weights L1 2.777777778
+canceled per sign 2 weights L1 4.047619048
+canceled per sign 5 weights L1 5.321500239
+canceled per sign 10 weights L1 5.418514583
+canceled per sign 20 weights L1 5.419396480
+Three polarized power reads exactly identify the signed cross term for a rank-one example.
+Finite coefficient checks only, not instrument or PDE convergence certificates.
