@@ -1,0 +1,3 @@
+dense background reciprocal modes and exact signed difference checks
+positive sphere third-order separator and solid fraction target 67/100
+PASS
