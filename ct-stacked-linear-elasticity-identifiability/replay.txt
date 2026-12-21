@@ -1,0 +1,4 @@
+exact null-Lagrangian coercivity decompositions 160
+exact constant-shear mean stress identities 39
+exact anti-plane energy checks 40
+PASS
