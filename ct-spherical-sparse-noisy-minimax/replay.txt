@@ -1,0 +1,3 @@
+four adaptive transcripts preserve exact product posterior
+120 monotone chains: width-2 intervals contain at most three vertices
+PASS
