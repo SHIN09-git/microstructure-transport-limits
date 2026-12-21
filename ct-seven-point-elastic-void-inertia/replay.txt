@@ -1,0 +1,3 @@
+two negative transverse factors, two negative axial shear factors, and one opposite-sign normal pair
+seven-step inertia survives odd power and positive congruences
+PASS
