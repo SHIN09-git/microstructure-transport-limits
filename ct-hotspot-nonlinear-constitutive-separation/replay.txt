@@ -1,0 +1,3 @@
+K=25: gamma in (.251,.252), critical p in (2.67,2.68)
+quartic nonlinear correction exponent in (.335,.337)
+exact identity of the corner-cutoff and nonlinear energy exponents
