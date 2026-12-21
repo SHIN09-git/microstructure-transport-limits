@@ -1,0 +1,3 @@
+wide-arc Galerkin check: 12 panels/electrode, endpoint rank 3
+wide-arc Galerkin check: 24 panels/electrode, endpoint rank 3
+step-flux explicit harmonic gradient shows the predicted logarithmic endpoint sign
