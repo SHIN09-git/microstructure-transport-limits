@@ -1,0 +1,3 @@
+curvature derivative numerator Taylor signs: + + + + then strictly negative
+exact target (1,2,18/5) at modes (0,1,4) has two disjoint continuous root brackets
+their lambda=9 outputs are separated: (5.23,5.24) versus (5.27,5.29)
