@@ -1,0 +1,43 @@
+# Voltage-only readout of a rounded checkerboard singularity
+
+Research note, author-side checked. This is an ideal scalar, periodic, two-dimensional transmission model, not an instrument test or a generic recipe for locating an unknown hotspot. We use the fixed annular geometry and scaled rounding in the [matched-effective-tensor construction](https://github.com/SHIN09-git/microstructure-transport-limits/blob/fc5b9587cc8ff784f79d164ba71c88805c8bd175/ct-matched-effective-hotspot-tensor/README.md). Two weighted voltage rings determine the signed growing mode without approximating the reflected one. Five geometric point voltages give a separate, contrast-unknown, gauge-free diagnostic with explicitly controlled higher-mode bias.
+
+## Two voltage traces, known phase map and contrast
+
+In an annulus \(a<r<R_0\) where \(\sigma\) depends only on \(\theta\), let \(\Phi\) be a normalized first active angular eigenfunction in the mixed reflection sector, with angular operator \(-\sigma^{-1}(\sigma\Phi')'=\gamma^2\Phi\). Equivalently extend the mixed-sector eigenfunction across the whole circle, and normalize in \(L^2_\sigma\) there. Write \(P(r)=\int \sigma u(r,\theta)\Phi(\theta)d\theta\) in that convention. The extended eigenfunction is odd across the Dirichlet bisector, so a constant voltage offset cancels. The weak equation tested with the radial-angular product gives \((rP')'=\gamma^2 P/r\), hence \(P(r)=A r^\gamma+B r^{-\gamma}\). For \(a<r<R<R_0\),
+\[
+ A=\frac{R^\gamma P(R)-r^\gamma P(r)}{R^{2\gamma}-r^{2\gamma}}.
+\]
+This removes \(B\) exactly, not by a small-reflection assumption. Absolute errors at most \(\eta\) on each projection amplify by at most \((R^\gamma+r^\gamma)/(R^{2\gamma}-r^{2\gamma})\). Constants are controlled for fixed distinct positive radii and a compact contrast range away from the degenerate endpoint \(\gamma=0\). There is no corresponding uniform claim as the rings approach the unresolved tip.
+
+For the rounded family, the unrounded growing coefficient \(c\) at the *same* enclosing shape differs from \(A\) by \(O(\epsilon^\gamma)\). Indeed the energy-norm discrepancy between the rounded and sharp solutions is \(O(\epsilon^\gamma)\) by the supported coefficient perturbation and the unrounded tip energy. Projecting the difference, the cross term between \((A-c) r^\gamma\) and \(B r^{-\gamma}\) cancels in radial plus angular energy. The energy on a fixed outer subannulus bounds \(|A-c|\). Near the inner radius \(a=M\epsilon\) it bounds \(|B| \le C\epsilon^{2\gamma}\). Thus in this particular family one fixed ring also estimates \(c\) with controlled rounding bias, but it does not exactly identify \(A\) in the presence of arbitrary \(B\).
+
+### Deterministic point quadrature on each ring
+
+For fixed rings inside the straight-ray annulus the sector-wise integrand extends analytically to a common complex neighborhood of each **closed** angular sector. At a straight interface, reflect the lower harmonic potential to the upper half-disk as \(V\), write the original upper potential as \(U\), and note that \(U-V\) has zero Dirichlet trace and \(\sigma_+U+\sigma_-V\) has zero normal derivative, by transmission. Odd/even harmonic reflection extends these two functions. The resulting linear combinations extend both potential pieces. A finite disk cover of the ring with fixed margins from the tip and other interfaces, plus the uniform cell energy and a fixed gauge, gives uniform analytic bounds. Composition with the angular parametrization and the separate analytic angular sines/cosines preserves this property. On each sector choose an enclosed Bernstein ellipse of radius \(\chi>1\): the Chebyshev polynomial truncation of degree \(2n-1\) uniformly approximates with error \(O(\chi^{-2n})\). \(n\)-node Gauss–Legendre integrates that polynomial exactly; positive weights bound the error of the remaining terms by twice interval length times the uniform error. Fixed finite number of sectors entails \(O(\log(1/\mathrm{tol}))\) deterministic ideal point voltages for quadrature bias alone. Pointwise voltage error contributes linearly by positivity. A registration error on these **fixed** annuli contributes \(O(d)\) by the uniform piecewise spatial Lipschitz bound and continuity. Do not use one unsplit quadrature: the weighted integrand can jump at sector boundaries.
+
+## Five ray voltages, unknown contrast and gauge
+
+Known inputs: the junction center, the active mixed symmetry sector, a compact interval \(0<\gamma_{\min}\le\gamma\le\gamma_{\max}<1\), and a uniform positive lower bound on the absolute first growing coefficient, with the first eigenfunction normalized to one at the even bisector. On that bisector use \(r_j=q^j r,\;0\le j\le4,\; q>1\) fixed. If the trace were precisely offset plus the two first powers, its values would be \(y_j=c_0+a_1s^j+b_1s^{-j}\) with \(s=q^\gamma,\;a_1=A r^\gamma\). Form consecutive differences \(d_j=y_{j+1}-y_j\). The differences still have reciprocal powers, with growing coefficient \(a_1(s-1)\). For \(j=1,2\),
+\[
+ d_{j-1}+d_{j+1}=(s+s^{-1})d_j .
+\]
+Choose the observed \(j=1,2\) with largest \(|d_j|\). For exact data the larger magnitude is at least \(|a_1(s-1)|s^2(s-s^{-1})/(s+1)\), because \(s d_2-d_1=a_1(s-1)s^2(s-s^{-1})\). The bound works even if one denominator vanishes through reflected-mode cancellation. Divide the corresponding numerator by that observed denominator, clip to the prior interval for \(s+s^{-1}\), and invert \(2\cosh(\gamma\log q)\). If all point errors/residuals are bounded by \(\xi\ll r^\gamma\), the larger observed denominator is still bounded below by a fixed multiple of \(r^\gamma\); difference errors are at most \(2\xi\), and the inverse is uniformly Lipschitz on the chosen compact prior. Thus \(|\hat\gamma-\gamma|\le C\xi/r^\gamma\). No estimate is promised near a passive loading direction.
+
+For the stated two-sector model the mixed eigenvalues satisfy \(\tan^2(\mu\pi/4)=\sigma_D/\sigma_N\) from matching the Neumann-side cosine and Dirichlet-side sine across the interface. There are no solutions at a sine or cosine zero, by continuity and flux. In the active sector the next exponent is \(\mu_2=4-\gamma\). For \(a=M\epsilon\), \(r\ge2a\) and \(q^4r\le R_0/2\), the higher growing and decaying modes give residual
+\[
+ \xi\le C[r^{\mu_2}+\epsilon^\gamma (a/r)^{\mu_2}]+\eta
+\]
+where \(\eta\) is pointwise voltage error. To prove this, angular orthogonality splits the annular energy into scalar mode energies, and for each mode radial/angular cross terms cancel. An outer radius with fixed margin bounds the sum of \(\mu_k |A_k|^2 R_0^{2\mu_k}\) by a constant. For decaying modes apply the energy estimate to rounded minus unrounded, giving \(\sum_{k\ge2}\mu_k|B_k|^2a^{-2\mu_k}\le C\epsilon^{2\gamma}\). The normalized angular eigenfunctions are uniformly bounded pointwise on the fixed-length sectors: at high frequency the sector \(L^2\) norms bound their sine and cosine amplitudes uniformly, and the finitely many low frequencies are controlled by compactness. Linear eigenvalue growth and Cauchy–Schwarz now sum the two tails; the fixed \(q^4\) is absorbed in constants. Outer annulus endpoint may be shrunk once before imposing the stated margins. The final error is
+\[
+ |\hat\gamma-\gamma|\le C[r^{4-2\gamma}+(\epsilon/r)^4+\eta/r^\gamma].
+\]
+The fourth power is specific to this mixed spectrum and cancels only the first **reflected** component, not arbitrary off-model geometry.
+
+In the abstract pure reciprocal-power-plus-gauge class, four fixed geometric readings can fail: prescribe their three differences \((d,0,-d)\) with \(d\ne0\). For every \(s>1\) take \(a_1=d/[(s-1)(1-s^2)]\), \(b_1=a_1s^3\), and choose the gauge to match the first voltage. This is not a lower bound for the physical matched samples, whose reflected amplitude is constrained, and not a lower bound for other designs or adaptive reads.
+
+## Scope and prior art
+
+Corner transmission exponents are classical; see [Kellogg](https://doi.org/10.1080/00036817408839086). Contour, moment and dual-function extraction of singular coefficients are likewise established (e.g. [Yosibash and collaborators](https://doi.org/10.1002/mma.2947)). The narrow point here is to use voltage alone to diagnose an otherwise hidden hotspot in the matched-bulk-tensor example, with an exact reflected-mode cancellation and separate conditioning statements, not to claim invention of spectral extraction. Conversion to an actual local peak still needs the physical rounding size and the rounded template's own prefactor. The exact rational replay checks the readout identities and the four-read counterdiagnostic, not a PDE discretization or real measured data.
+
+Run: `python3 check.py | cmp - replay.txt`.

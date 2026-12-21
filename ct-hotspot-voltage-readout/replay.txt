@@ -1,0 +1,2 @@
+PASS gauge-free five-ray estimator, 80 exact signed cases
+PASS four-ray alias family; PASS two-ring cancellation
