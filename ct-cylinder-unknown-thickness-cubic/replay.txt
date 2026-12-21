@@ -1,0 +1,2 @@
+shortened-extension inverse impedance: d-(g/2)d²+(g²/6+g'/3-kappa/3)d³
+all-mode first and second terms coincide; exact base-mode match leaves a cubic modal contrast
