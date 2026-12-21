@@ -1,0 +1,3 @@
+exact separated-shear Jacobian identities 9
+optimal stable-response upper: strip remainder epsilon^(3/2)
+PASS
