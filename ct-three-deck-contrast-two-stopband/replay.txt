@@ -1,0 +1,3 @@
+906.2358 906.2362 908.4703 908.4708 strict signs - + + -, Delta'' < -1/100
+907.0770 907.0775 907.6272 907.6278 strict signs - + + -, Delta'' < -1/100
+width ratio in squared frequency >4.05 at c_high/c_low=2
