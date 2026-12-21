@@ -1,0 +1,3 @@
+uniform cone exclusion/scale checks 49
+exact scattered guard size 30
+PASS
