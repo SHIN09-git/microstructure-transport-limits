@@ -1,0 +1,4 @@
+Two annuli separate the growing and reflected lowest-mode squares exactly in the two-term model.
+Exact normalized passive reflection inequalities checked at 12 scalar fixtures.
+For gamma=1/2 the raw noise term is delta*h and the two-scale growing leakage is O(h^4).
+Arithmetic only; continuum radius resolution is proved in the note.
