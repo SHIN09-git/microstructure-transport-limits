@@ -1,0 +1,3 @@
+anisotropic flat transmission: both nonvanishing branches
+exact complex-mode minimizer sign and coefficients 150
+PASS
