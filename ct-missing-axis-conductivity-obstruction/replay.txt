@@ -1,0 +1,4 @@
+Laurent identity exact interpolation checks: 33
+certified flat coefficient difference >1/100
+finite conductivity difference >0.008 t² at t=10^-14
+PASS
