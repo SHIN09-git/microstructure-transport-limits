@@ -1,0 +1,3 @@
+PASS five point electrodes: 10 response derivatives plus area and perimeter, exact rank 12
+control sites: [('-2/5', '-1/4'), ('-2/5', '-1/5'), ('-2/5', '-3/20'), ('-2/5', '-1/10'), ('-2/5', '-1/20'), ('-7/20', '-1/4'), ('-7/20', '-1/5'), ('-7/20', '-3/20'), ('-7/20', '-1/10'), ('-7/20', '-1/20'), ('-3/10', '-1/4'), ('-1/5', '-1/20')]
+PASS rank 11 without varying the designated last radius
