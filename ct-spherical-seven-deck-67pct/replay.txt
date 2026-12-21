@@ -1,0 +1,4 @@
+1080 CRT states; private mean-zero shifts; both added-center counts 2592
+all-eight occupied clusters: 1 versus 0
+exact positive eighth-word path coefficient exceeds 2
+PASS
