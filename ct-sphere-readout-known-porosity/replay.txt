@@ -1,0 +1,4 @@
+exact first pair switch factor 7/4 and marked-path remainder O(rho^2)
+all 256 eight-block states retain fixed sphere count
+positive-length variance factor unchanged after removing the volume term
+PASS
