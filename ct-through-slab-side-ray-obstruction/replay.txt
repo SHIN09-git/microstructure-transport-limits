@@ -1,0 +1,4 @@
+exact finite-slab transfer identity: 25 checks
+leading conductivity coefficient difference >1/10
+strict finite difference >0.06 t²; detector margin verified
+PASS
