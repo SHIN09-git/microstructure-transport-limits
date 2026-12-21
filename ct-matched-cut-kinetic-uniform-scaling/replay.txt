@@ -1,0 +1,3 @@
+five exact profile cones; 99 rational spreading checks
+volume-volume h^6/lambda^4 and electrode-volume h^5/lambda^3 have lambda^2 scaling
+PASS
