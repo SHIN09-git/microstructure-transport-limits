@@ -1,0 +1,3 @@
+whole eight-slot witness: A one cell at (0,0,0), B none
+same 2592 varied balls; 1080 equiprobable free sign/private tuples
+exact witness distance 17/1500; all multi-cell tours at least 33/1000
