@@ -1,0 +1,5 @@
+A per-y certified interval in millionths (95584, 95585)
+B per-y certified interval in millionths (9374, 9375)
+strict certified 500-cubed ratio > 10.19
+shared port area and shared vertical min cut verified
+PASS
