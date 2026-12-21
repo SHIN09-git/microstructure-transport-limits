@@ -1,0 +1,3 @@
+at the dense background reflection axes only xy shear is allowed
+odd seventh axial shear response is strictly negative for stable isotropic matrices
+PASS
