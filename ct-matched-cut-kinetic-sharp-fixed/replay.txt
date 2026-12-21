@@ -1,0 +1,3 @@
+four exact disjoint dyadic flight bands
+five matched-cut middle bridges with a physical plateau wall
+PASS
