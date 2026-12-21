@@ -1,0 +1,3 @@
+uniform x in [906.48,906.52]: nominal traces A>(2.00667), 1.99059<B<1.99154
+after independent per-period volume changes <=1e-8, A transmits <5e-7 at every integer N>=100
+after the same allowed changes, B transmits >.8 at every integer N
