@@ -1,0 +1,3 @@
+finite rounded conducting corner: quadratic/p-power scaling identities
+critical annular log integrates |grad U|^p with radial density r^(-1)
+strong-rounding normalization beta*eps^(2-p*q) is the infinitesimal rounded power-moment scale
