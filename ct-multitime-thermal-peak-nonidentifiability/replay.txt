@@ -1,0 +1,4 @@
+Radial Green/reflection coefficient: 510 exact tests, including n <= k modes
+Straight-edge even/odd distribution coefficients verified for 13 jet orders
+Instantaneous and finite rectangular-pulse time-jet determinants agree in 6 exact tests
+Arithmetic replay only; generic-time rank and exact continuum compensation are analytic.
