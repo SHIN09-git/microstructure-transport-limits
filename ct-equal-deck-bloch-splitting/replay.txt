@@ -1,0 +1,3 @@
+two-deck: exact difference table, two factored characteristic polynomials, and centered cubic traces -72 q^4, +120 q^4
+two-deck: first local squared-frequency gap ratio >160 for 0 < eta <= 1e-5
+three-deck: all 42^2 exact oriented counts match, four-cycle cyclotomic remainder nonzero
