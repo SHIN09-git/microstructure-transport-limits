@@ -1,0 +1,3 @@
+exact masked signed resolvent path checks through length 7
+worst certified variance-series ratio 11/20
+PASS
