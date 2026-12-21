@@ -1,0 +1,3 @@
+exact dyadic endpoint summations 180
+exact second-difference product checks 100
+PASS
