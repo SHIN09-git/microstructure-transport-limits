@@ -71,6 +71,23 @@ python -B source/finite-transport-paper/audit_planar.py --baseline baseline
 
 Use a byte-preserving checkout for the baseline. In the other commands above, replace `evidence/` with `source/`. For earlier studies follow the [source index](https://github.com/SHIN09-git/square-lattice-seven-site-bound/blob/3a046fa9c25015c304639a0dca0393ad9658b623/conductivity-frontiers.md) and the individual instructions in the [research map](EVIDENCE.md). The compact snapshot here is not a replacement for every historical branch.
 
+### Historical five-point and contrast-reversal replays
+
+The [five-point](../evidence/five-deck-conductivity/README.md) and [contrast-reversal](../evidence/contrast-reversal/README.md) notes are preserved evidence, not self-contained source trees. Their local command blocks assume sibling modules absent from this compact mirror. In particular, `enclose.py` needs the original finite-conductivity implementation; the contrast-reversal energy replay uses helpers in the original source tree. Do not install similarly named packages to satisfy these imports.
+
+Use the **source** checkout created and detached at `3a046fa9c25015c304639a0dca0393ad9658b623` above. Start beside the `source` directory:
+
+```sh
+(cd source/five-deck-conductivity && python -B samples.py)
+(cd source/five-deck-conductivity && python -B enclose.py)
+(cd source/five-deck-conductivity && python -B enclose.py --coarse)
+(cd source/contrast-reversal && python -B compact.py)
+(cd source/contrast-reversal && python -B sign_proof.py)
+(cd source/contrast-reversal && python -B energies.py)
+```
+
+See the fixed upstream instructions for [five-point conductivity](https://github.com/SHIN09-git/square-lattice-seven-site-bound/blob/3a046fa9c25015c304639a0dca0393ad9658b623/five-deck-conductivity/README.md#5-运行) and [contrast reversal](https://github.com/SHIN09-git/square-lattice-seven-site-bound/blob/3a046fa9c25015c304639a0dca0393ad9658b623/contrast-reversal/README.md#5-复算). Use Python 3.10+ with assertions enabled. The finite pattern/proof checks use only the standard library; the energy replays also require NumPy, SciPy and threadpoolctl. The evidence files and their hashes in this mirror are unchanged. These commands are separate from the M3 replay in Section 2.
+
 ## 4. What still needs review
 
 A reproducible certificate distinguishes integer counts, admissible fields and physical claims. Code can check the finite arrays and rational arithmetic; a reader must still check the half-strip lifting argument, voltage traces, weak divergence at the tube corners and creases, and which perturbations the supports avoid. The independent M1/M2 and planar audit is not external review of M3. No physical specimen was measured.
