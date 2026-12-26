@@ -1,13 +1,13 @@
 # 研究版本 / Research snapshots
 
-[授权范围 / Scope](LICENSING.md) · [MITNC-1.1](LICENSE)
+[授权范围 / Scope](LICENSING.md) · [SHIN09 Research License 1.0](LICENSE)
 
 下表按提交标识版本。分支名仅用于查找，后续移动不改变这里列出的版本。
 The commit links identify the exact snapshots. Branch names are provided for orientation.
 
 | 来源 / Source | 提交 / Commit |
 | --- | --- |
-| `main` · 授权前 / Before this notice · `v1.0.0` | [`0e9f6f20d6ea`](https://github.com/SHIN09-git/microstructure-transport-limits/tree/0e9f6f20d6eac71b402cdace4310f40ad1e3b59c) |
+| `main` · 首次授权前 / Before the first grant · `v1.0.0` | [`0e9f6f20d6ea`](https://github.com/SHIN09-git/microstructure-transport-limits/tree/0e9f6f20d6eac71b402cdace4310f40ad1e3b59c) |
 | `research/affine-separator-transport-20261220` | [`8f87fa3f14d4`](https://github.com/SHIN09-git/microstructure-transport-limits/tree/8f87fa3f14d480b1465a1019b855651213a6e7dc) |
 | `research/arrhenius-crossover-20261220` | [`4395be228caa`](https://github.com/SHIN09-git/microstructure-transport-limits/tree/4395be228caa8a81f5ee4c73db4df1858677fbde) |
 | `research/arrhenius-transport-geometry-20261220` | [`f0c8975eb280`](https://github.com/SHIN09-git/microstructure-transport-limits/tree/f0c8975eb280b8cc0904381a7f7a4d5f0c990d4d) |

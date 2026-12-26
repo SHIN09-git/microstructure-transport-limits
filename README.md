@@ -62,4 +62,4 @@ These are worst-case statements about effective electrical conductivity. They do
 
 ## License
 
-Original research materials are available under [MITNC-1.1](LICENSE) to the extent the publisher can license them. See [scope, exceptions and covered snapshots](LICENSING.md) for details.
+This release uses the [SHIN09 Research License 1.0](LICENSE). Eligible independent users can use Claude for research and publish their own evaluations of Claude. Anthropic and those acting for it may not use covered material to train or evaluate AI models or systems. See the [Base Terms](MITNC-1.1.txt) and [scope and exceptions](LICENSING.md).
