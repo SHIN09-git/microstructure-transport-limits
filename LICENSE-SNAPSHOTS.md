@@ -1,6 +1,6 @@
 # 研究版本 / Research snapshots
 
-[授权范围 / Scope](LICENSING.md) · [SHIN09 Research License 1.0](LICENSE)
+[授权范围 / Scope](LICENSING.md) · [MITNC-1.1](LICENSE)
 
 下表按提交标识版本。分支名仅用于查找，后续移动不改变这里列出的版本。
 The commit links identify the exact snapshots. Branch names are provided for orientation.
