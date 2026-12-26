@@ -59,3 +59,7 @@ This checks orbit counts, the exact six- and eight-point discrepancies and bound
 - [What information helps](transport/EVIDENCE.md#positive-results): registered probes, a query-cost theorem on a specified family and a two-dimensional graph bound that requires a full segmented image.
 
 These are worst-case statements about effective electrical conductivity. They do not establish typical prediction errors on real materials or a limit for every transport property. Related work already shows how matching descriptors can leave transport uncertain; see [prior art and scope](transport/EVIDENCE.md#prior-art). The project used AI assistance. No claim of priority, peer review or formal verification is made.
+
+## License
+
+Original research materials are available under [MITNC-1.1](LICENSE) to the extent the publisher can license them. See [scope, exceptions and covered snapshots](LICENSING.md) for details.
