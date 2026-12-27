@@ -13,6 +13,8 @@
 
 这是[连续屏障构造](https://github.com/SHIN09-git/microstructure-transport-limits/blob/02781cfa7592491f240a7f91942af601579d8a84/edge-transport/screened_topology_cuts.md)和[跨周期结论](https://github.com/SHIN09-git/square-lattice-seven-site-bound/blob/3a046fa9c25015c304639a0dca0393ad9658b623/cluster-information-limit/no-loss.md)的一个整数体素版本。关键在于处理两种切割面的交叉，并让每个相在单个模板内就面连通。本页不要求模板间存在环境同胚。物理模型取连续电导方程，图只用于证明连通和数字割。
 
+[两对 10³ 实例](ten.md)在 13 个方向的完整投影和全距离两点统计上分别精确一致。相反差为一百万时，一对在所有方向上的电导率比都超过 224，另一对在等体积、指定轴上超过 1715。这两组小例子各有独立的积分证书，未附加下文的拓扑条件。
+
 ## 1. 两块可以随意拼接的模板
 
 相 1 导电率为 1，相 0 导电率为 $\eta$。取 $n=4h,\ h\ge5$，用一块 $n^3$ 的模板替换原图每个体素。只用该体素的原标签 $b\in\{0,1\}$。以下是 [tiles.py](tiles.py) 的完整规则。
