@@ -1,22 +1,31 @@
 """Finite arithmetic behind the all-direction line-discrepancy arguments."""
 from fractions import Fraction as F
 from itertools import product
-from math import comb, isqrt
-from collections import Counter
+from math import isqrt
+from collections import defaultdict
 from check10 import material
 from rays import small
 
 
 def mask_law():
-    law = [(1, 1), (-1, 0), (0, -1)]
-    assert sum(v for v, _ in law) == sum(v for _, v in law) == 0
-    for order in range(3, 9):
-        assert [x**(order-1)*y for x, y in law] == [1, 0, 0]
-        assert [y**(order-1)*x for x, y in law] == [1, 0, 0]
-    # Complete count for the first eight independent paired blocks.
-    hist = Counter(sum(pair == (1, 1) for pair in row) for row in product(law, repeat=8))
-    assert all(hist[i] == comb(8, i)*2**(8-i) for i in range(9))
-    print("Paired multiplier counts for eight blocks:", sorted(hist.items()))
+    # Small example: observe the sum along each of two parallel length-three lines.
+    groups = defaultdict(dict)
+    for x in product((0, 1), repeat=6):
+        groups[sum(x[:3]), sum(x[3:])][x] = F(3**(6-sum(x)), 4**6)
+    marg = [defaultdict(F) for _ in range(3)]
+    total = F(0)
+    for group in groups.values():
+        mass = sum(group.values())
+        for a, b, c in product(group, repeat=3):
+            prob = group[a]*group[b]*group[c]/mass**2
+            total += prob
+            for out, x in zip(marg, (a, b, c)):
+                out[x] += prob
+    assert total == 1
+    assert all(m == {x: p for g in groups.values() for x, p in g.items()} for m in marg)
+    keep = (F(1, 8)-F(1, 16))/(2-F(1, 16))
+    assert keep == F(1, 31) and keep > F(6, 1000)+F(1, 100)
+    print("Conditional triples preserve each unconditional product law. Good-event lower bound", keep)
 
 
 def pixel_bound():
