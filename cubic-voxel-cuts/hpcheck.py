@@ -106,11 +106,11 @@ def bounded(a):
     assert a.dtype == np.int64 and int(a.max()) < 2**46 and int(a.min()) > -(2**46)
 
 
-def check_upper(h, u):
+def check_upper(h, u, phase=None):
     bounded(u)
     p = u.shape[1] - 1
     assert p >= 2 and u.shape == (int(h.sum()), p + 1, p + 1, p + 1)
-    energy = F(0)
+    energy = [F(0), F(0)]
     for k in range(3):
         q = local(u, k)
         _, right = sides(h, k)
@@ -121,25 +121,40 @@ def check_upper(h, u):
         grad = q[:, 1:].copy()
         grad[:, 0] -= q[:, 0]
         v = lift(lift(grad, 2), 3)
-        energy += norm_upper(v, 3)
-    return energy / (D**2 * h.size)
+        if phase is None:
+            energy[0] += norm_upper(v, 3)
+        else:
+            energy[0] += norm_upper(v[phase], 3)
+            energy[1] += norm_upper(v[~phase], 3)
+    unit = D**2 * h.size
+    if phase is None:
+        return energy[0] / unit
+    return tuple(e / unit for e in energy)
 
 
-def check_lower(h, j):
+def check_lower(h, j, phase=None):
     bounded(j)
     p = j.shape[-1]
     assert p >= 2 and j.shape == (int(h.sum()), 3, p + 1, p, p)
     assert not divergence(j).any()
-    energy = F(0)
+    energy = [F(0), F(0)]
     for k in range(3):
         left, right = sides(h, k)
         assert not j[left < 0, k, 0].any() and not j[right < 0, k, 1].any()
         assert np.array_equal(j[right >= 0, k, 1], j[right[right >= 0], k, 0])
-        energy += norm_upper(lift(j[:, k], 1), 1)
+        v = lift(j[:, k], 1)
+        if phase is None:
+            energy[0] += norm_upper(v, 1)
+        else:
+            energy[0] += norm_upper(v[phase], 1)
+            energy[1] += norm_upper(v[~phase], 1)
     q = j[:, 0, :, 0, 0]
     mean6 = sum(int(x) for x in (3 * q[:, 0] + 3 * q[:, 1] - q[:, 2]))
-    assert mean6 > 0 and energy > 0
-    return F(mean6**2, 36 * h.size) / energy
+    assert mean6 > 0 and sum(energy) > 0
+    unit = F(mean6**2, 36 * h.size)
+    if phase is None:
+        return unit / energy[0]
+    return tuple(e / unit for e in energy)
 
 
 def reconcile(h, field):

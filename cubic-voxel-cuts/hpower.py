@@ -151,7 +151,7 @@ def mapping(h, p, dual):
     return connected_components(matrix, directed=False)[1].reshape(n, count)
 
 
-def trial(h, p, dual, kit=None, tol=1e-8, verbose=True):
+def trial(h, p, dual, kit=None, tol=1e-8, verbose=True, conductivity=None):
     t0 = perf_counter()
     S, constant, drive, reconstruct = kit if kit else (vector if dual else scalar)(p)
     S = (S + S.T) / 2
@@ -165,28 +165,29 @@ def trial(h, p, dual, kit=None, tol=1e-8, verbose=True):
             round(perf_counter() - t0, 2),
             flush=True,
         )
-    factor = 1 / np.bincount(ix.ravel())
+    weight = np.ones((len(ix), 1)) if conductivity is None else conductivity[h, None]
 
     def merge(a):
         return np.bincount(ix.ravel(), a.ravel())
 
+    factor = 1 / merge(np.broadcast_to(weight, ix.shape))
     pin = S + np.outer(constant, constant) / np.dot(constant, constant) ** 2
     inv = la.inv(pin)
 
     def pre(r):
-        return factor * merge((factor * r)[ix] @ inv.T)
+        return factor * merge(((factor * r)[ix] @ inv.T) * weight)
 
     if dual:
         vec = drive
     else:
         vec = S @ drive
-    b = -merge(np.broadcast_to(vec, ix.shape))
+    b = -merge(vec[None, :] * weight)
     x = np.zeros_like(b)
     r = b.copy()
     d = pre(r)
     v = v0 = d @ r
     for it in range(600):
-        a = merge(d[ix] @ S.T)
+        a = merge((d[ix] @ S.T) * weight)
         alpha = v / (d @ a)
         x += alpha * d
         r -= alpha * a
@@ -197,10 +198,10 @@ def trial(h, p, dual, kit=None, tol=1e-8, verbose=True):
         d = z + (nv / v) * d
         v = nv
     if dual:
-        val = (len(ix) - b @ x) / h.size
+        val = (weight.sum() - b @ x) / h.size
         t = x[ix]
     else:
-        val = (len(ix) * (drive @ S @ drive) - b @ x) / h.size
+        val = (weight.sum() * (drive @ S @ drive) - b @ x) / h.size
         t = x[ix] + drive
     if verbose:
         print(
@@ -218,7 +219,10 @@ def trial(h, p, dual, kit=None, tol=1e-8, verbose=True):
             round(perf_counter() - t0, 2),
             flush=True,
         )
-    return reconstruct(t)
+    out = reconstruct(t)
+    if dual and conductivity is not None:
+        out *= weight.reshape(-1, 1, 1, 1, 1)
+    return out
 
 
 def samples():
