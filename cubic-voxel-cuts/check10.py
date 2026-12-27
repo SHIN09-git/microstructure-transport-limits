@@ -135,9 +135,19 @@ def gap(lo, up, ratio):
     return [[1000000*x-ratio*y for x, y in zip(l, u)] for l, u in zip(lo, up)]
 
 
+def scalar_symmetry(mask):
+    # Even coordinate sign changes force off-diagonal zero. A cyclic permutation
+    # equates all three diagonal entries. The cut specimen has the same symmetries.
+    for x, y, z in mask:
+        assert (9-x, 9-y, z) in mask and (y, z, x) in mask
+
+
 def verify(tag, volume, dim, bound):
     a, b = material(tag)
     observations(a, b)
+    if tag == 'iso10':
+        scalar_symmetry(a)
+        scalar_symmetry(b)
     d, flux, phi = read_fields(tag)
     assert len(a) == volume and d == dim
     lo = lower(a, d, flux)
@@ -147,12 +157,13 @@ def verify(tag, volume, dim, bound):
     assert not positive(gap(lo, up, bound+1))
     print(tag, "high voxels", volume, "all 13 unwrapped projections and 1000 pair counts match.")
     print("L numerator", lo, "U numerator", up, "denominator", DEN)
-    print("Strict ratio at contrast 10^6 exceeds", bound, "on", d, "dimensions.")
+    print("Strict ratio at contrast 10^6 exceeds", bound, "with", d, "test column(s).")
     return lo, up
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run without -O.")
+    verify("iso10", 436, 1, 3045)
     verify("all10", 340, 3, 224)
     verify("half10", 500, 1, 1715)
