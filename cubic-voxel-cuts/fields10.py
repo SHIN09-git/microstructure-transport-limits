@@ -150,9 +150,9 @@ def source_q1(b, flux):
     return out
 
 
-def weak_fields(k, m, nodes, lam=0.5):
+def weak_fields(k, m, nodes, lam=0.5, polarity=1):
     """Approximate the two orthogonal pieces of B e_x and residual fields."""
-    b = 2*grid(k, m)-1
+    b = polarity*(2*grid(k, m)-1)
     n = len(b)
     solve, proj = poisson(n), rt_project(n)
     g = solve(stiffness(b, np.zeros_like(b), 1.))
