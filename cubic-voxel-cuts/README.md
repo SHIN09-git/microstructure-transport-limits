@@ -9,6 +9,8 @@
 
 因而在所有允许周期上求最坏误差时，即使只看双相均贯通的样品，再把上述六个几何最小割、数字割和小窗口联合表交给预测者，也不能改善只给原有 $k$ 点表的最优最坏误差。结论包括**全立方对称**、等体积的三维体素。精确量词见第 4 节。
 
+[固定割面积的后续证明](fixed-area.md)把每个几何割固定为截面的 4%，同时让两图由保持绕数的周期环境同胚相连。七点仍不够，八点足够。
+
 这是[连续屏障构造](https://github.com/SHIN09-git/microstructure-transport-limits/blob/02781cfa7592491f240a7f91942af601579d8a84/edge-transport/screened_topology_cuts.md)和[跨周期结论](https://github.com/SHIN09-git/square-lattice-seven-site-bound/blob/3a046fa9c25015c304639a0dca0393ad9658b623/cluster-information-limit/no-loss.md)的一个整数体素版本。关键在于处理两种切割面的交叉，并让每个相在单个模板内就面连通。本页不要求模板间存在环境同胚。物理模型取连续电导方程，图只用于证明连通和数字割。
 
 ## 1. 两块可以随意拼接的模板
