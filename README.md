@@ -8,6 +8,8 @@ This is a bound for a mathematical model of two-phase conduction, not a laborato
 
 ## Selected research extensions / 后续研究索引
 
+- [两相贯通与六个整数体素割 / Exact cuts in both winding phases](cubic-voxel-cuts/README.md) gives two cubic templates and a worst-case error theorem for fixed positive contrast.
+
 - [导电接触的三种量级 / Contact scales](https://github.com/SHIN09-git/microstructure-transport-limits/blob/be51c60f2d5925117b033524a511c0e4bbf22344/edge-transport/README.md)：区分面、棱、点接触；适用固定周期几何。
 - [局部门结构与数字切割 / Local gates](https://github.com/SHIN09-git/microstructure-transport-limits/blob/2204260be8c498fb1db177cc2c557ebc7f56ead6/edge-transport/local-gate-topology.md)：数字不加权切割不等于连续最小面积割。
 - [匹配真实面积割 / Geometric cuts](https://github.com/SHIN09-git/microstructure-transport-limits/blob/078ffeac65e1b61774c65f6cd3100418780dcdfe/edge-transport/geometric-cut-topology.md)：同体积分数和匹配面积割的连续反例，有独立的导电率界。
