@@ -1,4 +1,4 @@
-"""Rational stitching from c=3 to the insulating endpoint. No solver needed."""
+"""Rational stitching from c=2 to the insulating endpoint. No solver needed."""
 
 from fractions import Fraction as F
 from math import isqrt
@@ -107,7 +107,7 @@ def check():
     print(
         "Insulating flux from", end, "onward. Endpoint gap", float(B_ZERO - a - b / end)
     )
-    print("Conditional on the field checks: K_B - K_A > 1/10000 for every c >= 3.")
+    print("Conditional on the field checks: K_B - K_A > 1/10000 for every c >= 2.")
 
 
 if __name__ == "__main__":

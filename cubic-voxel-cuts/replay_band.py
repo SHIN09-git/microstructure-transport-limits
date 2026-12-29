@@ -21,7 +21,7 @@ def rows():
 
 
 def check():
-    end = F(3)
+    end = F(2)
     margin = F(1, 10000)
     for p, c, x, y, coef in rows():
         assert end == x <= c <= y and y > x and min(coef) > 0
@@ -30,7 +30,7 @@ def check():
             assert (a + b / z + margin) * (d + e * z) < 1, (p, c, z)
         end = y
     assert end == 54
-    print("Conditional on the field bounds: K_B - K_A > 1/10000 on [3,54].")
+    print("Conditional on the field bounds: K_B - K_A > 1/10000 on [2,54].")
 
 
 if __name__ == "__main__":
