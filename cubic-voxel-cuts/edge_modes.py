@@ -364,7 +364,9 @@ def assemble(h, p, dual, a, c, kit):
     C = C[ids].tocsr()
     C.eliminate_zeros()
     CT = C.T.tocsr()
-    assert abs(R - R.T).max() < 1e-9
+    # Weights scale with contrast. This diagnostic concerns only the
+    # floating search. The energy check uses exact symmetric forms.
+    assert abs(R - R.T).max() < 1e-10 * max(1.0, abs(R).max())
     cf = cho_factor((R + R.T) / 2)
 
     def solve_r(z):

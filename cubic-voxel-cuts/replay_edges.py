@@ -31,7 +31,7 @@ def check():
         for t in (left, right):
             assert (a + b / t + margin) * (d + e * t) < 1, (p, c, t)
         end = right
-    assert end == 65000
+    assert end == 85000
     print(f"Conditional on the mixed field bounds: K_B - K_A > {margin} on [54,{end}].")
 
 
