@@ -1,4 +1,4 @@
-"""Integer interval pruning for the side-11 minimax calculation.
+"""Integer interval pruning for the side-11 and quartet ray bounds.
 
 The optional full proof uses NumPy and Numba. Only scaled integers occur in
 the pruning decisions. The remaining whole polygon pairs go to exact clipping.
@@ -15,7 +15,7 @@ from fibres import quotients, supports, table
 
 N = 11
 DEPTH = 22
-S = lcm(*range(1, N)) << DEPTH
+S = lcm(*range(1, 12)) << DEPTH
 BINS = 512
 
 
@@ -53,12 +53,12 @@ def clip(poly, k, j):
     return lo, hi
 
 
-def partitions():
+def partitions(n=N):
     """Record which unit x slabs contain transverse crossings, in order."""
 
     def visit(poly, seq):
         k = len(seq)
-        for j in range(seq[-1] + 1 if seq else 0, N):
+        for j in range(seq[-1] + 1 if seq else 0, n):
             part, poly = clip(poly, k, j + 1)
             if part:
                 yield from visit(part, seq + (j,))
@@ -66,21 +66,21 @@ def partitions():
                 return
         yield poly, seq
 
-    yield from visit([(0, 1, 1), (1, 1, 1), (N, N, 1), (0, N, 1)], ())
+    yield from visit([(0, 1, 1), (1, 1, 1), (n, n, 1), (0, n, 1)], ())
 
 
-def sections():
-    # N is an exterior sentinel padded with zero coefficients.
+def sections(n=N):
+    # n is an exterior sentinel padded with zero coefficients.
     def voxel(i):
-        return i if 0 <= i < N else N
+        return i if 0 <= i < n else n
 
-    for poly, seq in partitions():
+    for poly, seq in partitions(n):
         assert seq
-        for shift in range(1 - len(seq), N + 1):
+        for shift in range(1 - len(seq), n + 1):
             x = shift - 1
             low = []
             high = []
-            for i in range(N):
+            for i in range(n):
                 low.append(voxel(x))
                 x += int(i in seq)
                 high.append(voxel(x))
@@ -101,29 +101,32 @@ def tensor():
     return result
 
 
-def inputs(planes):
+def inputs(planes, target=(89, 81)):
+    n = len(planes[0].before)
+    assert n in (11, 12)
+    num, den = target
     pmax = max(len(p.polygon) for p in planes)
-    vertices = np.zeros((len(planes), pmax, N + 1), np.int64)
+    vertices = np.zeros((len(planes), pmax, n + 1), np.int64)
     lengths = np.array([len(p.polygon) for p in planes], np.int64)
-    bands = np.empty((len(planes), 2, N + 1), np.int64)
+    bands = np.empty((len(planes), 2, n + 1), np.int64)
     for i, p in enumerate(planes):
         for j, (u, a, d) in enumerate(p.polygon):
             assert (S >> DEPTH) % d == 0
-            vertices[i, j, N] = a * (S // d)
+            vertices[i, j, n] = a * (S // d)
             for k, t in enumerate(p.sequence):
                 vertices[i, j, t] = (u + k * a - t * d) * (S // d)
         points = vertices[i, : lengths[i]]
         bands[i, 0] = points.min(axis=0)
         bands[i, 1] = points.max(axis=0)
-    assert np.all((0 <= bands[:, :, :N]) & (bands[:, :, :N] <= S))
-    assert np.all((S <= bands[:, :, N]) & (bands[:, :, N] <= N * S))
+    assert np.all((0 <= bands[:, :, :n]) & (bands[:, :, :n] <= S))
+    assert np.all((S <= bands[:, :, n]) & (bands[:, :, n] <= n * S))
     assert all(3 <= size <= pmax for size in lengths)
     ids = np.array([[p.before, p.after] for p in planes], np.int64)
     # Round slopes UP, then round the necessary axial length DOWN.
     targets = np.array(
         [
             [
-                isqrt(S * S * 89 * BINS**2 // (81 * (BINS**2 + i * i + j * j)))
+                isqrt(S * S * num * BINS**2 // (den * (BINS**2 + i * i + j * j)))
                 for j in range(BINS + 1)
             ]
             for i in range(BINS + 1)
@@ -159,13 +162,14 @@ def interval(a, b, c, d, l, r, u, v):
 
 @njit
 def reject(M, ids, targets, t, r, Y, Z):
-    a = (BINS * S + Y[0, N] - 1) // Y[0, N]
-    b = (BINS * S + Z[0, N] - 1) // Z[0, N]
+    n = len(M)
+    a = (BINS * S + Y[0, n] - 1) // Y[0, n]
+    b = (BINS * S + Z[0, n] - 1) // Z[0, n]
     goal = targets[a, b]
     for w in range(M.shape[-1]):
         low = 0
         high = 0
-        for i in range(N):
+        for i in range(n):
             y = ids[t, 0, i]
             u = ids[t, 1, i]
             z = ids[r, 0, i]
@@ -189,15 +193,16 @@ def reject(M, ids, targets, t, r, Y, Z):
 
 @njit
 def ranges(triangle, box):
-    for i in range(N + 1):
+    n = triangle.shape[1] - 1
+    for i in range(n + 1):
         box[0, i] = min(triangle[0, i], triangle[1, i], triangle[2, i])
         box[1, i] = max(triangle[0, i], triangle[1, i], triangle[2, i])
     best = -1
     key = 0
     for k in range(3):
         other = (k + 1) % 3
-        score = abs(triangle[k, N] - triangle[other, N])
-        for i in range(N):
+        score = abs(triangle[k, n] - triangle[other, n])
+        for i in range(n):
             score += 3 * abs(triangle[k, i] - triangle[other, i])
         if score > best:
             best = score
@@ -207,9 +212,10 @@ def ranges(triangle, box):
 
 @njit
 def screen(M, V, sizes, bands, ids, targets):
-    stack = np.empty((DEPTH + 2, 2, 3, N + 1), np.int64)
+    n = len(M)
+    stack = np.empty((DEPTH + 2, 2, 3, n + 1), np.int64)
     depths = np.empty(DEPTH + 2, np.int64)
-    boxes = np.empty((2, 2, N + 1), np.int64)
+    boxes = np.empty((2, 2, n + 1), np.int64)
     survivors = []
     unpruned = 0
     tests = 0
@@ -230,7 +236,7 @@ def screen(M, V, sizes, bands, ids, targets):
                         offset = j if not side else k
                         for point in range(3):
                             vertex = 0 if not point else offset + point - 1
-                            for i in range(N + 1):
+                            for i in range(n + 1):
                                 stack[0, side, point, i] = V[idx, vertex, i]
                     depths[0] = 0
                     top = 0
@@ -247,12 +253,12 @@ def screen(M, V, sizes, bands, ids, targets):
                             break
                         for side in range(2):
                             for p in range(3):
-                                for i in range(N + 1):
+                                for i in range(n + 1):
                                     stack[top + 1, side, p, i] = stack[top, side, p, i]
                         side = 0 if g > h else 1
                         p = u if side == 0 else v
                         q = (p + 1) % 3
-                        for i in range(N + 1):
+                        for i in range(n + 1):
                             mid = (stack[top, side, p, i] + stack[top, side, q, i]) // 2
                             stack[top, side, p, i] = mid
                             stack[top + 1, side, q, i] = mid

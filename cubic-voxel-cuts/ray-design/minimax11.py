@@ -7,7 +7,7 @@ from math import gcd
 
 import numpy as np
 
-from slab_screen import N, inputs, screen, sections, tensor
+from slab_screen import inputs, screen, sections, tensor
 
 ZERO = (0, 0, 0, 0, 0)
 ONE = (0, 0, 0, 0, 1)
@@ -64,39 +64,39 @@ def split(poly, w, flag):
     return {p: m for p, m, _ in neg} | cut, {p: m for p, m, _ in pos} | cut
 
 
-def above(p, y):
-    """Does the absolute Euclidean gap at this vertex exceed sqrt(89)/9?"""
+def above(p, y, target):
+    """Does the absolute Euclidean gap at this vertex exceed the proposed limit?"""
     _, a, _, b, d = p
     return (
-        81 * y * y * (a * a * (b * b + d * d) + b * b * d * d)
-        > 89 * a * a * b * b * d * d
+        target[1] * y * y * (a * a * (b * b + d * d) + b * b * d * d)
+        > target[0] * a * a * b * b * d * d
     )
 
 
-def exclude_signed(poly, forms, flag):
+def exclude_signed(poly, forms, flag, target):
     """Exclude the possibility that every oriented form is above threshold."""
     winners = set()
     for p in poly:
         scores = [dot(p, w) for w in forms]
         i = min(range(len(forms)), key=scores.__getitem__)
         y = scores[i]
-        assert y <= 0 or not above(p, y), (p, scores)
+        assert y <= 0 or not above(p, y, target), (p, scores)
         winners.add(i)
     if len(winners) == 1:
         return
     for w in forms:
-        if not any((y := dot(p, w)) > 0 and above(p, y) for p in poly):
+        if not any((y := dot(p, w)) > 0 and above(p, y, target) for p in poly):
             return
     i, j = sorted(winners)[:2]
     left, right = split(poly, sub(forms[i], forms[j]), flag)
     # Drop the larger form on each half: it cannot change the lower envelope.
     if left:
-        exclude_signed(left, forms[:j] + forms[j + 1 :], flag << 1)
+        exclude_signed(left, forms[:j] + forms[j + 1 :], flag << 1, target)
     if right:
-        exclude_signed(right, forms[:i] + forms[i + 1 :], flag << 1)
+        exclude_signed(right, forms[:i] + forms[i + 1 :], flag << 1, target)
 
 
-def exclude(poly, forms, flag):
+def exclude(poly, forms, flag, target):
     """If both signs could break the bound, split at zero before orienting."""
     oriented = []
     undecided = None
@@ -104,7 +104,7 @@ def exclude(poly, forms, flag):
         pos = neg = False
         for p in poly:
             y = dot(p, w)
-            if above(p, y):
+            if above(p, y, target):
                 if y < 0:
                     neg = True
                 else:
@@ -117,20 +117,20 @@ def exclude(poly, forms, flag):
     if undecided is not None:
         left, right = split(poly, undecided, flag)
         assert left and right
-        exclude(left, forms, flag << 1)
-        exclude(right, forms, flag << 1)
+        exclude(left, forms, flag << 1, target)
+        exclude(right, forms, flag << 1, target)
     else:
-        exclude_signed(poly, oriented, flag)
+        exclude_signed(poly, oriented, flag, target)
 
 
-def exact(M, left, right):
+def exact(M, left, right, target=(89, 81)):
     """Within a slab, the only non-affine term is min(Y crossing, Z crossing)."""
     p, S, _, Y, B = left
     q, T, _, Z, C = right
     poly = start(p, q)
     lines = []
     base = np.zeros((M.shape[-1], 5), np.int64)
-    for i in range(N):
+    for i in range(len(M)):
         u = (1, S.index(i), 0, 0, -i) if i in S else ZERO
         v = (0, 0, 1, T.index(i), -i) if i in T else ZERO
         a = M[i, Y[i], Z[i]]
@@ -144,7 +144,7 @@ def exact(M, left, right):
 
     def visit(P, m, j, flag):
         if j == len(lines):
-            exclude(P, list(map(tuple, m.tolist())), flag)
+            exclude(P, list(map(tuple, m.tolist())), flag, target)
             return 1
         u, v, h = lines[j]
         l, r = split(P, sub(u, v), flag)
