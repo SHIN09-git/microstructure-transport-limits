@@ -54,7 +54,7 @@ def solve(A, d):
     return [row[m : m + d] for row in r]
 
 
-def energy(mask, axes):
+def edge_solution(mask, axes):
     m, links, fixed = reduced(mask, axes)
     d = len(axes)
     A = [[0] * (m + d) for _ in range(m)]
@@ -81,7 +81,12 @@ def energy(mask, axes):
                 G[k][l] += x * y / N**3
     assert all(not any(row) for row in residual)
     solve(G, 0)  # all positive pivots, no right hand sides
-    return len(links), G
+    return len(links), G, z
+
+
+def energy(mask, axes):
+    count, G, _ = edge_solution(mask, axes)
+    return count, G
 
 
 def check():
