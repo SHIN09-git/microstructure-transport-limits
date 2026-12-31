@@ -31,17 +31,18 @@ def branches():
         yield j, data
 
 
-def eliminate(data):
+def elimination(data):
     """Each pivot is +/- 1, so back substitution preserves integrality."""
     history = []
+    checks = []
     while True:
         candidates = [
             (len(row), max(map(abs, row.values())), i)
-            for i, (row, l, h) in enumerate(data)
-            if row and l == h and any(abs(c) == 1 for c in row.values())
+            for i, (row, _, width) in enumerate(data)
+            if row and width == 0 and any(abs(c) == 1 for c in row.values())
         ]
         if not candidates:
-            return history, data
+            return history, data, checks
         count = Counter(i for row, _, _ in data for i in row)
         _, _, k = min(candidates)
         row, b, _ = data.pop(k)
@@ -49,7 +50,7 @@ def eliminate(data):
         sign = row.pop(j)
         history.append((j, sign, b, row))
         keep = []
-        for t, l, h in data:
+        for t, l, width in data:
             u = sign * t.pop(j, 0)
             if u:
                 for i, c in row.items():
@@ -57,11 +58,17 @@ def eliminate(data):
                     if not t[i]:
                         del t[i]
             if not t:
-                if not l <= u * b <= h:
-                    return None
+                checks.append((l - u * b, width))
             else:
-                keep.append((t, l - u * b, h - u * b))
+                keep.append((t, l - u * b, width))
         data = keep
+
+
+def eliminate(data):
+    pivots, rest, checks = elimination([(t, l, h - l) for t, l, h in data])
+    if all(-width <= b <= 0 for b, width in checks):
+        return pivots, [(t, l, l + w) for t, l, w in rest]
+    return None
 
 
 def options(data):
