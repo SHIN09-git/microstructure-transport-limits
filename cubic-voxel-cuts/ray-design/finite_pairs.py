@@ -12,6 +12,10 @@ N = 11
 POINTS = cells(N)
 CENTERS = cells(10)
 TRIANGLE = ((52, 225, 240, 497), (135, 153, 224, 227, 257, 315, 336, 341, 472, 486))
+FULL_GAP = (
+    (52, 225, 327, 420, 474),
+    (135, 153, 224, 227, 257, 315, 336, 384, 431, 472),
+)
 TETRAHEDRON = (
     (68, 281, 288, 322, 327, 463, 466, 481, 488),
     (
@@ -55,6 +59,9 @@ def seed(site_size):
 
 
 def instance(volume):
+    if volume == 258:
+        plus, minus = FULL_GAP
+        return build(3, [int(i in plus) - int(i in minus) for i in range(500)])
     assert volume in (252, 288, 312)
     size = 3 if volume == 252 else 4
     z = seed(size)
@@ -152,6 +159,7 @@ def verify():
     assert all(f[flip(p)] == -v for p, v in f.items())
     results = {
         252: [(0, 45, 167), (2, 46, 166)],
+        258: [(3, 41, 210), (0, 41, 176)],
         288: [(2, 70, 102), (0, 71, 99)],
         312: [(3, 67, 225), (0, 69, 207)],
     }
@@ -166,6 +174,12 @@ def verify():
         a, b = [set(POINTS) - x for x in pair]
         assert finite_s2(a) != finite_s2(b)
         print(count, got)
+    plus, minus = FULL_GAP
+    prior = build(
+        3, [int(i in plus and i != 327) - int(i in minus) for i in range(500)]
+    )
+    assert all(len(a) == 252 for a in prior)
+    assert [v[0] for v in profiles(prior)] == [2, 0]
     # At side 10 an inverted pair attains two. Zero padding works at larger sides.
     twin = [{p for p, t in f.items() if t == s} for s in (1, -1)]
     assert finite_s2(twin[0]) == finite_s2(twin[1])
