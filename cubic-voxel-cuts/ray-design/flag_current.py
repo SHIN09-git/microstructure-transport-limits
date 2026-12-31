@@ -33,6 +33,14 @@ def links(mask, include_edges=True):
             yield Link(p, q, d, True)
 
 
+def step(d, axis):
+    """Component indexed by 0,1,2 or dot product with an integral loading."""
+    if isinstance(axis, int):
+        return d[axis]
+    assert all(type(b) is int for b in axis)
+    return sum(a * b for a, b in zip(d, axis, strict=True))
+
+
 def trial(mask, arcs, axis, weight, scale):
     """Weighted graph elimination and integer rounding, followed by a tree correction."""
     adj = {p: {} for p in mask}
@@ -40,8 +48,8 @@ def trial(mask, arcs, axis, weight, scale):
     for p, q, d, edge in arcs:
         w = weight if edge else 1.0
         adj[p][q] = adj[q][p] = w
-        rhs[p] += d[axis] * w
-        rhs[q] -= d[axis] * w
+        rhs[p] += step(d, axis) * w
+        rhs[q] -= step(d, axis) * w
 
     steps = []
     while adj:
@@ -64,7 +72,7 @@ def trial(mask, arcs, axis, weight, scale):
     graph = defaultdict(list)
     for i, (p, q, d, edge) in enumerate(arcs):
         w = weight if edge else 1.0
-        val = round(scale * w * (d[axis] + potentials[q] - potentials[p]))
+        val = round(scale * w * (step(d, axis) + potentials[q] - potentials[p]))
         current.append(val)
         imbalance[p] += val
         imbalance[q] -= val
@@ -198,9 +206,15 @@ def flux(rank, axis=1, weight=0.001, scale=1 << 35):
     mask = high(rank_family()[rank])
     arcs = list(links(mask, weight > 0))
     current = trial(mask, arcs, axis, weight, scale)
+    return assess(mask, arcs, current, axis, scale)
+
+
+def assess(mask, arcs, current, axis, scale):
     faces, edge = loads(mask, arcs, current)
     vol = N**3
-    power = sum(j * d[axis] for (_, _, d, _), j in zip(arcs, current, strict=True))
+    power = sum(
+        j * step(d, axis) for (_, _, d, _), j in zip(arcs, current, strict=True)
+    )
     W2 = F(power, vol * scale) ** 2
     R = sum(cell_energy(faces[p], edge[p]) for p in mask)
     denom = 48 * (2 * local()[1] * scale) ** 2 * vol
