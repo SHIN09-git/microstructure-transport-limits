@@ -96,7 +96,10 @@ class Potential(NamedTuple):
 
 
 def potential(rank, axis=1, sweeps=26):
-    mask = high(rank_family()[rank])
+    return potential_on(high(rank_family()[rank]), axis, sweeps)
+
+
+def potential_on(mask, axis=1, sweeps=26):
     fixed, alt, G = prescribed(mask, axis)
     edges = Counter()
 
