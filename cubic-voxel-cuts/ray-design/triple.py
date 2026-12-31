@@ -54,9 +54,14 @@ def layout():
 
 
 def pair(label=55):
+    return decode(WORDS[label])
+
+
+def decode(word):
+    assert len(word) == 64 and set(word) <= {"0", "1"}
     plus, minus, keys, reps = layout()
     common = {}
-    for k, c in zip(reps, WORDS[label], strict=True):
+    for k, c in zip(reps, word, strict=True):
         common[k] = int(c)
         common[keys[k]] = 1 - int(c)
     fill = sum(
@@ -67,7 +72,10 @@ def pair(label=55):
 
 
 def verify_pair(label):
-    rows = pair(label)
+    return validate(pair(label), SIZES[label], label)
+
+
+def validate(rows, sizes, name):
     observations(N, rows)
     for i, b in enumerate(rows):
         m = high(b)
@@ -76,14 +84,14 @@ def verify_pair(label):
         assert {(y, z, x) for x, y, z in m} == m
         assert {(11 - x, 11 - y, z) for x, y, z in m} == m
         f = components(m)
-        assert Counter(len(g) for g, _ in f) == SIZES[label][i]
+        assert Counter(len(g) for g, _ in f) == sizes[i]
         if i:
             assert set(AXES) <= f[0][1]
         else:
             assert not any(w for _, w in f)
         e = components(m, 2)
         assert len(e) == 1
-        print("pair", label, "rank", 3 * i, "sizes", SIZES[label][i])
+        print("pair", name, "rank", 3 * i, "sizes", sizes[i])
     return rows
 
 
