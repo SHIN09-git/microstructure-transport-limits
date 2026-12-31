@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>投影相同，电流怎么走？ · 12³ 体素实验台</title>
+<style>
+:root {
+  --ink:#132c40; --muted:#506878; --paper:#f3f5f3; --line:#cdd8db; --soft:#e9f0f1;
+  --a:#176d86; --b:#c44724; --shared:#91a7b6; --gold:#efa91b;
+  font:16px/1.6 system-ui,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;
+  color:var(--ink); background:var(--paper); font-variant-numeric:tabular-nums;
+}
+* {box-sizing:border-box}
+body,h1,h2,h3,p,figure,dl,dd {margin:0}
+main,footer {max-width:1184px;margin:auto;padding:0 32px}
+header {padding:26px 0 19px;display:flex;align-items:end;justify-content:space-between;gap:20px}
+.brand {display:flex;gap:9px;align-items:center;color:var(--a);font-weight:680;font-size:.8rem;letter-spacing:.1em}
+h1 {font-size:clamp(1.78rem,3vw,2.42rem);letter-spacing:-.035em;line-height:1.25;margin:8px 0 6px}
+h2 {font-size:1.28rem;letter-spacing:-.02em;line-height:1.35}
+h3 {font-size:1rem}
+p,.small {color:var(--muted);font-size:.91rem}
+strong {font-weight:690}
+.mono,output,.num {font-family:ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+button,input,select {font:inherit;color:inherit;margin:0;max-width:100%}
+button,select,input[type=number] {border:1px solid #adbec5;background:white;font-size:.9rem;border-radius:6px;padding:6px 11px;min-height:36px}
+button,select {cursor:pointer}
+button:hover,select:hover {background:var(--soft)}
+button:disabled,select:disabled {color:var(--muted);cursor:default;opacity:.6}
+button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible {outline:3px solid #bc8112;outline-offset:3px}
+button[aria-pressed=true],button.primary {background:var(--ink);border-color:var(--ink);color:white}
+button.primary:hover {background:var(--a)}
+input[type=range] {accent-color:var(--a);cursor:pointer;width:145px;vertical-align:middle}
+input[type=number] {width:78px}
+label,.stack {display:inline-flex;align-items:center;gap:8px;font-size:.875rem}
+[hidden] {display:none!important}
+.wrap {display:flex;align-items:center;flex-wrap:wrap;gap:8px 13px}
+.stack {flex-direction:column;align-items:stretch;gap:4px}
+.stack>span {color:var(--muted);font-size:.84rem}
+#group {font-size:.98rem;min-width:248px;min-height:43px;background:#fff;font-weight:650}
+.pair {display:grid;grid-template-columns:1fr 1fr;gap:0}
+.panel {background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:17px}
+.panelbar,.toolrow,.heading {display:flex;gap:10px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.panelbar {background:#fbfcfb;padding:12px 18px;border-bottom:1px solid var(--line)}
+.toolrow {padding:14px 0}
+.switches {display:inline-flex;flex-wrap:wrap;gap:4px}
+.switches button {border-color:transparent;background:transparent;font-weight:560}
+.switches button[aria-pressed=true] {background:var(--ink);color:white}
+.switches button:hover:not([aria-pressed=true]) {background:var(--soft)}
+#options {min-height:36px}
+#orientation {font-size:.8rem;min-width:71px;color:var(--muted)}
+button.reset {font-size:.84rem;padding:4px 10px;border-color:var(--line)}
+#desc {font-size:.93rem;color:var(--ink);max-width:790px}
+figure {min-width:0;position:relative;padding:16px 20px 10px}
+figure+figure {border-left:1px solid var(--line)}
+.a {--side:var(--a);color:var(--a)}
+.b {--side:var(--b);color:var(--b)}
+figcaption {display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;justify-content:space-between}
+figcaption b,.sample {font:bold 1.19rem ui-monospace,Consolas,monospace}
+.sample {color:var(--side);background:white;min-height:36px;padding:4px 8px}
+.rank {font-size:.9rem;font-weight:630}
+canvas {display:block;width:100%;height:clamp(298px,30vw,382px);touch-action:none;cursor:grab}
+canvas.flat {cursor:crosshair;touch-action:manipulation}
+canvas:active {cursor:grabbing}
+.meta {color:var(--muted);font-size:.83rem;line-height:1.55;text-align:center;min-height:27px}
+#legend {display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;justify-content:center;padding:8px 12px 12px;font-size:.84rem;color:var(--muted)}
+.key:before {content:"";display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px;background:var(--key)}
+.ramp {display:inline-block;background:linear-gradient(to right,#f0f6f7,#075574);width:96px;height:11px;border-radius:2px;margin:0 8px}
+#hint {border-top:1px solid var(--line);background:#f5f8f8;padding:10px 18px;min-height:42px;font-size:.88rem;text-align:center;color:var(--ink)}
+.tiles {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 18px}
+.tiles>div {padding:3px 19px;border-left:1px solid #bdcbd0}
+.tiles>div:first-child {border:none;padding-left:3px}
+dt {color:var(--muted);font-size:.82rem}
+dd {font-size:1.35rem;letter-spacing:-.02em;font-weight:670;line-height:1.5}
+dd small {font-size:.83rem;font-weight:400}
+article {padding:21px 24px}
+article p {margin-top:9px}
+#cert {background:#153346;border-color:#153346;color:white}
+#cert p {color:#d4e0e5}
+.bands {display:grid;grid-template-columns:1fr 1.65fr 1fr;margin-top:16px;text-align:center;border-radius:6px;overflow:hidden}
+.bands>div {display:grid;gap:1px;align-content:center;padding:12px 6px}
+.bands b {font-size:1.09rem}
+.bands span {font-size:.83rem}
+.weak {background:#1b7188}
+.cross {background:repeating-linear-gradient(135deg,#264759 0px,#264759 6px,#2b4d60 6px,#2b4d60 9px)}
+.strong {background:#ad421f}
+.controls {padding:13px 0 10px;align-items:end}
+.counts {display:flex;flex-wrap:wrap;gap:15px;align-items:baseline;margin-top:5px;border-top:1px solid var(--line);padding-top:12px}
+#count {color:var(--a);font-size:1.5rem}
+#planNote {margin-top:3px}
+#sites {margin:12px 0 0;max-height:168px;overflow:auto;display:flex;flex-wrap:wrap;gap:6px;padding:4px}
+#sites button {font-family:ui-monospace,Consolas,monospace;font-size:.85rem;padding:5px 8px;min-height:32px}
+#sites button.hit {color:var(--a);border-color:#75a4b2;background:#edf6f9}
+#sites button:hover {background:#ffe9bb;color:var(--ink)}
+#rayRows {display:grid;gap:10px;margin:12px 0 9px}
+.rayrow {display:grid;grid-template-columns:78px 1fr 86px;align-items:center;gap:10px;font:.95rem ui-monospace,Consolas,monospace}
+.track {height:25px;background:#eaf0f3;position:relative;border-radius:3px;overflow:hidden}
+.track .run {height:100%;position:absolute;top:0;background:var(--side,#54778b)}
+.track:after {content:"";position:absolute;inset:0;background:linear-gradient(to right,#ffffffb0 1px,transparent 1px);background-size:8.333333%}
+.rayrow output {text-align:right}
+#rayEq {margin-top:9px;color:var(--ink);font-size:.94rem}
+.offset {display:flex;align-items:center;gap:7px}
+.offset output {min-width:3.18rem}
+#gap {font-weight:650;color:var(--ink)}
+details {border-top:1px solid var(--line);margin-top:15px;padding-top:11px}
+summary {cursor:pointer;font-size:.94rem;font-weight:650}
+summary::marker {color:var(--a)}
+footer {padding-bottom:38px;display:flex;justify-content:space-between;gap:15px}
+footer p {font-size:.8rem}
+@media(max-width:850px){
+  main,footer {padding-left:17px;padding-right:17px}
+  header {align-items:stretch;flex-direction:column;gap:12px;padding-bottom:5px}
+  header .stack {display:flex;flex-direction:row;align-items:center}
+  #group {min-width:0;flex:1}
+  #desc {width:100%}
+  .tiles {grid-template-columns:1fr 1fr;row-gap:12px}
+  .tiles>div:nth-child(3) {padding-left:3px;border:none}
+  .tiles>div {padding:0 10px}
+  .meta {font-size:.8rem}
+  figure {padding:13px 9px}
+  .panelbar {padding:10px 12px}
+  article {padding:17px}
+  canvas {height:clamp(215px,38vw,292px)}
+}
+@media(max-width:540px){
+  main,footer {padding-left:10px;padding-right:10px}
+  header {padding:20px 4px 0}
+  .toolrow {padding:11px 4px}
+  p,.small,#desc {font-size:.86rem}
+  h1 {font-size:1.7rem}
+  h2 {font-size:1.11rem}
+  .wrap {gap:7px 9px}
+  .panelbar {padding:9px 8px;gap:8px}
+  .switches {display:grid;grid-template-columns:repeat(4,1fr);width:100%}
+  .switches button {font-size:.83rem;padding:5px 2px}
+  figure {padding:9px 4px}
+  figcaption {flex-direction:column;align-items:center;gap:3px}
+  .rank,.meta {font-size:.75rem}
+  .meta {padding:0 3px;min-height:0}
+  canvas {height:45vw}
+  #legend {gap:4px 12px;font-size:.75rem;padding:4px 6px 10px}
+  #hint {text-align:left;padding:9px 12px;font-size:.81rem}
+  .tiles {padding:0 5px}
+  dt {font-size:.74rem}
+  dd {font-size:1.12rem}
+  article {padding:15px 12px}
+  .bands {grid-template-columns:1fr 1.25fr 1fr}
+  .bands span {font-size:.74rem}
+  .bands b {font-size:.84rem}
+  .bands>div {padding:10px 4px}
+  .rayrow {grid-template-columns:54px 1fr 58px;gap:6px;font-size:.8rem}
+  input[type=range] {width:122px}
+  .offset {width:100%}
+  .offset input {flex:1}
+  #orientation {display:none}
+  .controls .stack:first-child {width:100%}
+  footer {flex-direction:column;gap:5px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+  <div class="brand"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path fill="#1a748d" d="M1 7 12 1 23 7 12 13Z"/><path fill="#9cb3be" d="M1 8 11.5 14V25L1 19Z"/><path fill="#c44724" d="M13 14 23 8V19L13 25Z"/></svg>计算材料学 · 12³ 体素实验台</div>
+  <h1>投影相同，电流怎么走？</h1>
+  <p>每格边长为 1。高相指电导率较高的那一相。</p>
+</div>
+<label class="stack"><span>样品组</span><select id="group">
+  <option value="W73">W73 · 电导率排序反转</option>
+  <option value="R">R · 四种贯通维数</option>
+  <option value="F1">F1 · 两相各自连成一块</option>
+  <option value="T55">T55 · 三轴短路径</option>
+  <option value="T29">T29 · 分量大小相同</option>
+  <option value="T41">T41 · 分量大小相同</option>
+  <option value="L">L · 同一材料的三种配准</option>
+</select></label>
+</header>
+<div class="toolrow"><p id="desc"></p><button type="button" id="exportV">导出整组体素 CSV</button></div>
+<section class="panel" id="viewer" aria-label="样品对照">
+  <div class="panelbar">
+    <div class="switches" aria-label="显示方式" role="group">
+      <button data-view="solid" aria-pressed="true">立体</button>
+      <button data-view="slice" aria-pressed="false">切片</button>
+      <button data-view="proj" aria-pressed="false">投影</button>
+      <button data-view="path" aria-pressed="false">贯通路径</button>
+    </div>
+    <div class="wrap" id="options">
+      <label id="showDiff"><input id="diffOnly" type="checkbox">只看差异</label>
+      <label id="sliceControl" hidden>切片 x <input type="range" id="slice" min="0" max="11" value="0" step="1"><output for="slice" id="layerNo">0</output></label>
+      <label id="dirControl" hidden>投影方向<select id="dir"></select></label>
+      <label id="axisControl" hidden>绕行方向<select id="axis"><option>x</option><option>y</option><option>z</option></select></label>
+      <span class="mono" id="orientation"></span>
+      <button class="reset" id="reset">复位视角</button>
+    </div>
+  </div>
+  <div class="pair">
+    <figure class="a">
+      <figcaption><label><b id="name0"></b><select class="sample" id="pick0" aria-label="左侧样品"></select></label><span id="rank0" class="rank"></span></figcaption>
+      <canvas id="view0" tabindex="0" aria-label="左侧样品图"></canvas><div id="info0" class="meta"></div>
+    </figure>
+    <figure class="b">
+      <figcaption><label><b id="name1"></b><select class="sample" id="pick1" aria-label="右侧样品"></select></label><span id="rank1" class="rank"></span></figcaption>
+      <canvas id="view1" tabindex="0" aria-label="右侧样品图"></canvas><div id="info1" class="meta"></div>
+    </figure>
+  </div>
+  <div id="legend"></div>
+  <div id="hint" aria-live="polite"></div>
+</section>
+<dl class="tiles">
+  <div><dt>高相格数 · 每件共 1,728 格</dt><dd id="vol"></dd></div>
+  <div><dt>相标签不同的位置</dt><dd id="difference"></dd></div>
+  <div><dt>13 幅投影中读数不同的格线</dt><dd id="mismatch"></dd></div>
+  <div><dt>2×2×2 频数不同的图案</dt><dd id="bins"></dd></div>
+</dl>
+<article class="panel" id="cert">
+  <h2>两相电导率之比相同时，哪件更导电？</h2>
+  <p>把高相电导率定为 1，低相定为 1/ρ。W73 的两件都是各向同性材料。K₀ 和 K₃ 分别是左、右样品的周期有效电导率。</p>
+  <div class="bands">
+    <div class="weak"><span>1 &lt; ρ ≤ 1.2</span><b>K₀ &gt; K₃</b></div>
+    <div class="cross"><span>1.2 &lt; ρ &lt; 3,600</span><b>至少相等一次</b></div>
+    <div class="strong"><span>ρ ≥ 3,600</span><b>K₃ &gt; K₀</b></div>
+  </div>
+  <p>两端区间由连续场的上下界确定。中间区间内至少有一个交点，位置和总个数待定。色带只划分结论范围，宽度不按数值比例。</p>
+</article>
+<article class="panel" id="probes">
+  <div class="heading"><h2>补测哪些格子？</h2><button id="exportP" class="primary">导出测点 CSV</button></div>
+  <p>已知 13 幅精确投影和完整周期三点表。每个位置只能读一次，漏读的位置已知。下列方案在看到数据前即可固定，适用于任意 12³ 二元样品。</p>
+  <div class="wrap controls">
+    <label class="stack"><span>要确定的对象和测点范围</span><select id="layout">
+      <option value="single">确定到周期平移 · 单格</option>
+      <option value="compact">恢复原点 · 最紧凑的四格</option>
+      <option value="box">恢复原点 · 整盒可测</option>
+      <option value="skin">恢复原点 · 仅外表层</option>
+      <option value="sheet">恢复原点 · 只读一个切片</option>
+    </select></label>
+    <label class="stack" id="singleControl"><span>从 288 格中任选一格</span><select id="singlePos"></select></label>
+    <label class="stack" hidden id="sheetControl"><span>切片 x</span><select id="sheet"></select></label>
+    <label class="stack" hidden id="errControl"><span>最多读错</span><input id="errors" type="number" min="0" max="1000" value="0" step="1"></label>
+    <label class="stack" hidden id="missControl"><span>最多漏读</span><input id="missing" type="number" min="0" max="1000" value="0" step="1"></label>
+    <button id="tryOne">试试读错一格</button>
+  </div>
+  <div class="counts" aria-live="polite"><strong id="count"></strong><span id="distance"></span></div>
+  <p id="planNote"></p>
+  <div id="sites" aria-label="所选测点"></div>
+  <details id="decodeBox">
+    <summary>用本组样品模拟读数</summary>
+    <div class="wrap controls"><label>模拟样品<select id="source"></select></label><button id="simulate">按上限加入误读和漏读</button></div>
+    <p id="decode"></p>
+    <p>先选测点上与它最相近的另一件，优先把差异位置漏掉或读成另一件的标签。判定时只比较未漏读的位置。这个例子演示一种有意干扰，最少读数的保证来自全部 59 种差阵的核验。</p>
+  </details>
+</article>
+<article class="panel" id="ray">
+  <div class="heading"><h2>加测一条直线</h2><button class="reset" id="rayReset">恢复最优位置</button></div>
+  <p id="rayEq" class="mono"></p>
+  <p>滑动两个截距，观察直线穿过高相的总长度。下图横向是 0 到 12 的 x 坐标，彩色段是高相。右侧数字按实际空间长度计算，单位为格长。</p>
+  <div class="wrap controls">
+    <label class="offset">偏移 u<input id="u" type="range" min="-50" max="50" step="1" value="0"><output id="uv" for="u">0.00</output></label>
+    <label class="offset">偏移 v<input id="v" type="range" min="-50" max="50" step="1" value="0"><output id="vv" for="v">0.00</output></label>
+  </div>
+  <div id="rayRows"></div>
+  <p id="gap" aria-live="polite"></p><p id="rayNote"></p>
+</article>
+<article class="panel">
+  <h2>从局部图案到周期贯通</h2>
+  <p id="motif"></p>
+  <details>
+    <summary>读图与复算说明</summary>
+    <p><strong>边界。</strong>坐标从 0 到 11。投影和射线都在有限盒内计算。计数、连通性和电导率按三个方向周期延拓。每个方向上的格线都按位置配准，投影不跨边界绕回。</p>
+    <p><strong>路径。</strong>只有两格共用完整面才能迈出一步。起点到其相邻周期像的最短路径在最大高相分量中搜索，折回一盒显示。跨出盒子的路径从对面接回。贯通维数指独立绕行方向的数目，也等于低相电导率趋于零时的有效张量秩。</p>
+    <p><strong>统计。</strong>每件有 1,728 个周期小块起点，固定坐标顺序的 2×2×2 图案共 256 种。浏览器直接从体素重算投影、小块、四点计数和弦长。三点表、候选数上限、电导率界和测点最优性的证明及程序在同目录研究笔记中。</p>
+    <p><strong>限制。</strong>这里展示的是事先构造的二相模型。单格结论要求底层投影和三点表精确，也要求知道格子的配准坐标。测点可区分候选，但不提供一般的快速重建算法。弦长随偏移的显示是数值演示。</p>
+  </details>
+</article>
+</main>
+<footer><p>计算材料学研究 · 微结构识别与周期输运</p><p>7 组 · 17 件样品 · 可离线使用</p></footer>
+<noscript>请在浏览器中启用 JavaScript，才能从样品坐标生成视图。</noscript>
+<script>
+"use strict";
+const DATA = /*VOXELS*/;
+const $ = id => document.getElementById(id);
+const N = 12, SIZE = N**3, XYZ = 'xyz', TAU = Math.PI*2;
+const colors = ['#176d86','#c44724'];
+const groupNotes = {
+  W73:'两件的 13 幅投影、周期三点表和全部 2×2×2 图案频数相同。两件各有 73 个高相分量，只有右侧能沿三个轴贯通。',
+  R:'四件的 13 幅投影和周期两点表相同。高相能独立绕行的方向数从 0 到 3。可切换左右两件对照。本组不满足三点判别的条件。',
+  F1:'两件的投影和周期三点表相同。两相在周期盒内都各连成一块，左侧高相却不能到达自身的非零周期像。',
+  T55:'两件的投影和周期三点表相同。右侧沿三个轴分别绕行一周，在最大高相分量内各只需 14 步。',
+  T29:'即使同时匹配投影、周期三点表和两相各自的分量大小，仍可有三个方向的贯通差别。',
+  T41:'两件的投影、周期三点表和两相各自的分量大小相同。右侧最大高相分量含 740 格。',
+  L:'三个配准解来自同一周期材料的连续平移。它们的投影和周期三点表相同。试试恢复原点的测点方案。'
+};
+const ids = Array.from({length:SIZE},(_,i)=>i);
+const xyz = i => [Math.floor(i/144),Math.floor(i/12)%12,i%12];
+const point = ids.map(xyz);
+const at = (x,y,z) => 144*x+12*y+z;
+const wrap = v => ((v%N)+N)%N;
+const cyclic = p => at(...p.map(wrap));
+const unpack = hex => Uint8Array.from(ids,i=>(parseInt(hex[431-(i>>2)],16)>>(i&3))&1);
+const dot = (a,b) => a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const offsets = Array.from({length:8},(_,i)=>[i>>2,(i>>1)&1,i&1]);
+const plus = (p,d) => p.map((x,k)=>x+d[k]);
+const caption = p => '('+p.join(', ')+')';
+const asLabel = x => x ? '高相' : '低相';
+const sum = a => a.reduce((x,y)=>x+y,0);
+const countDiff = (a,b) => a.reduce((s,v,i)=>s+Number(v!==b[i]),0);
+const ui = {group:'W73', picks:[0,1], view:'solid', az:.79, el:.54, selected:null, sites:[]};
+const rows = () => DATA.groups[ui.group];
+const pair = () => ui.picks.map(i=>rows()[i]);
+const isFlat = () => ['slice','proj'].includes(ui.view);
+const dirs = DATA.directions;
+function option(el, value, text) {el.add(new Option(text,value))}
+dirs.forEach((d,k)=>option($('dir'),k,caption(d)));
+for (let i=0;i<N;i++) option($('sheet'),i,'x = '+i);
+$('sheet').value='1';
+function properties(row) {
+  row.a=unpack(row.mask);
+  row.cells=ids.filter(i=>row.a[i]);
+  row.hist=new Uint16Array(256);
+  row.n4=0;
+  for (const p of point) {
+    const bit = d=>row.a[cyclic(plus(p,d))];
+    row.hist[sum(offsets.map((d,j)=>bit(d)<<j))]++;
+    row.n4+=Number(DATA.motif.every(bit));
+  }
+}
+Object.values(DATA.groups).flat().forEach(properties);
+const [w0,w3]=DATA.groups.W73;
+for (const i of ids) if (w0.a[i]!==w3.a[i]) option($('singlePos'),i,caption(point[i]));
+$('singlePos').value=unpack(DATA.single).indexOf(1);
+// Finite line indices. Zero-count lines meeting the box are retained.
+const grid = dirs.map(d=>{
+  const i=d.indexOf(1), [j,k]=[0,1,2].filter(t=>t!==i);
+  const coord=point.map(p=>[p[j]-p[i]*d[j],p[k]-p[i]*d[k]]);
+  const lo=[0,1].map(a=>Math.min(...coord.map(t=>t[a])));
+  const hi=[0,1].map(a=>Math.max(...coord.map(t=>t[a])));
+  const w=hi[0]-lo[0]+1,h=hi[1]-lo[1]+1;
+  const address=coord.map(([u,v])=>(u-lo[0])+w*(hi[1]-v));
+  const lines=new Uint8Array(w*h);
+  address.forEach(a=>lines[a]++);
+  const formula=t=>XYZ[t]+([' + ','',' − '][d[t]+1])+(d[t] ? XYZ[i] : '');
+  return {w,h,lo,hi,lines,address,axes:[formula(j),formula(k)]};
+});
+function projection(row,k) {
+  const g=grid[k], result=new Uint8Array(g.w*g.h);
+  row.cells.forEach(i=>result[g.address[i]]++);
+  return result;
+}
+function updateStats() {
+  const [a,b]=pair();
+  const bad=sum(dirs.map((_,k)=>countDiff(projection(a,k),projection(b,k))));
+  const total=sum(grid.map(g=>g.lines.filter(Boolean).length));
+  $('vol').textContent=a.cells.length+' · '+(100*a.cells.length/SIZE).toFixed(2)+'%';
+  $('difference').textContent=countDiff(a.a,b.a);
+  $('mismatch').innerHTML=bad+' <small>/ '+total.toLocaleString('en-US')+'</small>';
+  $('bins').innerHTML=countDiff(a.hist,b.hist)+' <small>/ 256</small>';
+  $('motif').textContent='以每格为起点，检查相对位置 (0,0,0)、(2,0,0)、(1,1,0)、(1,1,1) 是否都在高相。'
+    +a.name+' 命中 '+a.n4+' 次，'+b.name+' 命中 '+b.n4+' 次。'
+    +(ui.group==='W73' ? '这四点的最大间距恰好是 2。更小直径的任何图案都会落在一个 2×2×2 窗口里，两件的这类计数都相同。' : '');
+}
+function changeGroup() {
+  ui.group=$('group').value;
+  ui.picks=[0,rows().length-1];
+  ui.selected=null;
+  $('desc').textContent=groupNotes[ui.group];
+  $('cert').hidden=ui.group!=='W73';
+  $('probes').hidden=ui.group==='R';
+  $('ray').hidden=ui.group==='L';
+  document.querySelector('[data-view="path"]').disabled=ui.group==='L';
+  if (ui.group==='L' && ui.view==='path') ui.view='solid';
+  if (ui.group==='L' && $('layout').value==='single') $('layout').value='compact';
+  if (ui.group==='R') $('axis').value='z';
+  $('u').value=$('v').value=0;
+  for (const id of ['pick0','pick1','source']) {
+    const el=$(id);
+    el.replaceChildren();
+    rows().forEach((r,i)=>option(el,i,r.name));
+  }
+  selectPair();
+}
+function selectPair() {
+  pair().forEach((r,k)=>{
+    const sel=$('pick'+k);
+    sel.value=ui.picks[k];
+    sel.hidden=rows().length===2;
+    $('name'+k).hidden=!sel.hidden;
+    $('name'+k).textContent=r.name;
+    $('rank'+k).textContent=r.rank===null ? '平移位置 '+ui.picks[k] : '贯通维数 '+r.rank+' · '+(Object.keys(r.paths).join(' / ')||'无绕行');
+  });
+  updateStats();
+  updatePlan();
+  rays();
+  changeView(ui.view);
+}
+$('group').onchange=changeGroup;
+[0,1].forEach(k=>{
+  $('pick'+k).onchange=()=>{
+    const i=Number($('pick'+k).value);
+    if (i===ui.picks[1-k]) ui.picks[1-k]=ui.picks[k];
+    ui.picks[k]=i;
+    selectPair();
+  };
+});
+// Synchronous orthographic views. Sort voxels back-to-front and cull hidden faces.
+const palette = {
+  a:['#0e536b','#227993','#3895aa'],
+  b:['#a53517','#d35c36','#ed875c'],
+  c:['#728c9e','#90a8b9','#b5c9d4']
+};
+const rad=x=>Math.round(x*180/Math.PI);
+function scene(canvas) {
+  const w=canvas.clientWidth,h=canvas.clientHeight;
+  const ratio=Math.max(1,Math.min(3,window.devicePixelRatio||1));
+  const m=Math.round(w*ratio),n=Math.round(h*ratio);
+  if (canvas.width!==m || canvas.height!==n) {canvas.width=m;canvas.height=n}
+  const ctx=canvas.getContext('2d',{alpha:false});
+  ctx.setTransform(ratio,0,0,ratio,0,0);
+  ctx.fillStyle='#ffffff';ctx.fillRect(0,0,w,h);
+  return {ctx,w,h};
+}
+function polygon(ctx, points, color, border, width=1, close=true) {
+  ctx.beginPath();
+  points.forEach(([x,y],i)=>i ? ctx.lineTo(x,y) : ctx.moveTo(x,y));
+  if (close) ctx.closePath();
+  if (color) {ctx.fillStyle=color;ctx.fill()}
+  if (border) {ctx.lineWidth=width;ctx.strokeStyle=border;ctx.stroke()}
+}
+const stroke=(ctx,a,b,color,width=1)=>polygon(ctx,[a,b],null,color,width,false);
+function textAt(ctx,t,x,y,sz=12,color='#526878',align='center') {
+  ctx.fillStyle=color;ctx.font=sz+'px system-ui,"Microsoft YaHei",sans-serif';
+  ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y);
+}
+function solid(v,r,other,k) {
+  const {ctx,w,h}=v, a=ui.az, e=ui.el;
+  const ca=Math.cos(a), sa=Math.sin(a), ce=Math.cos(e), se=Math.sin(e);
+  const H=[sa,-ca,0], V=[-se*ca,-se*sa,ce], front=[ce*ca,ce*sa,se];
+  const scale=Math.min(w,h)/(w<240 ? 21.6 : 22.2);
+  function screen(p) {
+    const v=p.map(c=>c-6);
+    return [w/2+scale*dot(H,v),h/2-scale*dot(V,v)];
+  }
+  ctx.lineJoin='round';
+  const edge=[];
+  for (let d=0;d<3;d++) {
+    const j=(d+1)%3,l=(d+2)%3;
+    for (const x of [0,N]) for (const y of [0,N]) {
+      const p=[0,0,0];p[j]=x;p[l]=y;
+      const q=p.slice();q[d]=N;
+      const line=[screen(p),screen(q)];
+      edge.push(line);
+      stroke(ctx,...line,'#bccdd5',1);
+    }
+  }
+  const route=ui.view==='path';
+  const trail=r.paths[$('axis').value];
+  const allowed=route ? new Set((trail||[]).map(cyclic)) : null;
+  const show=i=>route ? allowed.has(i) : r.a[i] && (!$('diffOnly').checked || !other.a[i]);
+  const order=r.cells.filter(show).sort((x,y)=>dot(point[x],front)-dot(point[y],front));
+  const sign=front.map(t=>t>=0 ? 1 : -1);
+  const faces=sign.map((sgn,d)=>{
+    const j=(d+1)%3,l=(d+2)%3;
+    return [[0,0],[1,0],[1,1],[0,1]].map(([x,y])=>{
+      const p=[0,0,0];p[d]=sgn===1 ? 1 : 0;p[j]=x;p[l]=y;return p;
+    });
+  });
+  for (const i of order) {
+    const p=point[i];
+    const pal=route || !other.a[i] ? (k===0?palette.a:palette.b) : palette.c;
+    for (let d=0;d<3;d++) {
+      const q=p.slice();q[d]+=sign[d];
+      if (q[d]>=0 && q[d]<12 && show(at(...q))) continue;
+      const face=faces[d].map(off=>screen(plus(p,off)));
+      polygon(ctx,face,pal[d],'rgba(255,255,255,.65)',w<225 ? .43 : .65);
+    }
+  }
+  if (route) {
+    if (!trail) {
+      ctx.fillStyle='rgba(255,255,255,.91)';ctx.fillRect(0,h/2-16,w,32);
+      textAt(ctx,'沿 '+$('axis').value+' 无贯通路径',w/2,h/2,w<240?12:15);
+    }
+    for (const line of edge) stroke(ctx,...line,'#b7cbd455',.65);
+  }
+  if (w>=270) {
+    const origin=[32,h-29];
+    for (let j=0;j<3;j++) {
+      stroke(ctx,origin,[32+18*H[j],h-29-18*V[j]],'#658390',1.5);
+      textAt(ctx,XYZ[j],32+25*H[j],h-29-25*V[j],11,'#334d61');
+    }
+  }
+  return route ? (trail ? '最大分量内最短绕行 · '+(trail.length-1)+' 步' : '没有到相邻周期像的共面路径')
+    : '高相分量 '+r.components+' 个 · 最大 '+r.maxSize+' 格';
+}
+const maps=[];
+function flat(v,r,other,k) {
+  const {ctx,w,h}=v, proj=ui.view==='proj';
+  const di=Number($('dir').value), x=Number($('slice').value);
+  const g=proj ? grid[di] : {w:N,h:N,lo:[0,0],hi:[11,11],axes:['y','z']};
+  const val=proj ? projection(r,di):null;
+  const tiny=w<260, pad=tiny ? 20 : 25, sz=tiny ? 9 : 11;
+  const s=Math.min((w-2*pad)/g.w,(h-2*pad)/g.h);
+  const left=(w-s*g.w)/2,top=(h-s*g.h)/2;
+  maps[k]={s,left,top,g,val};
+  const labels=(n,lo,step)=>Array.from({length:n},(_,i)=>i).filter(i=>s>=18||i===0||i===n-1||((lo+i*step)%4===0 && i>1 && i<n-2));
+  for (const u of labels(g.w,g.lo[0],1)) textAt(ctx,g.lo[0]+u,left+(u+.5)*s,top+g.h*s+11,sz);
+  for (const j of labels(g.h,g.hi[1],-1)) textAt(ctx,g.hi[1]-j,left-4,top+(j+.5)*s,sz,'#526878','right');
+  const index=(u,j)=>at(x,u,11-j);
+  for (let j=0;j<g.h;j++) for (let u=0;u<g.w;u++) {
+    const ix=j*g.w+u, px=left+s*u,py=top+s*j;
+    if (proj && !g.lines[ix]) continue;
+    let fill;
+    if (proj) {
+      const f=val[ix]/12;
+      fill='rgb('+[240-233*f,246-161*f,247-131*f].map(Math.round).join(',')+')';
+    } else {
+      const i=index(u,j);
+      fill=!r.a[i] ? '#edf2f4' : other.a[i] ? '#91a7b6' : colors[k];
+    }
+    ctx.fillStyle=fill;ctx.fillRect(px,py,s-.7,s-.7);
+    if (proj && s>14) textAt(ctx,val[ix],px+s/2,py+s/2,sz,val[ix]>6?'white':'#173446');
+  }
+  if (ui.selected!==null) {
+    const d=ui.selected, i=proj?d%g.w:point[d][1], j=proj?Math.floor(d/g.w):11-point[d][2];
+    ctx.lineWidth=3;ctx.strokeStyle='#efaa18';
+    ctx.strokeRect(left+i*s+.4,top+j*s+.4,s-1.5,s-1.5);
+    ctx.lineWidth=1;ctx.strokeStyle='#3b310c';if (s>6) ctx.strokeRect(left+i*s+2,top+j*s+2,s-4.5,s-4.5);
+  }
+  return proj ? '横轴 '+g.axes[0]+' · 纵轴 '+g.axes[1]+' · '+g.lines.filter(Boolean).length+' 条格线'
+    : '横轴 y · 纵轴 z · 本层高相 '+sum(r.a.slice(x*144,(x+1)*144))+' 格';
+}
+function legendKey(t,c) {return '<span class="key" style="--key:'+c+'">'+t+'</span>'}
+function hint() {
+  const [a,b]=pair(),sel=ui.selected;
+  if (ui.view==='slice' && sel!==null) {
+    return '坐标 '+caption(point[sel])+'　'+a.name+' 为'+asLabel(a.a[sel])+'，'+b.name+' 为'+asLabel(b.a[sel])+'。';
+  }
+  if (ui.view==='proj' && sel!==null) {
+    const {g,val}=maps[0];
+    return '格线 '+caption([sel%g.w+g.lo[0],g.hi[1]-Math.floor(sel/g.w)])+' 共 '+g.lines[sel]+' 格。两件高相计数分别为 '+val[sel]+' 和 '+maps[1].val[sel]+'。';
+  }
+  return {
+    solid:'拖动任一立方体或按方向键同步旋转。只显示高相，勾选“只看差异”可隐藏两件共有的高相。',
+    path:'只显示一条绕行路径。走出一侧边界后，从对面接回。拖动可同步旋转。',
+    slice:'拖动滑块逐层查看，点任一格可对照两件的相标签。坐标从 0 开始。',
+    proj:'换方向或点击格线，比较两件的高相格数。白色留空处没有格线穿过盒子。'
+  }[ui.view];
+}
+function draw() {
+  const [a,b]=pair(),flatView=isFlat();
+  $('orientation').textContent=(((rad(ui.az)%360)+360)%360)+'° / '+rad(ui.el)+'°';
+  for (let k=0;k<2;k++) {
+    const c=$('view'+k),r=k?b:a;
+    c.classList.toggle('flat',flatView);
+    c.setAttribute('aria-label',r.name+' '+document.querySelector('[data-view="'+ui.view+'"]').textContent);
+    $('info'+k).textContent=(flatView ? flat : solid)(scene(c),r,k?a:b,k);
+  }
+  $('hint').textContent=hint();
+}
+let scheduled=false;
+function repaint() {
+  if (!scheduled) requestAnimationFrame(()=>{scheduled=false;draw()});
+  scheduled=true;
+}
+function changeView(view,selected=null) {
+  ui.view=view; ui.selected=selected;
+  document.querySelectorAll('[data-view]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.view===view));
+  $('sliceControl').hidden=view!=='slice';
+  $('dirControl').hidden=view!=='proj';
+  $('axisControl').hidden=view!=='path';
+  $('showDiff').hidden=view!=='solid';
+  $('reset').hidden=$('orientation').hidden=isFlat();
+  $('layerNo').value=$('slice').value;
+  let keys=legendKey('仅左侧高相',colors[0])+legendKey('仅右侧高相',colors[1]);
+  if (view==='path') keys=legendKey(pair()[0].name,colors[0])+legendKey(pair()[1].name,colors[1]);
+  else if (view==='proj') keys='<span>高相格数　0<span class="ramp"></span>12</span>';
+  else {
+    if (view==='slice' || !$('diffOnly').checked) keys+=legendKey('共同高相','#91a7b6');
+    if (view==='slice') keys+=legendKey('低相','#edf2f4');
+  }
+  $('legend').innerHTML=keys;
+  draw();
+}
+document.querySelectorAll('[data-view]').forEach(el=>el.onclick=()=>changeView(el.dataset.view));
+for (const id of ['slice','dir','axis','diffOnly']) $(id).oninput=()=>changeView(ui.view);
+$('reset').onclick=()=>{ui.az=.79;ui.el=.54;draw()};
+function spin(dx,dy) {
+  ui.az=(ui.az-dx*.012)%TAU;
+  ui.el=Math.max(-1.5,Math.min(1.5,ui.el+dy*.01));repaint();
+}
+[0,1].forEach(k=>{
+  const c=$('view'+k);
+  let drag=null;
+  c.onpointerdown=evt=>{
+    if (!isFlat()) {c.setPointerCapture(evt.pointerId);drag=[evt.clientX,evt.clientY]}
+  };
+  c.onpointermove=evt=>{
+    if (drag && !isFlat()) {spin(evt.clientX-drag[0],evt.clientY-drag[1]);drag=[evt.clientX,evt.clientY]}
+  };
+  c.onpointerup=c.onlostpointercapture=c.onpointercancel=()=>{drag=null};
+  c.onkeydown=evt=>{
+    const dir={ArrowRight:[7,0],ArrowLeft:[-7,0],ArrowUp:[0,-7],ArrowDown:[0,7]}[evt.key];
+    if (!isFlat() && dir) {evt.preventDefault();spin(...dir)}
+  };
+  c.onclick=evt=>{
+    if (!isFlat()) return;
+    const {s,left,top,g}=maps[k],box=c.getBoundingClientRect();
+    const u=Math.floor((evt.clientX-box.left-left)/s), j=Math.floor((evt.clientY-box.top-top)/s);
+    if (u<0||j<0||u>=g.w||j>=g.h) return;
+    const m=j*g.w+u;
+    if (ui.view==='proj' && !g.lines[m]) return;
+    ui.selected=ui.view==='slice'?at(Number($('slice').value),u,11-j):m;
+    draw();
+  };
+});
+window.addEventListener('resize',repaint);
+// Pre-registered probes. The probe sets use the same bit order as the masks.
+function jump(i) {
+  $('slice').value=point[i][0];
+  changeView('slice',i);
+  $('viewer').scrollIntoView({block:'start'});
+}
+function readBudget() {
+  const adjustable=['skin','box'].includes($('layout').value);
+  const values=['errors','missing'].map(id=>adjustable?$(id).valueAsNumber:0);
+  const [e,s]=values;
+  return {e,s,d:2*e+s+1,valid:values.every(x=>Number.isSafeInteger(x) && x>=0 && x<=1000)};
+}
+function updatePlan() {
+  if (ui.group==='R') return;
+  const key=$('layout').value;
+  const adjust=key==='box'||key==='skin';
+  $('sheetControl').hidden=key!=='sheet';
+  $('singleControl').hidden=key!=='single';
+  $('errControl').hidden=$('missControl').hidden=!adjust;
+  const {d,valid}=readBudget();
+  let mask,error='';
+  if (adjust) {
+    if (!valid) error='请把读错和漏读数量填成 0 到 1000 的整数。';
+    else if (d>DATA[key].length) error='所需距离为 '+d+'，有些候选在可测范围内只相差 '+DATA[key].length+' 格。即使全部读完也无法保证。';
+    else mask=DATA[key][d-1];
+  } else if (key==='sheet') {
+    const layer=Number($('sheet').value);
+    if (layer<1 || layer>10) error='一个外表面无法保证恢复原点。请使用内部切片，或允许在多个外表面取点。';
+    else mask=DATA.sheet[layer-1];
+  } else mask=DATA[key];
+  $('exportP').disabled=!!error;
+  $('sites').replaceChildren();
+  $('decodeBox').hidden=!!error || key==='single';
+  $('decode').textContent='选择模拟样品后，点击按钮查看判别结果。';
+  $('count').textContent=error?'无法保证':'';
+  $('distance').textContent='';
+  $('planNote').textContent=error;
+  ui.sites=[];
+  if (error) return;
+  ui.sites=key==='single' ? [Number($('singlePos').value)] : [];
+  if (key!=='single') {
+    const bits=unpack(mask);
+    ui.sites=ids.filter(i=>bits[i]);
+  }
+  const [a,b]=pair();
+  const changed=ui.sites.filter(i=>a.a[i]!==b.a[i]).length;
+  $('count').textContent='最少 '+ui.sites.length+' 格';
+  $('distance').textContent=(key==='single'?'可选坐标共 288 个':'要求距离 '+d)+' · 当前两件在 '+changed+' 个测点上不同';
+  let note={
+    single:ui.group==='L'?'本组三件本就只相差平移，单格无须区分它们。要找回原点，请改选四格方案。':'这一个标签足以排除所有不能靠周期平移重合的双解。它不保证恢复原点。',
+    compact:'四个中心的最大距离为 √29，达到四格方案的最小值。读数须无误。',
+    sheet:'所有测点都在同一层，读数须无误。',
+    box:'所有测点互异，所需距离为 2 × 读错数 + 漏读数 + 1。',
+    skin:'可在六个面上选点，每格最多一次。所需距离为 2 × 读错数 + 漏读数 + 1。'
+  }[key];
+  $('planNote').textContent=note+' 点击坐标查看切片，蓝框表示这两件在该处的标签不同。';
+  const frag=document.createDocumentFragment();
+  for (const i of ui.sites) {
+    const el=document.createElement('button');
+    el.textContent=caption(point[i]);
+    el.classList.toggle('hit',!!(a.a[i]^b.a[i]));
+    el.title=rows().map(r=>r.name+' '+asLabel(r.a[i])).join(' · ');
+    el.setAttribute('aria-label',el.textContent+' '+el.title);
+    el.onclick=()=>jump(i);frag.append(el);
+  }
+  $('sites').append(frag);
+}
+function simulate() {
+  const src=rows()[Number($('source').value)];
+  const {e,s}=readBudget();
+  const nearest=rows().filter(r=>r!==src).map(r=>({r,delta:ui.sites.filter(i=>r.a[i]!==src.a[i])}))
+    .sort((a,b)=>a.delta.length-b.delta.length)[0];
+  const missing=new Set(nearest.delta.slice(0,s));
+  const wrong=new Set(nearest.delta.slice(s,s+e));
+  const cost=rows().map(r=>ui.sites.filter(i=>!missing.has(i) && (src.a[i]^Number(wrong.has(i)))!==r.a[i]).length);
+  const possible=rows().filter((r,j)=>cost[j]<=e);
+  $('decode').textContent='漏掉 '+missing.size+' 格，读错 '+wrong.size+' 格。与未漏读标签的差异格数为 '
+    +rows().map((r,j)=>r.name+' '+cost[j]).join('，')+'。误差范围内的候选为 '+possible.map(r=>r.name).join('、')+'。';
+}
+for (const id of ['layout','errors','missing','sheet','singlePos']) $(id).oninput=updatePlan;
+$('simulate').onclick=simulate;
+$('source').onchange=simulate;
+$('tryOne').onclick=()=>{
+  $('layout').value='box';$('errors').value=1;$('missing').value=0;
+  updatePlan();
+};
+function csv(sites,tag) {
+  const lines=[['x','y','z',...rows().map(r=>r.name)].join(',')];
+  for (const i of sites) lines.push([...point[i],...rows().map(r=>r.a[i])].join(','));
+  const url=URL.createObjectURL(new Blob([lines.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}));
+  const el=document.createElement('a');
+  el.href=url;el.download=ui.group+'-'+tag+'.csv';document.body.append(el);el.click();el.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+$('exportP').onclick=()=>csv(ui.sites,'sites-'+$('layout').value+'-d'+readBudget().d);
+$('exportV').onclick=()=>csv(ids,'voxels');
+// Intersect y=mx+b and z=mx+c with every grid plane, clipping to the finite cube.
+function intercepts(m,b,c) {
+  const cuts=new Set();
+  for (let i=0;i<=12;i++) for (const x of [i,(i-b)/m,(i-c)/m]) if (x>=0 && x<=N) cuts.add(x);
+  const xs=Array.from(cuts).sort((a,b)=>a-b);
+  const segments=[];
+  for (let j=1;j<xs.length;j++) {
+    const lo=xs[j-1],hi=xs[j],x=(lo+hi)/2;
+    if (hi-lo<1e-10) continue;
+    const p=[x,x*m+b,x*m+c].map(Math.floor);
+    if (p.every(v=>v>=0 && v<N)) segments.push({lo,hi,i:at(...p)});
+  }
+  return segments;
+}
+function rays() {
+  if (ui.group==='L') return;
+  const four=ui.group==='R',m=four?9/28:1/3;
+  const u=Number($('u').value)/100,v=Number($('v').value)/100;
+  $('uv').value=u.toFixed(2);$('vv').value=v.toFixed(2);
+  const seg=intercepts(m,(four?100/28:1)+u,(four?128/28:0)+v);
+  const factor=Math.sqrt(1+2*m*m);
+  $('rayEq').textContent=four?'y = (9x + 100)/28 + u，z = (9x + 128)/28 + v':'y = 1 + x/3 + u，z = x/3 + v';
+  const lengths=[];
+  $('rayRows').replaceChildren();
+  for (const [j,r] of rows().entries()) {
+    const row=document.createElement('div');
+    row.className='rayrow'+(j===ui.picks[0]?' a':j===ui.picks[1]?' b':'');
+    const track=document.createElement('div');
+    track.className='track';
+    let total=0;
+    for (const {lo,hi,i} of seg) if (r.a[i]) {
+      total+=hi-lo;
+      const span=document.createElement('span');span.className='run';
+      span.style.left=100*lo/12+'%';span.style.width=100*(hi-lo)/12+'%';
+      span.title=caption(point[i])+' · '+((hi-lo)*factor).toFixed(4);
+      track.append(span);
+    }
+    const out=document.createElement('output');
+    out.value=(total*factor).toFixed(4);
+    lengths.push(total*factor);row.append(r.name,track,out);$('rayRows').append(row);
+  }
+  lengths.sort((x,y)=>x-y);
+  const gap=Math.min(...lengths.slice(1).map((x,j)=>x-lengths[j]));
+  $('gap').textContent='同一条实际直线下，最小读数间距为 '+gap.toFixed(4)+' 格长。'+
+    (four?'零偏移最优间距为 2√946/21。':'零偏移最优间距为 7√11/3。');
+  $('rayNote').textContent=(four?'四件都参与比较，灰色为当前未选样品。':'')+
+    '若测后不知道实际位置，需比较各自的读数范围。'+
+    (four?'本组两个截距各自的未知偏移都严格小于 29/196 格时，四个范围仍分开。'
+     :ui.group==='W73'?'W73 两个截距各自的未知偏移都严格小于 3/7 格时，两段范围仍分开。':'本图未计算这组样品在未知位置下的保证间距。');
+}
+$('u').oninput=$('v').oninput=rays;
+$('rayReset').onclick=()=>{$('u').value=$('v').value=0;rays()};
+changeGroup();
+</script>
+</body>
+</html>
