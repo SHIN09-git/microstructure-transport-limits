@@ -32,3 +32,17 @@ python -m pip install numpy==2.4.4 scipy==1.18.1 numba==0.67.0
 |网页数据及样品是否一致|`python -B -S build_explorer.py`，核对模板和全部内嵌数据|
 
 默认完整清单不安装或启动浏览器，也不修改研究数据。可另按[实验台说明](explorer.md)使用 Playwright 做浏览器核验，或用 Matplotlib 重绘三张图。研究中非程序化的部分仍需数学审阅，例如级数余项的论证、连通与输运秩的关系以及连续参数域划分的完备性。程序执行成功不能代替这些审阅。
+
+## 从原始样品另做交叉检查
+
+以下程序不计入上面的 50 个进程。保留完整目录时，`python -B -S export_samples.py` 会把 [CSV 中的 29,376 个标签](samples.csv)与原始构造逐格比较。
+
+若要独立核对具体样品和图案计数，只需要 [samples.csv](samples.csv)、[check_samples.py](check_samples.py) 和 [motifs.py](motifs.py) 三个文件。把它们放在同一目录，进入该目录执行下列命令。
+
+```sh
+python -B -S check_samples.py
+python -B -S motifs.py --count 128
+python -B -S motifs.py --full
+```
+
+第一条不调用样品构造程序，直接检查[格线、周期相关表、绕数和窗口](samples.md)。第二条示范如何在这 15 种材料间判读一次计数，输出应指向 W73_0。最后一条会先重复独立核验，再枚举[四点图案的最优间距](motifs.md)。

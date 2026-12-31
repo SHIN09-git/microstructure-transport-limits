@@ -121,7 +121,7 @@ from readout import after_data, identify, word
 rows = pair()
 probes = after_data(rows, errors=1)
 observed = word(rows[1], probes)
-bad = str(1-int(observed[0])) + observed[1:]
+bad = str(1 - int(observed[0])) + observed[1:]
 assert identify(rows, probes, bad, errors=1) == 1
 ```
 

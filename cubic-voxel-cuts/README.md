@@ -19,6 +19,8 @@
 
 [单个体素的补测](ray-design/unique-triplet.md)给出边长 12 的普遍保证。13 幅投影和完整周期三点表已知时，只需确定从零编号的 $(0,3,4)$ 属于哪一相，即可将任意二元样品辨认到周期平移。
 
+若还要恢复原点，可用[四个固定测点](ray-design/readout.md)或[一条最优直线](ray-design/registered-ray.md)。[离线实验台](ray-design/explorer.md)可直接比较[17 件样品](ray-design/samples.md)。将平移合并后，还可以用[一种四点图案的计数](ray-design/motifs.md)区分这 15 种材料。
+
 [三点统计与导电率反转](ray-design/reversal.md)给出边长 12 的两件各向同性材料。它们还匹配全部 $2^3$ 小块频数和两相共面分量大小。改变两相反差会颠倒它们的电导率排序。即使在完整电导张量相等的反差下，仍可用[直径 2 的四点形状](ray-design/windows.md)区分。边长 12 的[完整周期四点表](ray-design/fourth.md)能将所有样品确定到周期平移。
 
 [iso10 的测量选择、结论和完整复算入口](iso10-results.md)汇总了这对标量样品的后续研究。标记格高导时，[A 比 B 导电](contrast.md)。交换两相后，对所有反差都[反转为 B 比 A 导电](joined.md)。[两种赋值的差距比较](assignment.md)和[弱反差系数](weak-series.md)给出四次幂下界及最佳常数。[统一误差公式](two-values.md)量化了仅凭投影和二点统计的局限。
