@@ -101,7 +101,7 @@ def members(x):
         x -= bit
 
 
-def orbits(n, arr):
+def automorphisms(n, arr):
     """Permutations that actually preserve the set of partial specimens."""
     pts = cells(n)
     base = [frozenset(members(row)) for row in arr]
@@ -124,6 +124,12 @@ def orbits(n, arr):
         if all(frozenset(perm[i] for i in row) in base for row in base):
             assert len(set(perm)) == n**3
             groups.append(perm)
+    return groups
+
+
+def orbits(n, arr):
+    groups = automorphisms(n, arr)
+    used = set().union(*(members(row) for row in arr))
     free = set(range(n**3)) - used
     while free:
         i = min(free)
