@@ -22,14 +22,14 @@ class Link(NamedTuple):
     edge: bool
 
 
-def links(mask, include_edges=True):
+def links(mask, include_edges=True, n=N):
     for p in sorted(mask):
         for d in AXES:
-            q = tuple((a + b) % N for a, b in zip(p, d, strict=True))
+            q = tuple((a + b) % n for a, b in zip(p, d, strict=True))
             if q in mask:
                 yield Link(p, q, d, False)
     if include_edges:
-        for p, q, d in alternating(mask):
+        for p, q, d in alternating(mask, n):
             yield Link(p, q, d, True)
 
 
@@ -209,9 +209,9 @@ def flux(rank, axis=1, weight=0.001, scale=1 << 35):
     return assess(mask, arcs, current, axis, scale)
 
 
-def assess(mask, arcs, current, axis, scale):
+def assess(mask, arcs, current, axis, scale, n=N):
     faces, edge = loads(mask, arcs, current)
-    vol = N**3
+    vol = n**3
     power = sum(
         j * step(d, axis) for (_, _, d, _), j in zip(arcs, current, strict=True)
     )

@@ -12,7 +12,7 @@ from typing import NamedTuple
 
 from edge_limit import alternating
 from edge_trial import P, Z, profiles
-from four_paths import POINTS, N, high, rank_family
+from four_paths import N, high, rank_family
 
 SCALE = 1 << 24
 
@@ -89,17 +89,24 @@ def star(bits):
     return markers, entries
 
 
-def wrap(a, b, m=2 * N):
-    return tuple((x + y) % m for x, y in zip(a, b))
+def periodic_sum(n):
+    def wrap(a, b):
+        return tuple((x + y) % (2 * n) for x, y in zip(a, b, strict=True))
+
+    return wrap
 
 
 @cache
 def geometry(rank):
+    return layout(high(rank_family()[rank]), N)
+
+
+def layout(mask, n):
     """Group vertices by their local 8-bit occupancy pattern."""
-    mask = high(rank_family()[rank])
+    wrap = periodic_sum(n)
     out = {}
     labels = {}
-    for v in POINTS:
+    for v in product(range(n), repeat=3):
         vertex = tuple(2 * i for i in v)
         pos = [wrap(vertex, t) for t in P26]
         bits = sum(1 << i for i in range(8) if tuple(x // 2 for x in pos[i]) in mask)
@@ -129,12 +136,16 @@ class Energy(NamedTuple):
 
 
 def verify_field(rank, eps, load, periodic, correction):
+    return energy_on(high(rank_family()[rank]), N, eps, load, periodic, correction)
+
+
+def energy_on(mask, n, eps, load, periodic, correction):
     """Revisit the 48 tetrahedra at each vertex. Work only with integers here."""
     length2 = magnitude(load)
     assert all(type(v) is int for v in periodic.values())
-    mask = high(rank_family()[rank])
+    wrap = periodic_sum(n)
     crossings = {}
-    for p, q, d in alternating(mask):
+    for p, q, d in alternating(mask, n):
         c = tuple(2 * a + 1 for a in p)
         b = tuple(2 * a + 1 for a in q)
         e = wrap(c, d)
@@ -142,7 +153,7 @@ def verify_field(rank, eps, load, periodic, correction):
         crossings[e] = {c, b}
     tensors = {}
     tally = 0
-    for v in POINTS:
+    for v in product(range(n), repeat=3):
         vertex = tuple(2 * a for a in v)
         value = {}
         delta = correction[v]
@@ -169,7 +180,7 @@ def verify_field(rank, eps, load, periodic, correction):
                         c
                         if h
                         else tuple(
-                            (2 * a - b) % (2 * N) for a, b in zip(f, c, strict=True)
+                            (2 * a - b) % (2 * n) for a, b in zip(f, c, strict=True)
                         )
                     )
                     assert anchor in crossings[g]
@@ -193,6 +204,6 @@ def verify_field(rank, eps, load, periodic, correction):
         for i, row in enumerate(tensor):
             for j in range(i + 1):
                 energy[h] += (1 if i == j else 2) * row[j] * form[i][j]
-    denom = N**3 * length2 * SCALE**2
+    denom = n**3 * length2 * SCALE**2
     assert min(energy) >= 0 and max(energy) > 0
     return Energy(energy[1] / denom, energy[0] / (denom * eps**2))

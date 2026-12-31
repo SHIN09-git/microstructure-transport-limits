@@ -38,10 +38,14 @@ def condense(eps, bits):
 
 
 def propose(rank, eps, loads):
+    return fit(geometry(rank), eps, loads)
+
+
+def fit(mesh, eps, loads):
     """Solve once for any list of integral loadings. A rough solution also works."""
     for v in loads:
         magnitude(v)
-    labels, obs = geometry(rank)
+    labels, obs = mesh
     size = len(labels)
     rr = []
     cc = []
@@ -80,7 +84,11 @@ def propose(rank, eps, loads):
 
 
 def rounded(rank, eps, load, v):
-    labels, obs = geometry(rank)
+    return quantize(geometry(rank), eps, load, v)
+
+
+def quantize(mesh, eps, load, v):
+    labels, obs = mesh
     keys = list(labels)
     periodic = {p: round(float(v[i]) * SCALE) for p, i in labels.items()}
     correction = {}

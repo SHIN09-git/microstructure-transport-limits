@@ -6,13 +6,13 @@ from four_paths import ACTIVE, N, components, high, rank_family
 from voxel_data import DIRECTIONS
 
 
-def alternating(mask):
+def alternating(mask, n=N):
     """One unoriented link for each lattice edge with alternating phases."""
     for p in sorted(mask):
         for d in DIRECTIONS:
             if sum(map(abs, d)) != 2:
                 continue
-            q = tuple((s + t) % N for s, t in zip(p, d, strict=True))
+            q = tuple((s + t) % n for s, t in zip(p, d, strict=True))
             if q not in mask:
                 continue
             middle = [
