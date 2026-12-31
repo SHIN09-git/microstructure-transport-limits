@@ -254,6 +254,11 @@ footer p {font-size:.8rem}
 </article>
 <article class="panel" id="ray">
   <div class="heading"><h2>加测一条直线</h2><button class="reset" id="rayReset">恢复最优位置</button></div>
+  <label id="rayChoice" class="wrap" style="margin-top:12px">辨识任务<select id="rayType">
+    <option value="material">确定到周期平移</option>
+    <option value="known">恢复原点 · 测后可查位置</option>
+    <option value="unknown">恢复原点 · 实际位置不可查</option>
+  </select></label>
   <p id="rayEq" class="mono"></p>
   <p>滑动两个截距，观察直线穿过高相的总长度。下图横向是 0 到 12 的 x 坐标，彩色段是高相。右侧数字按实际空间长度计算，单位为格长。</p>
   <div class="wrap controls">
@@ -367,7 +372,9 @@ function changeGroup() {
   $('desc').textContent=groupNotes[ui.group];
   $('cert').hidden=ui.group!=='W73';
   $('probes').hidden=ui.group==='R';
-  $('ray').hidden=ui.group==='L';
+  $('rayChoice').hidden=ui.group==='R';
+  $('rayType').options[0].disabled=ui.group==='L';
+  $('rayType').value=ui.group==='L'?'unknown':'material';
   document.querySelector('[data-view="path"]').disabled=ui.group==='L';
   if (ui.group==='L' && ui.view==='path') ui.view='solid';
   if (ui.group==='L' && $('layout').value==='single') $('layout').value='compact';
@@ -710,28 +717,43 @@ function csv(sites,tag) {
 }
 $('exportP').onclick=()=>csv(ui.sites,'sites-'+$('layout').value+'-d'+readBudget().d);
 $('exportV').onclick=()=>csv(ids,'voxels');
-// Intersect y=mx+b and z=mx+c with every grid plane, clipping to the finite cube.
-function intercepts(m,b,c) {
+// Intersect y=mx+b and z=nx+c with every grid plane, clipping to the finite cube.
+function intercepts(m,n,b,c) {
   const cuts=new Set();
-  for (let i=0;i<=12;i++) for (const x of [i,(i-b)/m,(i-c)/m]) if (x>=0 && x<=N) cuts.add(x);
+  for (let i=0;i<=12;i++) for (const x of [i,(i-b)/m,(i-c)/n]) if (x>=0 && x<=N) cuts.add(x);
   const xs=Array.from(cuts).sort((a,b)=>a-b);
   const segments=[];
   for (let j=1;j<xs.length;j++) {
     const lo=xs[j-1],hi=xs[j],x=(lo+hi)/2;
     if (hi-lo<1e-10) continue;
-    const p=[x,x*m+b,x*m+c].map(Math.floor);
+    const p=[x,x*m+b,x*n+c].map(Math.floor);
     if (p.every(v=>v>=0 && v<N)) segments.push({lo,hi,i:at(...p)});
   }
   return segments;
 }
+// Piecewise linear certified lower bounds in x-length units. See registered-ray.md.
+function guarantee(known,d) {
+  const knots=known ? [[0,4/7],[1/78,2/7],[1/51,16/119],[1/43,0]]
+    : [[0,4/7],[1/237,193/553],[53/6162,2399/14378],[26/2133,88/4977],[1/79,0]];
+  for (let i=1;i<knots.length;i++) {
+    const [a,x]=knots[i-1],[b,y]=knots[i];
+    if (d<=b) return x+(y-x)*(d-a)/(b-a);
+  }
+  return 0;
+}
 function rays() {
-  if (ui.group==='L') return;
-  const four=ui.group==='R',m=four?9/28:1/3;
-  const u=Number($('u').value)/100,v=Number($('v').value)/100;
-  $('uv').value=u.toFixed(2);$('vv').value=v.toFixed(2);
-  const seg=intercepts(m,(four?100/28:1)+u,(four?128/28:0)+v);
-  const factor=Math.sqrt(1+2*m*m);
-  $('rayEq').textContent=four?'y = (9x + 100)/28 + u，z = (9x + 128)/28 + v':'y = 1 + x/3 + u，z = x/3 + v';
+  const four=ui.group==='R',mode=$('rayType').value;
+  const reg=!four && mode!=='material',known=mode==='known';
+  const m=reg?7/27:four?9/28:1/3,n=reg?7/51:m;
+  const b=reg?(known?44/9:10481/2133):four?100/28:1;
+  const c=reg?355/51:four?128/28:0;
+  const unit=reg?1000:100;
+  const u=Number($('u').value)/unit,v=Number($('v').value)/unit;
+  $('uv').value=u.toFixed(reg?3:2);$('vv').value=v.toFixed(reg?3:2);
+  const seg=intercepts(m,n,b+u,c+v);
+  const factor=Math.sqrt(1+m*m+n*n);
+  $('rayEq').textContent=reg?'y = 7x/27 + '+(known?'44/9':'10481/2133')+' + u，z = (7x + 355)/51 + v':
+    four?'y = (9x + 100)/28 + u，z = (9x + 128)/28 + v':'y = 1 + x/3 + u，z = x/3 + v';
   const lengths=[];
   $('rayRows').replaceChildren();
   for (const [j,r] of rows().entries()) {
@@ -753,6 +775,16 @@ function rays() {
   }
   lengths.sort((x,y)=>x-y);
   const gap=Math.min(...lengths.slice(1).map((x,j)=>x-lengths[j]));
+  if (reg) {
+    const d=Math.max(Math.abs(u),Math.abs(v));
+    const guaranteed=guarantee(known,d)*factor;
+    $('gap').textContent='同一条实际直线下，本组最小读数间距为 '+gap.toFixed(4)+' 格长。';
+    $('rayNote').textContent='把两项偏移绝对值中的较大者 '+d.toFixed(3)+' 格作为偏移上限。'+
+      (guaranteed>0?'对所有配准候选，读数绝对误差小于 '+(Math.floor(guaranteed*50000)/100000).toFixed(5)+' 格长即可辨识。':
+      '偏移范围内可能出现相同读数，无法保证辨识所有配准候选。')+
+      '在理想间距最优的射线中，这一方案的定位临界值为 '+(known?'1/43':'1/79')+' 格。';
+    return;
+  }
   $('gap').textContent='同一条实际直线下，最小读数间距为 '+gap.toFixed(4)+' 格长。'+
     (four?'零偏移最优间距为 2√946/21。':'零偏移最优间距为 7√11/3。');
   $('rayNote').textContent=(four?'四件都参与比较，灰色为当前未选样品。':'')+
@@ -762,6 +794,7 @@ function rays() {
 }
 $('u').oninput=$('v').oninput=rays;
 $('rayReset').onclick=()=>{$('u').value=$('v').value=0;rays()};
+$('rayType').onchange=$('rayReset').onclick;
 changeGroup();
 </script>
 </body>

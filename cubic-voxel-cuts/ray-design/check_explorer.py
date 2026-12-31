@@ -12,6 +12,7 @@ from atlas import families, projection
 from four_paths import high
 from quartet_ray import RAY as QUARTET
 from readout import SINGLE, index
+from registered_ray import RAY as REGISTERED
 from spot import weights
 from tetra_ray import RAY as TRIPLET
 from voxel_data import DIRECTIONS
@@ -24,12 +25,12 @@ def verify_geometry(page):
     assert sum(map(len, groups.values())) == 17
     assert page.locator("#singlePos option").count() == 288
     assert page.locator("#singlePos").input_value() == str(index(SINGLE))
-    count = 0
+    count = rays = 0
     for group, masks in groups.items():
         page.select_option("#group", group)
         assert page.locator("#mismatch").inner_text() == "0 / 3,676"
         assert page.locator("#probes").is_visible() == (group != "R")
-        assert page.locator("#ray").is_visible() == (group != "L")
+        assert page.locator("#rayChoice").is_visible() == (group != "R")
         if group == "R":
             page.select_option("#pick0", "1")
             page.select_option("#pick1", "1")
@@ -47,20 +48,38 @@ def verify_geometry(page):
                 count += 1
         if group == "L":
             assert page.locator('[data-view="path"]').is_disabled()
-            continue
-        # Include a clipped ray and oblique crossings through voxel corners.
-        ray = QUARTET if group == "R" else TRIPLET
-        for u, v in [(0, 0), (-50, -50), (40, -40), (-38, 25), (14, 14), (0, -1)]:
-            page.evaluate(
-                """([u,v])=>{ $('u').value=u; $('v').value=v; rays() }""", [u, v]
-            )
-            seen = list(map(float, page.locator("#rayRows output").all_text_contents()))
-            chord = weights(ray, 12, F(u, 100), F(v, 100))
-            for mask, length in zip(masks, seen, strict=True):
-                total = sum(w for p, w in chord.items() if mask >> index(p) & 1)
-                assert abs(length - float(total) * sqrt(ray.speed2)) < 5.001e-5
-    assert count == 221
-    print("checked 221 projection maps and 84 finite ray lengths")
+            assert page.locator('#rayType option[value="material"]').is_disabled()
+        modes = ["material"] if group != "L" else []
+        if group != "R":
+            modes.extend(["known", "unknown"])
+        for mode in modes:
+            ray = QUARTET if group == "R" else TRIPLET
+            unit = 100
+            if mode != "material":
+                page.select_option("#rayType", mode)
+                unit = 1000
+                ray = REGISTERED._replace(
+                    b=F(44, 9) if mode == "known" else F(10481, 2133)
+                )
+            for u, v in [(0, 0), (-50, -50), (40, -40), (-38, 25), (10, 10), (0, -1)]:
+                page.evaluate(
+                    """([u,v])=>{ $('u').value=u; $('v').value=v; rays() }""", [u, v]
+                )
+                seen = list(
+                    map(float, page.locator("#rayRows output").all_text_contents())
+                )
+                chord = weights(ray, 12, F(u, unit), F(v, unit))
+                for mask, length in zip(masks, seen, strict=True):
+                    total = sum(w for p, w in chord.items() if mask >> index(p) & 1)
+                    assert abs(length - float(total) * sqrt(ray.speed2)) < 5.001e-5
+                    rays += 1
+                if unit == 1000 and u == 10:
+                    threshold = "0.18162" if mode == "known" else "0.05663"
+                    assert threshold in page.locator("#rayNote").inner_text()
+                if unit == 1000 and u == -50:
+                    assert "无法保证" in page.locator("#rayNote").inner_text()
+    assert (count, rays) == (221, 240)
+    print("checked 221 projection maps and 240 finite ray lengths")
 
 
 def exercise(page):
