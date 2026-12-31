@@ -1,13 +1,15 @@
 """Global maximin over all real lines for the four 448-voxel specimens."""
 
+from fractions import Fraction as F
 from itertools import combinations, permutations, product
 
 import numpy as np
 
 from four_paths import N, rank_family
-from minimax11 import exact
+from minimax11 import all_ties
 from quartet_ray import TARGET, check
 from slab_screen import inputs, screen, sections
+from spot import Ray
 
 
 def differences():
@@ -31,8 +33,13 @@ def differences():
 def bound():
     M = differences()
     planes = list(sections(N))
-    a, b, left = screen(M, *inputs(planes, TARGET))
-    count = sum(exact(M, planes[i], planes[j], TARGET) for i, j in left)
+    cut = F(*TARGET) * F(999999, 1000000)
+    a, b, left = screen(M, *inputs(planes, (cut.numerator, cut.denominator)))
+    count, faces = all_ties(M, planes, left, TARGET)
+    p = F(9, 28)
+    edge = tuple(Ray(p, p, F(i, 28), F(i + 28, 28)) for i in (97, 103))
+    reflected = tuple(Ray(p, p, r.c, r.b) for r in edge)
+    assert faces == {edge} | {(r,) for r in edge + reflected}
     assert (len(planes), a, b, len(left), count) == (4020, 12481, 88617, 7, 20)
     print(len(planes), a, b, len(left), count)
 
